@@ -1,0 +1,116 @@
+				admin		2016-04-07		11:12:12		Approve		PRO20160405084635
+				dodi		2016-04-07		11:12:36		Approve		PRO20160405084635
+				toto		2016-04-07		11:15:22		Approve		PRO20160405084635
+				mila		2016-04-07		11:47:18		Approve		PRO20160405084635
+Employee		Master Employee		toto		2016-04-07		13:05:38		Update		150406-K6125
+Employee		Master Employee		toto		2016-04-07		13:05:38		Update		Change ID
+Employee		Log Salary Employee		toto		2016-04-07		13:05:55		Update		150406-K6125
+				dodi		2016-04-07		13:12:03		Approve		PRO20160405084635
+				admin		2016-04-07		14:07:14		Approve		PRO20160405084635
+				admin		2016-04-07		14:10:05		Approve		PRO20160405084635
+				dewi		2016-04-07		14:11:12		Approve		PRO20160405084635
+				dewi		2016-04-07		14:38:56		Approve		PRO20160405084635
+				dewi		2016-04-07		14:39:01		Approve		PRO20160405084635
+Attendance		Overtime Letter		dewi		2016-04-07		14:40:34		Add		*
+				dodi		2016-04-07		14:43:52		Approve		PRO20160405084635
+Attendance		Overtime Letter		dodi		2016-04-07		14:44:17		Approved		20160407-A0644-121016-A0644
+Attendance		Overtime Letter		dodi		2016-04-07		14:44:17		Approved		20160407-A0714-121116-A0714
+Attendance		Overtime Letter		dodi		2016-04-07		14:44:42		Rejected		20160407-A0714-121116-A0714
+				dewi		2016-04-07		14:47:56		Approve		PRO20160405084635
+				admin		2016-04-07		14:48:31		Approve		PRO20160405084635
+				admin		2016-04-07		14:49:38		Approve		PRO20160405084635
+				admin		2016-04-07		14:51:21		Approve		PRO20160405084635
+				eko		2016-04-07		14:51:47		Approve		PRO20160405084635
+				admin		2016-04-07		15:36:20		Approve		PRO20160405084635
+				dewi		2016-04-07		15:37:20		Approve		PRO20160405084635
+				admin		2016-04-07		16:05:39		Approve		PRO20160405084635
+Attendance		Overtime Letter		admin		2016-04-07		16:12:26		Rejected		20160407-A0714-121116-A0714
+Attendance		Overtime Letter		admin		2016-04-07		16:12:26		Rejected		20160407-A0773-130116-A0773
+Attendance		Overtime Letter		dewi		2016-04-07		16:23:02		Add		121016-A0644
+				admin		2016-04-07		16:23:13		Approve		PRO20160405084635
+				dodi		2016-04-07		16:38:32		Approve		PRO20160405084635
+				admin		2016-04-07		16:38:36		Approve		PRO20160405084635
+				admin		2016-04-07		16:39:09		Approve		PRO20160405084635
+				dodi		2016-04-07		16:42:06		Approve		PRO20160405084635
+				dodi		2016-04-07		16:43:39		Approve		PRO20160405084635
+				admin		2016-04-07		08:37:23		Approve		PRO20160405084635
+				admin		2016-04-07		08:37:41		Approve		PRO20160405084635
+				dodi		2016-04-07		08:38:43		Approve		PRO20160405084635
+				admin		2016-04-07		08:40:39		Approve		PRO20160405084635
+				toto		2016-04-07		09:19:11		Approve		PRO20160405084635
+				admin		2016-04-07		09:19:21		Approve		PRO20160405084635
+				dodi		2016-04-07		09:33:09		Approve		PRO20160405084635
+				dodi		2016-04-07		09:37:57		Approve		PRO20160405084635
+				admin		2016-04-07		09:39:49		Approve		PRO20160405084635
+				dodi		2016-04-07		09:39:58		Approve		PRO20160405084635
+				admin		2016-04-07		09:40:21		Approve		PRO20160405084635
+				dodi		2016-04-07		09:40:31		Approve		PRO20160405084635
+				dodi		2016-04-07		09:51:43		Approve		PRO20160405084635
+				dodi		2016-04-07		10:10:16		Approve		PRO20160405084635
+				admin		2016-04-07		10:56:27		Approve		PRO20160405084635
+				admin		2016-04-07		11:01:52		Approve		PRO20160405084635
+				admin		2016-04-07		11:06:28		Approve		PRO20160405084635
+				mila		2016-04-07		11:08:32		Approve		PRO20160405084635
+				admin		2016-04-07		11:12:48		Approve		PRO20160405084635
+				dodi		2016-04-07		11:21:16		Approve		PRO20160405084635
+				admin		2016-04-07		11:21:38		Approve		PRO20160405084635
+				dodi		2016-04-07		11:24:46		Approve		PRO20160405084635
+				dodi		2016-04-07		11:33:22		Approve		PRO20160405084635
+				toto		2016-04-07		13:00:57		Approve		PRO20160405084635
+				dodi		2016-04-07		13:03:47		Approve		PRO20160405084635
+				admin		2016-04-07		13:04:11		Approve		PRO20160405084635
+-----		Import Data Leave		dodi		2016-04-07		13:08:50				
+-----		Import Data Leave		dodi		2016-04-07		13:10:28				
+				admin		2016-04-07		13:15:12		Approve		PRO20160405084635
+				admin		2016-04-07		13:22:36		Approve		PRO20160405084635
+				admin		2016-04-07		13:32:43		Approve		PRO20160405084635
+				dodi		2016-04-07		14:20:30		Approve		PRO20160405084635
+Attendance		Overtime Letter		admin		2016-04-07		14:27:14		Add		*
+Attendance		Overtime Letter		admin		2016-04-07		14:27:32		Delete		20160407-A0719-121116-A0719
+Attendance		Overtime Letter		admin		2016-04-07		14:27:32		Delete		20160407-A0700-121116-A0700
+Attendance		Overtime Letter		admin		2016-04-07		14:27:32		Delete		20160407-A0729-121116-A0729
+Attendance		Overtime Letter		admin		2016-04-07		14:27:56		Add		*
+Attendance		Overtime Letter		admin		2016-04-07		14:28:12		Delete		20160407-A0644-121016-A0644
+Attendance		Overtime Letter		admin		2016-04-07		14:28:12		Delete		20160407-A0537-101007-A0537
+Attendance		Overtime Letter		admin		2016-04-07		14:28:12		Delete		20160407-A0714-121116-A0714
+				mila		2016-04-07		14:28:43		Approve		PRO20160405084635
+				admin		2016-04-07		14:29:03		Approve		PRO20160405084635
+				admin		2016-04-07		14:30:14		Approve		PRO20160405084635
+				admin		2016-04-07		14:32:30		Approve		PRO20160405084635
+				eko		2016-04-07		14:33:24		Approve		PRO20160405084635
+				admin		2016-04-07		14:34:09		Approve		PRO20160405084635
+				admin		2016-04-07		14:35:02		Approve		PRO20160405084635
+				admin		2016-04-07		14:36:42		Approve		PRO20160405084635
+				asen		2016-04-07		14:47:14		Approve		PRO20160405084635
+				asen		2016-04-07		14:48:55		Approve		PRO20160405084635
+				ADMIN		2016-04-07		14:49:13		Approve		PRO20160405084635
+				ADMIN		2016-04-07		14:50:44		Approve		PRO20160405084635
+				ADMIN		2016-04-07		14:51:08		Approve		PRO20160405084635
+				admin		2016-04-07		15:05:33		Approve		PRO20160405084635
+				asen		2016-04-07		15:05:42		Approve		PRO20160405084635
+				admin		2016-04-07		15:06:15		Approve		PRO20160405084635
+				mila		2016-04-07		15:07:23		Approve		PRO20160405084635
+				dodi		2016-04-07		15:08:04		Approve		PRO20160405084635
+				azzli		2016-04-07		15:10:40		Approve		PRO20160405084635
+				asen		2016-04-07		15:15:10		Approve		PRO20160405084635
+				toto		2016-04-07		15:15:18		Approve		PRO20160405084635
+Payroll		Payroll Lock Process		toto		2016-04-07		15:15:35		Add/Update		-----
+Payroll		Payroll Lock Process		toto		2016-04-07		15:15:46		Add/Update		-----
+Payroll		Payroll Lock Process		toto		2016-04-07		15:15:53		Add/Update		-----
+				asen		2016-04-07		15:17:08		Approve		PRO20160405084635
+				admin		2016-04-07		15:17:23		Approve		PRO20160405084635
+				admin		2016-04-07		15:17:40		Approve		PRO20160405084635
+				admin		2016-04-07		15:18:47		Approve		PRO20160405084635
+				admin		2016-04-07		15:19:12		Approve		PRO20160405084635
+				asen		2016-04-07		15:19:42		Approve		PRO20160405084635
+				admin		2016-04-07		15:20:24		Approve		PRO20160405084635
+				della		2016-04-07		15:21:58		Approve		PRO20160405084635
+				admin		2016-04-07		15:22:55		Approve		PRO20160405084635
+				admin		2016-04-07		15:25:31		Approve		PRO20160405084635
+				eko		2016-04-07		15:35:15		Approve		PRO20160405084635
+				mila		2016-04-07		15:55:26		Approve		PRO20160405084635
+				mila		2016-04-07		16:42:17		Approve		PRO20160405084635
+				mila		2016-04-07		16:50:16		Approve		PRO20160405084635
+				toto		2016-04-07		16:52:50		Approve		PRO20160405084635
+Employee		Master Employee		toto		2016-04-07		16:54:02		Update		090302-R0422
+Employee		Master Employee		toto		2016-04-07		16:54:02		Update		Change ID

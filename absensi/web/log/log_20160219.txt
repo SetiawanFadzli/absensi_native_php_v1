@@ -1,0 +1,66 @@
+Payroll		Function Allowance		admin		2016-02-19		08:09:19		Add		FunctManager
+Employee		Master Employee		admin		2016-02-19		08:33:28		Update		111116-M2009
+Employee		Master Employee		admin		2016-02-19		08:33:28		Update		Change ID
+Payroll		Vehicle Allowance		admin		2016-02-19		09:06:07		Add		TesTes
+Payroll		Vehicle Allowance		admin		2016-02-19		09:07:12		Update		TesTes
+Payroll		Vehicle Allowance		admin		2016-02-19		09:07:21		Update		TesTes
+Payroll		Vehicle Allowance		admin		2016-02-19		09:07:27		Delete		TesTes-2016-02-01-2016-02-29
+Payroll		Shift Allowance		admin		2016-02-19		09:17:16		Update		Shift3N | 2015-01-01
+Payroll		Shift Allowance		admin		2016-02-19		09:17:22		Update		Shift3N | 2015-01-01
+Payroll		Shift Allowance		admin		2016-02-19		09:17:30		Update		Shift3N | 2015-01-01
+Payroll		Shift Allowance		admin		2016-02-19		09:20:47		Update		Shift3N | 2015-01-01
+Employee		Log Salary Employee		toto		2016-02-19		09:28:51		Update		121016-A0644
+Payroll		Shift Allowance		admin		2016-02-19		09:41:28		Update		Shift3N | 2015-01-01
+Payroll		Shift Allowance		admin		2016-02-19		09:41:40		Update		Shift3N | 2015-01-01
+Payroll		Shift Allowance		admin		2016-02-19		09:45:04		Update		Shift3N | 2015-01-01
+Payroll		Shift Allowance		admin		2016-02-19		09:47:05		Update		Shift3N | 2015-01-01
+Payroll		Shift Allowance		admin		2016-02-19		09:49:17		Update		Shift3N | 2015-01-01
+Payroll		Shift Allowance		admin		2016-02-19		09:52:58		Add		Shift3N
+Payroll		Shift Allowance		toto		2016-02-19		09:53:34		Add		Shift3
+Payroll		Service Allowance		toto		2016-02-19		09:53:42		Delete		Shift3N
+Payroll		Service Allowance		toto		2016-02-19		09:53:42		Delete		Shift3N
+Payroll		Service Allowance		toto		2016-02-19		09:53:42		Delete		Shift3
+Payroll		Service Allowance		toto		2016-02-19		09:53:42		Delete		Shift3
+Payroll		Service Allowance		toto		2016-02-19		09:53:42		Delete		Shift2ho
+Payroll		Service Allowance		toto		2016-02-19		09:53:42		Delete		Shift21
+Payroll		Service Allowance		toto		2016-02-19		09:53:42		Delete		Shift2
+Payroll		Shift Allowance		toto		2016-02-19		09:54:05		Add		SHIFT2
+Payroll		Shift Allowance		toto		2016-02-19		09:54:13		Add		SHIFT2
+Payroll		Shift Allowance		toto		2016-02-19		09:54:24		Add		SHIFT2
+Payroll		Shift Allowance		toto		2016-02-19		09:54:36		Add		SHIFT2
+Payroll		Shift Allowance		toto		2016-02-19		09:54:44		Add		SHIFT2
+Payroll		Shift Allowance		toto		2016-02-19		09:55:48		Add		SHIFT3
+Payroll		Shift Allowance		toto		2016-02-19		09:56:00		Add		SHIFT3
+Payroll		Service Allowance		toto		2016-02-19		09:56:22		Delete		SHIFT3
+Payroll		Service Allowance		toto		2016-02-19		09:56:22		Delete		SHIFT3
+Payroll		Service Allowance		toto		2016-02-19		09:56:22		Delete		SHIFT2
+Payroll		Service Allowance		toto		2016-02-19		09:56:22		Delete		SHIFT2
+Payroll		Service Allowance		toto		2016-02-19		09:56:22		Delete		SHIFT2
+Payroll		Service Allowance		toto		2016-02-19		09:56:22		Delete		SHIFT2
+Payroll		Service Allowance		toto		2016-02-19		09:56:22		Delete		SHIFT2
+Payroll		Shift Allowance		toto		2016-02-19		09:56:54		Add		SHIFT2
+Payroll		Shift Allowance		toto		2016-02-19		09:57:02		Add		SHIFT2
+Payroll		Shift Allowance		toto		2016-02-19		09:57:10		Add		SHIFT2
+Payroll		Shift Allowance		toto		2016-02-19		09:57:18		Add		SHIFT2
+Payroll		Shift Allowance		toto		2016-02-19		09:57:25		Add		SHIFT2
+Payroll		Shift Allowance		toto		2016-02-19		09:57:59		Add		SHIFT3
+Payroll		Shift Allowance		toto		2016-02-19		09:58:10		Add		SHIFT3
+Payroll		Shift Allowance		toto		2016-02-19		09:59:40		Add		SHIFT1
+Payroll		Shift Allowance		toto		2016-02-19		09:59:49		Add		SHIFT1
+Employee		Master Employee		toto		2016-02-19		13:30:11		Update		111116-M2009
+Employee		Master Employee		toto		2016-02-19		13:30:11		Update		Change ID
+Employee		Log Salary Employee		toto		2016-02-19		13:30:42		Update		121116-A0719
+Employee		Master Employee		toto		2016-02-19		13:37:52		Update		121116-A0719
+Employee		Master Employee		toto		2016-02-19		13:37:52		Update		Change ID
+Setting		Standard Working		toto		2016-02-19		14:04:03		Update		002,PT SUMISHO GLOBAL LOGISTICS INDONESIA - 2016 => 002,PT SUMISHO GLOBAL LOGISTICS INDONESIA - 2016
+Employee		Log Salary Employee		ratnah		2016-02-19		15:37:41		Update		121116-A0719
+Settings		Holiday		toto		2016-02-19		15:52:48		Update		2016-03-09 => 2016-03-09
+Settings		Holiday		toto		2016-02-19		15:52:59		Update		2016-02-08 => 2016-02-08
+Employee		Master Employee		toto		2016-02-19		16:03:16		Update		121016-A0644
+Employee		Master Employee		toto		2016-02-19		16:03:16		Update		Change ID
+Payroll		Vehicle Allowance		ratnah		2016-02-19		16:14:39		Add		Car
+Employee		Log Salary Employee		ratnah		2016-02-19		16:15:42		Update		121116-A0719
+Payroll		Setting Overtime		toto		2016-02-19		16:49:38		Update		staff-Religiousday-
+Payroll		Setting Overtime		toto		2016-02-19		16:49:39		Update		staff-Religiousday-
+Employee		Log Salary Employee		toto		2016-02-19		16:57:45		Update		121116-A0719
+Employee		Log Salary Employee		toto		2016-02-19		17:02:30		Update		121016-A0644

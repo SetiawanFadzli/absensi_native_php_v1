@@ -1,0 +1,61 @@
+				toto		2016-03-04		08:03:20		Approve		DEM20160303150945
+				dodi		2016-03-04		08:03:26		Approve		DEM20160303150945
+Employee		Memorandum		dodi		2016-03-04		08:09:58		Add		121116-A0719
+Employee		Log Employee Transfer		dodi		2016-03-04		08:10:20		Approve		SP120160304080938
+				dodi		2016-03-04		08:10:26		Approve		DEM20160303150945
+				dodi		2016-03-04		08:10:43		Approve		DEM20160303150945
+				admin		2016-03-04		08:12:36		Approve		DEM20160303150945
+Employee		Memorandum		dodi		2016-03-04		08:12:48		Add		121116-A0719
+Employee		Log Employee Transfer		dodi		2016-03-04		08:12:56		Approve		20160304081222
+				dodi		2016-03-04		08:13:03		Approve		DEM20160303150945
+Organization		Department		dodi		2016-03-04		08:32:52		Add		100
+				admin		2016-03-04		08:35:18		Approve		DEM20160303150945
+				dodi		2016-03-04		08:35:23		Approve		DEM20160303150945
+				admin		2016-03-04		08:35:40		Approve		DEM20160303150945
+				dodi		2016-03-04		08:36:20		Approve		DEM20160303150945
+Employee		Master Employee		dodi		2016-03-04		08:43:48		Add		123456789
+Employee		Master Employee		dodi		2016-03-04		08:43:48		Update		Change ID
+				dodi		2016-03-04		08:51:02		Add		061218-A0356
+Employee		Log Employee Transfer		dodi		2016-03-04		08:51:10		Delete		20160304085038
+				dodi		2016-03-04		08:51:46		Add		061218-A0356
+Employee		Log Employee Transfer		dodi		2016-03-04		08:51:57		Delete		20160304085134
+				admin		2016-03-04		08:56:47		Approve		DEM20160303150945
+				admin		2016-03-04		09:07:39		Approve		DEM20160303150945
+				dodi		2016-03-04		09:42:58		Approve		DEM20160303150945
+				dodi		2016-03-04		09:45:30		Approve		DEM20160303150945
+				admin		2016-03-04		09:45:55		Approve		DEM20160303150945
+				toto		2016-03-04		09:57:05		Approve		DEM20160303150945
+				admin		2016-03-04		10:03:45		Approve		DEM20160303150945
+				admin		2016-03-04		10:14:58		Approve		DEM20160303150945
+		rptadailytsarptdefault.php		admin		2016-03-04		10:54:27		Add		20160304105427
+				dodi		2016-03-04		11:22:49		Approve		DEM20160303150945
+				toto		2016-03-04		13:11:52		Approve		DEM20160303150945
+				toto		2016-03-04		13:11:58		Approve		DEM20160303150945
+				admin		2016-03-04		13:24:18		Approve		DEM20160303150945
+				dodi		2016-03-04		13:25:41		Approve		DEM20160303150945
+Attendance		Overtime Letter		toto		2016-03-04		13:30:12		Delete		20160303090342-121016-A0644
+				dodi		2016-03-04		13:30:14		Approve		DEM20160303150945
+Attendance		Overtime Letter		toto		2016-03-04		13:31:13		Add		121016-A0644
+Attendance		Overtime Letter		toto		2016-03-04		13:31:20		Approved		20160304133113-121016-A0644
+Attendance		Overtime Letter		toto		2016-03-04		13:32:59		Delete		20160304133113-121016-A0644
+Attendance		Overtime Letter		toto		2016-03-04		13:32:59		Delete		20160211_A0644-121016-A0644
+				dodi		2016-03-04		13:35:56		Approve		DEM20160303150945
+				dodi		2016-03-04		13:45:55		Approve		DEM20160303150945
+Attendance		Overtime Letter		toto		2016-03-04		14:00:56		Add		121016-A0644
+Attendance		Overtime Letter		toto		2016-03-04		14:01:04		Approved		20160304140056-121016-A0644
+Attendance		Shift Schedule		dodi		2016-03-04		14:30:23		Add		whstx
+				admin		2016-03-04		14:31:06		Approve		DEM20160303150945
+Attendance		Shift Schedule		dodi		2016-03-04		14:31:08		Add		whstx
+				admin		2016-03-04		15:01:22		Approve		DEM20160303150945
+Setting		Table Shift		admin		2016-03-04		15:01:50		Add / Update		TEST
+Attendance		Shift Schedule		admin		2016-03-04		15:04:13		Add		Staff
+Attendance		Shift Schedule		admin		2016-03-04		15:04:41		Update		Staff | 2016-03-01
+				toto		2016-03-04		15:38:43		Approve		DEM20160303150945
+Attendance		Overtime Letter		admin		2016-03-04		15:47:01		Rejected		20160215_S0702-121116-S0702
+				dodi		2016-03-04		15:58:07		Approve		DEM20160303150945
+				dodi		2016-03-04		16:01:00		Approve		DEM20160303150945
+				dodi		2016-03-04		16:06:00		Approve		DEM20160303150945
+				dodi		2016-03-04		16:12:56		Approve		DEM20160303150945
+				dodi		2016-03-04		16:29:27		Approve		DEM20160303150945
+				dodi		2016-03-04		16:41:24		Approve		DEM20160303150945
+Setting		Standard Work		admin		2016-03-04		16:46:53		Delete		TEST - 

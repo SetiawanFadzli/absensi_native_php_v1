@@ -1,0 +1,5 @@
+Employee		Master Employee		toto		2016-01-21		09:27:43		Update		12006
+Attendance		Leave Permit		toto		2016-01-21		09:41:46		Add		12006
+Attendance		Leave Permit		toto		2016-01-21		09:41:49		Approved		20160121094146-12006
+Attendance		Leave Permit		toto		2016-01-21		10:00:14		Add		12006
+Attendance		Leave Permit		toto		2016-01-21		10:00:45		Approved		20160121100014-12006

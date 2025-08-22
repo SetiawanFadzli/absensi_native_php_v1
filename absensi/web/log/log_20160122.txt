@@ -1,0 +1,155 @@
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		09:35:56		Delete		Master Employee AND Master Personal
+-----		Import Data Master Employee		dodi		2016-01-22		09:36:29				
+-----		Import Data Master Employee		dodi		2016-01-22		09:36:36				
+Organization		Division		dodi		2016-01-22		09:54:13		Add		006
+Organization		Department		dodi		2016-01-22		10:22:50		Delete		001
+Organization		Department		dodi		2016-01-22		10:23:08		Add		001
+Organization		Department		dodi		2016-01-22		10:26:12		Delete		002
+Organization		Department		dodi		2016-01-22		10:26:39		Add		002
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		4010
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		4009
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		4008
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		4007
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		4006
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		4005
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		4004
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		4003
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		4002
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		4001
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		3009
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		3008
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		3007
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		3006
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		3005
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		3004
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		3003
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		3002
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		3001
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		2002
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		2001
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		1004
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		1003
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		1002
+Organization		Department		dodi		2016-01-22		10:59:03		Delete		1001
+Organization		Department		dodi		2016-01-22		10:59:12		Delete		006
+Organization		Department		dodi		2016-01-22		10:59:12		Delete		005
+Organization		Department		dodi		2016-01-22		10:59:12		Delete		004
+Organization		Department		dodi		2016-01-22		10:59:12		Delete		003
+Organization		Department		dodi		2016-01-22		10:59:12		Delete		002
+Organization		Department		dodi		2016-01-22		10:59:12		Delete		001
+Organization		Division		dodi		2016-01-22		10:59:35		Update		003 => 003
+Employee		Master Employee		dodi		2016-01-22		13:49:56		Add		10024
+Setting		Currency		admin		2016-01-22		14:08:32		Delete		USD
+Setting		Currency		admin		2016-01-22		14:08:57		Delete		USD
+Organization		Position		dodi		2016-01-22		14:48:38		Delete		014
+Organization		Position		dodi		2016-01-22		14:48:38		Delete		013
+Organization		Position		dodi		2016-01-22		14:48:38		Delete		012
+Organization		Position		dodi		2016-01-22		14:48:38		Delete		011
+Organization		Position		dodi		2016-01-22		14:48:38		Delete		010
+Organization		Position		dodi		2016-01-22		14:48:38		Delete		009
+Organization		Position		dodi		2016-01-22		14:48:38		Delete		008
+Organization		Position		dodi		2016-01-22		14:48:38		Delete		007
+Organization		Position		dodi		2016-01-22		14:48:38		Delete		006
+Organization		Position		dodi		2016-01-22		14:48:38		Delete		005
+Organization		Position		dodi		2016-01-22		14:48:38		Delete		004
+Organization		Position		dodi		2016-01-22		14:48:38		Delete		003
+Organization		Position		dodi		2016-01-22		14:48:38		Delete		002
+Organization		Position		dodi		2016-01-22		14:48:38		Delete		001
+Organization		Position		dodi		2016-01-22		14:49:16		Delete		
+Employee		Master Employee		dodi		2016-01-22		14:50:53		Delete		Master Employee AND Master Personal
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		025
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		024
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		023
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		022
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		021
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		020
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		019
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		018
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		017
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		016
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		015
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		014
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		013
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		012
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		011
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		010
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		009
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		008
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		007
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		006
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		005
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		004
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		003
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		002
+Organization		Position		dodi		2016-01-22		14:51:08		Delete		001
+-----		Import Data Master Employee		dodi		2016-01-22		15:36:50				
+-----		Import Data Master Employee		dodi		2016-01-22		15:40:21				
+-----		Import Data Master Employee		dodi		2016-01-22		15:45:58				
+-----		Import Data Master Employee		dodi		2016-01-22		15:47:06				
+-----		Import Data Master Employee		dodi		2016-01-22		15:48:02				
+-----		Log Work Experience Employee		dodi		2016-01-22		15:53:12				
+-----		Import Data Master Employee		dodi		2016-01-22		15:54:26				
+-----		Import Data Master Employee		dodi		2016-01-22		15:56:31				
+-----		Import Data Master Employee		dodi		2016-01-22		15:57:09				
+-----		Import Data Master Employee		dodi		2016-01-22		16:00:43				
+-----		Import Data Master Employee		dodi		2016-01-22		16:03:20				
+-----		Import Data Master Employee		dodi		2016-01-22		16:04:24				
+-----		Import Data Master Employee		dodi		2016-01-22		16:07:41				
+Employee		Master Employee		dodi		2016-01-22		16:08:20		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		16:08:20		Delete		Master Employee AND Master Personal
+Organization		Division		dodi		2016-01-22		16:09:12		Update		002 => 002
+-----		Import Data Master Employee		dodi		2016-01-22		16:10:45				
+-----		Import Data Master Employee		dodi		2016-01-22		16:11:34				
+-----		Import Data Master Employee		dodi		2016-01-22		16:12:12				
+-----		Import Data Master Employee		dodi		2016-01-22		16:12:30				
+-----		Import Data Master Employee		dodi		2016-01-22		16:16:05				
+-----		Import Data Master Employee		dodi		2016-01-22		16:19:24				
+-----		Import Data Master Employee		dodi		2016-01-22		16:19:41				
+-----		Import Data Master Employee		dodi		2016-01-22		16:22:26				
+-----		Import Data Master Employee		dodi		2016-01-22		16:24:41				
+-----		Import Data Master Employee		dodi		2016-01-22		16:28:25				
+-----		Import Data Master Employee		dodi		2016-01-22		16:30:56				
+-----		Import Data Master Employee		dodi		2016-01-22		16:32:34				
+-----		Import Data Master Employee		dodi		2016-01-22		16:46:06				
+-----		Import Data Master Employee		dodi		2016-01-22		16:46:52				
+Employee		Master Employee		dodi		2016-01-22		16:47:04		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-22		16:47:04		Delete		Master Employee AND Master Personal
+-----		Import Data Master Employee		dodi		2016-01-22		16:47:20				

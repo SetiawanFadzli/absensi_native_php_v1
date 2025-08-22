@@ -1,0 +1,18 @@
+Organization		Company		admin		2016-02-11		08:31:01		Update		002 => 002
+Update		Change ID Company		admin		2016-02-11		08:31:01				
+Attendance		Leave		admin		2016-02-11		08:34:41		Update		S2 => S2
+Attendance		Leave		admin		2016-02-11		08:35:02		Update		S2 => S2
+Employee		Log Contracts Employee		admin		2016-02-11		08:40:03		Add		121116-A0719
+Employee		Log Contracts Employee		admin		2016-02-11		08:40:47		Update		121116-A0719
+-----		Import Data Master Employee		toto		2016-02-11		09:59:35				
+-----		Import Data Master Employee		toto		2016-02-11		10:10:20				
+-----		Import Data Master Employee		toto		2016-02-11		10:26:48				
+-----		Import Data Master Employee		toto		2016-02-11		10:35:21				
+-----		Import Data Master Employee		toto		2016-02-11		10:58:50				
+Employee		Master Personal Employee		toto		2016-02-11		11:17:51		Update		121116-A0719
+-----		Import Data Master Employee		toto		2016-02-11		11:21:42				
+-----		Import Data Master Employee		toto		2016-02-11		11:39:03				
+-----		Import Data Master Employee		toto		2016-02-11		11:43:55				
+-----		Import Data Master Employee		toto		2016-02-11		13:50:40				
+Attendance		Overtime Letter		admin		2016-02-11		15:16:25		Add		121116-A0719
+Attendance		Overtime Letter		admin		2016-02-11		15:16:30		Approved		20160211151625-121116-A0719

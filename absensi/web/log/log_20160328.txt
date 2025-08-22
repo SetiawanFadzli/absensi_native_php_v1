@@ -1,0 +1,10 @@
+Attendance		Overtime Letter		toto		2016-03-28		08:22:33		Delete		20160323163846-990312-H126
+Attendance		Overtime Letter		toto		2016-03-28		08:23:12		Add		990312-H126
+Attendance		Overtime Letter		toto		2016-03-28		08:24:28		Delete		20160328082312-990312-H126
+Attendance		Overtime Letter		toto		2016-03-28		08:25:00		Add		990312-H126
+Attendance		Overtime Letter		toto		2016-03-28		08:26:40		Delete		20160328082500-990312-H126
+Attendance		Overtime Letter		toto		2016-03-28		08:27:12		Add		990312-H126
+Setting		Table Shift		toto		2016-03-28		11:49:20		Add / Update		DRIVER
+Attendance		Overtime Letter		toto		2016-03-28		16:15:59		Rejected		20160123_S0317-041216-S0317
+Attendance		Overtime Letter		toto		2016-03-28		16:16:24		Update		041216-S0317
+Setting		Table Shift		admin		2016-03-28		16:48:23		Add / Update		KLCTRK

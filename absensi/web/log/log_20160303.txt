@@ -1,0 +1,82 @@
+		rptadailytsarptdefault.php		toto		2016-03-03		08:22:52		Add		20160303082252
+Employee		Master Employee		dodi		2016-03-03		08:39:48		Update		051205-T0335
+Employee		Master Employee		dodi		2016-03-03		08:39:48		Update		Change ID
+Employee		Master Employee		dodi		2016-03-03		08:42:26		Update		080107-R0386
+Employee		Master Employee		dodi		2016-03-03		08:42:26		Update		Change ID
+Employee		Master Employee		dodi		2016-03-03		08:46:25		Update		080107-R0386
+Employee		Master Employee		dodi		2016-03-03		08:46:25		Update		Change ID
+Employee		Master Employee		dodi		2016-03-03		08:47:55		Update		061218-A0356
+Employee		Master Employee		dodi		2016-03-03		08:47:55		Update		Change ID
+Employee		Master Employee		dodi		2016-03-03		08:48:22		Update		130819-R0889
+Employee		Master Employee		dodi		2016-03-03		08:48:22		Update		Change ID
+Employee		Master Employee		dodi		2016-03-03		08:48:48		Update		130819-R0889
+Employee		Master Employee		dodi		2016-03-03		08:48:48		Update		Change ID
+Employee		Master Employee		dodi		2016-03-03		08:49:39		Update		981015-Y0108
+Employee		Master Employee		dodi		2016-03-03		08:49:39		Update		Change ID
+Employee		Master Employee		dodi		2016-03-03		08:50:08		Update		971215-A099
+Employee		Master Employee		dodi		2016-03-03		08:50:08		Update		Change ID
+Employee		Master Employee		dodi		2016-03-03		08:53:04		Update		150129-B6121
+Employee		Master Employee		dodi		2016-03-03		08:53:04		Update		Change ID
+Employee		Master Employee		dodi		2016-03-03		08:53:24		Update		980301-Y0102
+Employee		Master Employee		dodi		2016-03-03		08:53:24		Update		Change ID
+Employee		Master Employee		dodi		2016-03-03		08:54:02		Update		000401-S0161
+Employee		Master Employee		dodi		2016-03-03		08:54:02		Update		Change ID
+		rptadailytsarptdefault.php		toto		2016-03-03		09:03:42		Add		121016-A0644
+		rptadailytsarptdefault.php		toto		2016-03-03		09:03:42		Add		121016-A0644
+		rptadailytsarptdefault.php		toto		2016-03-03		09:26:11		Add		121016-A0644
+		rptadailytsarptdefault.php		toto		2016-03-03		09:27:52		Add		121016-A0644
+		rptadailytsarptdefault.php		toto		2016-03-03		09:39:42		Add		121016-A0644
+Attendance		Shift Change		toto		2016-03-03		09:42:25		Add		20160303094225
+Attendance		Shift Change		toto		2016-03-03		09:51:56		Add		20160303095156
+		rptadailytsarptdefault.php		admin		2016-03-03		09:51:57		Add		20160303095157
+Attendance		Shift Change		toto		2016-03-03		09:55:38		Add		20160303095538
+Attendance		Shift Change		toto		2016-03-03		09:58:06		Add		20160303095806
+Attendance		Shift Change		toto		2016-03-03		10:07:04		Add		20160303100704
+Attendance		Shift Change		toto		2016-03-03		10:08:32		Add		20160303100832
+Attendance		Shift Change		toto		2016-03-03		10:27:45		Add		20160303102745
+Attendance		Shift Change		toto		2016-03-03		10:28:32		Add		20160303102832
+Attendance		Shift Change		toto		2016-03-03		10:29:40		Add		20160303102940
+Attendance		Shift Change		toto		2016-03-03		10:30:12		Add		20160303103012
+-----		Import Data Master Employee Training		dodi		2016-03-03		10:37:58				
+-----		Import Data Master Employee Training		dodi		2016-03-03		10:54:48				
+-----		Import Data Master Employee Training		dodi		2016-03-03		11:07:37				
+Employee		Log Courses/Training/Seminar Employee		dodi		2016-03-03		11:08:13		Update		940823-Y0010
+Employee		Log Courses/Training/Seminar Employee		dodi		2016-03-03		11:10:14		Update		940823-Y0010
+Employee		Log Courses/Training/Seminar Employee		dodi		2016-03-03		11:16:31		Update		940823-Y0010
+-----		Import Data Master Employee Training		dodi		2016-03-03		11:18:39				
+				admin		2016-03-03		14:45:35		Approve		PRO20160303141426
+				admin		2016-03-03		14:46:26		Approve		PRO20160303141426
+				admin		2016-03-03		14:46:56		Approve		PRO20160303141426
+				dodi		2016-03-03		14:51:03		Approve		PRO20160303141426
+				dodi		2016-03-03		14:55:30		Approve		PRO20160303141426
+				dodi		2016-03-03		14:55:55		Approve		PRO20160303141426
+				dodi		2016-03-03		14:56:17		Approve		PRO20160303141426
+				admin		2016-03-03		14:57:48		Approve		PRO20160303141426
+				admin		2016-03-03		15:04:52		Approve		PRO20160303141426
+				admin		2016-03-03		15:05:59		Approve		PRO20160303145213
+				admin		2016-03-03		15:06:08		Approve		PRO20160303145213
+				admin		2016-03-03		15:06:35		Approve		PRO20160303145213
+				admin		2016-03-03		15:06:52		Approve		PRO20160303145213
+				admin		2016-03-03		15:06:57		Approve		PRO20160303145213
+				dodi		2016-03-03		15:09:59		Approve		DEM20160303150945
+				dodi		2016-03-03		15:27:51		Approve		DEM20160303150945
+				dodi		2016-03-03		15:34:31		Approve		DEM20160303150945
+				dodi		2016-03-03		15:38:46		Approve		DEM20160303150945
+				dodi		2016-03-03		15:45:22		Approve		DEM20160303150945
+				dodi		2016-03-03		15:49:18		Approve		DEM20160303150945
+				dodi		2016-03-03		15:50:50		Approve		DEM20160303150945
+				dodi		2016-03-03		15:52:32		Approve		DEM20160303150945
+				dodi		2016-03-03		15:53:51		Approve		DEM20160303150945
+				dodi		2016-03-03		15:55:23		Approve		DEM20160303150945
+				dodi		2016-03-03		15:56:00		Approve		DEM20160303150945
+				dodi		2016-03-03		16:02:18		Approve		DEM20160303150945
+				dodi		2016-03-03		16:03:02		Approve		DEM20160303150945
+				dodi		2016-03-03		16:03:25		Approve		DEM20160303150945
+				dodi		2016-03-03		16:03:45		Approve		DEM20160303150945
+				dodi		2016-03-03		16:25:36		Approve		DEM20160303150945
+Attendance		Leave		dodi		2016-03-03		16:53:14		Update		T2 => T2
+				admin		2016-03-03		17:01:06		Approve		DEM20160303150945
+Attendance		Leave Permit		dodi		2016-03-03		17:09:51		Add		121116-A0729
+Attendance		Leave Permit		dodi		2016-03-03		17:10:09		Delete		20160303092611-121016-A0644
+Attendance		Leave Permit		dodi		2016-03-03		17:10:09		Delete		20160303090342-121016-A0644
+				dodi		2016-03-03		17:20:23		Approve		DEM20160303150945

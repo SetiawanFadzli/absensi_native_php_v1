@@ -1,0 +1,45 @@
+Payroll		Education Allowance		bon		2015-10-28		14:23:12		Add		All
+Payroll		Education Allowance		bon		2015-10-28		14:23:48		Add		All
+Payroll		Education Allowance		bon		2015-10-28		14:24:37		Add		All
+Payroll		Education Allowance		bon		2015-10-28		14:27:37		Update		All
+Payroll		Meal Allowance		bon		2015-10-28		14:32:13		Add		Manager
+Payroll		Meal Allowance		bon		2015-10-28		14:32:30		Update		Manager
+Payroll		Meal Allowance		bon		2015-10-28		14:32:36		Update		Manager
+Payroll		Family Allowance		bon		2015-10-28		14:36:56		Add		All
+Payroll		Family Allowance		bon		2015-10-28		14:37:40		Add		All
+Payroll		Family Allowance		bon		2015-10-28		14:37:50		Add		All
+Payroll		Family Allowance		bon		2015-10-28		14:38:24		Add		All
+Payroll		House Allowance		bon		2015-10-28		14:41:38		Add		All
+Payroll		Meal Allowance		bon		2015-10-28		14:42:13		Update		All
+Payroll		Meal Allowance		bon		2015-10-28		14:45:05		Update		All
+Payroll		Position Allowance		bon		2015-10-28		14:57:18		Add		Manager
+Payroll		Position Allowance		bon		2015-10-28		15:01:58		Add		Manager
+Payroll		Position Allowance		bon		2015-10-28		15:02:38		Add		Staff
+Payroll		Service Allowance		bon		2015-10-28		15:02:55		Delete		All-2014-01-01-2020-12-31
+Payroll		Service Allowance		bon		2015-10-28		15:03:07		Delete		All-2014-01-01-2020-12-31
+Payroll		Service Allowance		bon		2015-10-28		15:03:42		Delete		All-2014-01-01-2020-12-31
+Payroll		Service Allowance		bon		2015-10-28		15:04:47		Add		All
+Payroll		Service Allowance		bon		2015-10-28		15:05:56		Update		All | 2010-01-01
+Payroll		Service Allowance		bon		2015-10-28		15:06:28		Update		All | 2010-01-01
+Payroll		Transport Allowance		bon		2015-10-28		15:07:58		Delete		Staff-2014-01-01-2025-01-31
+Payroll		Transport Allowance		bon		2015-10-28		15:07:58		Delete		Staff-2000-01-01-2020-12-31
+Payroll		Transport Allowance		bon		2015-10-28		15:08:35		Add		All
+Payroll		Union		bon		2015-10-28		15:13:37		Add		All
+Payroll		THR Table		bon		2015-10-28		15:25:36		Add		All
+Payroll		THR Table		bon		2015-10-28		15:26:23		Update		All
+Payroll		THR Table		bon		2015-10-28		15:26:29		Update		All
+Employee		Log Salary Employee		bon		2015-10-28		15:27:32		Update		12006
+Employee		Log Salary Employee		bon		2015-10-28		15:30:03		Update		12006
+Employee		Log Salary Employee		bon		2015-10-28		15:31:29		Update		12006
+Employee		Log Salary Employee		bon		2015-10-28		15:32:23		Update		12006
+Employee		Log Salary Employee		bon		2015-10-28		15:33:36		Update		12006
+Employee		Log Salary Employee		bon		2015-10-28		15:35:26		Update		12006
+Employee		Log Salary Employee		bon		2015-10-28		15:36:38		Update		12006
+Employee		Log Salary Employee		bon		2015-10-28		15:37:15		Update		12006
+Employee		Log Salary Employee		bon		2015-10-28		15:39:22		Update		12006
+Employee		Log Salary Employee		bon		2015-10-28		15:40:58		Update		12006
+Employee		Log Salary Employee		bon		2015-10-28		15:42:59		Update		12006
+Payroll		Education Allowance		bon		2015-10-28		15:52:44		Update		All
+Payroll		Family Allowance		bon		2015-10-28		15:53:42		Update		All
+Payroll		Family Allowance		bon		2015-10-28		16:02:39		Update		All
+Payroll		Family Allowance		bon		2015-10-28		16:02:49		Update		All

@@ -1,0 +1,27 @@
+Employee		Master Employee		bon		2015-10-29		08:24:08		Update		12006
+Employee		Master Employee		bon		2015-10-29		08:38:05		Update		12006
+Employee		Master Employee		bon		2015-10-29		09:01:27		Update		12006
+Employee		Master Employee		bon		2015-10-29		09:02:44		Update		12006
+Employee		Master Employee		bon		2015-10-29		09:03:03		Update		12006
+Payroll		Transport Allowance		bon		2015-10-29		13:12:19		Add		Manager
+Payroll		Meal Allowance		bon		2015-10-29		13:13:01		Add		Manager
+Payroll		Meal Allowance		bon		2015-10-29		13:24:08		Update		Staff
+Payroll		Meal Allowance		bon		2015-10-29		13:25:15		Update		Staff
+Employee		Log Salary Employee		bon		2015-10-29		13:31:28		Update		12006
+Employee		Log Salary Employee		bon		2015-10-29		13:31:47		Update		12006
+Payroll		Transport Allowance		bon		2015-10-29		13:32:18		Update		Staff
+Payroll		Setting Level Transaction		bon		2015-10-29		13:58:04		Delete		-Staff1
+Payroll		Setting Level Transaction		bon		2015-10-29		13:58:04		Delete		-Kadiv
+Payroll		Setting Level Transaction		bon		2015-10-29		13:58:04		Delete		-Direksi
+Payroll		Setting Level Transaction		bon		2015-10-29		14:01:21		Delete		Staff1-HST,PT. Hastings Mitratama
+Payroll		Setting Level Transaction		bon		2015-10-29		14:01:21		Delete		Kadiv-HST,PT. Hastings Mitratama
+Payroll		Setting Level Transaction		bon		2015-10-29		14:01:21		Delete		Direksi-HST,PT. Hastings Mitratama
+Payroll		Meal Deduction		bon		2015-10-29		14:30:20		Add		Manager
+Payroll		Meal Deduction		bon		2015-10-29		14:30:50		Add		Manager
+Payroll		Meal Deduction		bon		2015-10-29		14:33:03		Add		Manager
+Payroll		Meal Deduction		bon		2015-10-29		14:37:58		Add		Manager
+Payroll		Meal Deduction		bon		2015-10-29		14:38:39		Update		Staff
+Payroll		Meal Deduction		bon		2015-10-29		14:39:01		Update		Staff-2
+Payroll		Meal Deduction		bon		2015-10-29		14:39:39		Add		Manage-2
+Payroll		Meal Deduction		bon		2015-10-29		14:39:58		Update		Staff
+Payroll		Meal Deduction		bon		2015-10-29		14:40:06		Update		Staff-2

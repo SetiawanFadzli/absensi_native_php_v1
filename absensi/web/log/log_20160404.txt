@@ -1,0 +1,5 @@
+Payroll		Vehicle Allowance		dodi		2016-04-04		08:48:01		Add		VCar
+Payroll		Setting Overtime		toto		2016-04-04		10:26:56		Update		Staff-Religiousday-
+Setting		Table Shift		toto		2016-04-04		10:29:34		Add / Update		SHIFTTRK2
+Attendance		Overtime Letter		user1		2016-04-04		15:16:36		Add		121116-A0729
+Attendance		Overtime Letter		user1		2016-04-04		15:20:33		Delete		20160404151636-121116-A0729

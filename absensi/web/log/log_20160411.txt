@@ -1,0 +1,42 @@
+				toto		2016-04-11		08:03:54		Approve		PRO20160405084635
+				dodi		2016-04-11		08:07:20		Approve		PRO20160405084635
+				dodi		2016-04-11		08:40:08		Approve		PRO20160405084635
+				dodi		2016-04-11		08:40:24		Approve		PRO20160405084635
+				eko		2016-04-11		08:41:04		Approve		PRO20160405084635
+				admin		2016-04-11		08:41:28		Approve		PRO20160405084635
+				della		2016-04-11		08:43:20		Approve		PRO20160405084635
+				dodi		2016-04-11		09:44:30		Approve		PRO20160405084635
+				dodi		2016-04-11		09:45:52		Approve		PRO20160405084635
+				dodi		2016-04-11		09:46:19		Approve		PRO20160405084635
+				dodi		2016-04-11		10:08:39		Approve		PRO20160405084635
+-----		Import Data Loan request		dodi		2016-04-11		10:11:45				
+-----		Import Data Loan request		dodi		2016-04-11		10:12:03				
+				toto		2016-04-11		10:35:21		Approve		PRO20160405084635
+				toto		2016-04-11		10:39:08		Approve		PRO20160405084635
+				dodi		2016-04-11		11:14:24		Approve		PRO20160405084635
+				admin		2016-04-11		11:15:25		Approve		PRO20160405084635
+				mila		2016-04-11		11:18:59		Approve		PRO20160405084635
+				della		2016-04-11		11:19:45		Approve		PRO20160405084635
+				admin		2016-04-11		11:20:05		Approve		PRO20160405084635
+				della		2016-04-11		11:22:02		Approve		PRO20160405084635
+				della		2016-04-11		11:26:32		Approve		PRO20160405084635
+				asen		2016-04-11		11:27:03		Approve		PRO20160405084635
+				admin		2016-04-11		11:27:19		Approve		PRO20160405084635
+				sri		2016-04-11		11:28:25		Approve		PRO20160405084635
+				joko		2016-04-11		11:31:11		Approve		PRO20160405084635
+				admin		2016-04-11		11:31:27		Approve		PRO20160405084635
+				asen		2016-04-11		11:31:31		Approve		PRO20160405084635
+				sri		2016-04-11		11:31:46		Approve		PRO20160405084635
+				eko		2016-04-11		11:32:05		Approve		PRO20160405084635
+				della		2016-04-11		11:32:16		Approve		PRO20160405084635
+				admin		2016-04-11		11:33:19		Approve		PRO20160405084635
+				dodi		2016-04-11		13:03:16		Approve		PRO20160405084635
+				dodi		2016-04-11		14:21:04		Approve		PRO20160405084635
+				admin		2016-04-11		15:08:42		Approve		PRO20160405084635
+				toto		2016-04-11		15:45:11		Approve		PRO20160405084635
+-----		Import Data Loan request		dodi		2016-04-11		16:15:13				
+-----		Import Data Loan request		dodi		2016-04-11		16:15:30				
+-----		Import Data Loan request		dodi		2016-04-11		16:18:50				
+				admin		2016-04-11		16:21:41		Approve		PRO20160405084635
+				dodi		2016-04-11		16:57:21		Approve		PRO20160405084635
+				dodi		2016-04-11		17:04:11		Approve		PRO20160405084635

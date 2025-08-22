@@ -1,0 +1,5 @@
+admin		Admin		Access Employee		Add/Update Group Access Employee -> novan
+admin		Admin		Access Employee		Add/Update Group Access Employee -> novan
+admin		Admin		Access Menu		Add/Update Group Access Menu -> adminNovan
+novan		Admin		tbsecusrmgta.php		Add User Management -> adminNovan
+admin		Admin		Access Employee		Add/Update Group Access Employee -> novan

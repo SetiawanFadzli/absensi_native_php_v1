@@ -1,0 +1,13 @@
+admin		Admin		Access Employee		Add/Update Group Access Employee -> adminKLC
+admin		Admin		Access Menu		Add/Update Group Access Menu -> adminKLC
+admin		Admin		Access Menu		Add/Update Group Access Menu -> adminKLC
+nvn		Admin		Manage User		Add User Management -> adminKLC
+nvn		Admin		Manage User		Update User Management -> adminKLC
+nvn		Admin		Manage User		Update User Management -> adminKLC
+admin		Admin		Access Employee		Add/Update Group Access Employee -> adminKLC
+nvn		Admin		Manage User		Update User Management -> adminKLC
+admin		Admin		Access Menu		Add/Update Group Access Menu -> adminKLC
+admin		Admin		Access Employee		Add/Update Group Access Employee -> adminKLC
+admin		Admin		Access Employee		Add/Update Group Access Employee -> adminKLC
+admin		Admin		Access Employee		Add/Update Group Access Employee -> adminKLC
+nvn		Admin		Manage User		Update User Management -> adminKLC

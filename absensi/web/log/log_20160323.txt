@@ -1,0 +1,13 @@
+Employee		Master Employee		toto		2016-03-23		07:36:34		Update		121016-A0644
+Employee		Master Employee		toto		2016-03-23		07:36:34		Update		Change ID
+Setting		Table Shift		toto		2016-03-23		07:37:31		Add / Update		TRUCKING
+Setting		Table Shift		toto		2016-03-23		07:37:51		Add / Update		TRUCKING
+Employee		Master Employee		toto		2016-03-23		08:00:13		Update		121116-A0714
+Employee		Master Employee		toto		2016-03-23		08:00:13		Update		Change ID
+Setting		Table Shift		toto		2016-03-23		08:02:06		Add / Update		TRUCKING
+Attendance		Overtime Letter		dodi		2016-03-23		14:31:29		Delete		20160205_H126-990312-H126
+Attendance		Overtime Letter		dodi		2016-03-23		14:32:08		Add		990312-H126
+Attendance		Overtime Letter		dodi		2016-03-23		14:32:58		Add		990312-H126
+Attendance		Overtime Letter		dodi		2016-03-23		16:37:17		Delete		20160323143208-990312-H126
+Attendance		Overtime Letter		dodi		2016-03-23		16:38:12		Delete		20160323143258-990312-H126
+Attendance		Overtime Letter		dodi		2016-03-23		16:38:46		Add		990312-H126

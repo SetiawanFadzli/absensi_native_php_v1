@@ -1,0 +1,56 @@
+				admin		2016-05-20		08:07:01		Approve		PRO20160419165637
+-----		Import Data Master Employee		admin		2016-05-20		08:36:03				
+-----		Import Data Master Employee		admin		2016-05-20		08:40:33				
+-----		IMPORT CARD		admin		2016-05-20		08:41:02				
+-----		IMPORT CARD		admin		2016-05-20		08:42:12				
+-----		Import Data Master Employee		admin		2016-05-20		08:44:35				
+-----		Import Data Master Employee		admin		2016-05-20		08:45:12				
+-----		Import Data Master Employee		admin		2016-05-20		08:46:53				
+-----		Import Data Master Employee		admin		2016-05-20		08:47:28				
+-----		IMPORT CARD		admin		2016-05-20		08:47:49				
+-----		Import Data Master Employee		admin		2016-05-20		08:53:32				
+-----		Import Data Master Employee		admin		2016-05-20		08:53:53				
+-----		Import Data Master Employee		admin		2016-05-20		08:54:20				
+-----		Import Data Master Employee		admin		2016-05-20		08:55:41				
+-----		Import Data Master Employee		admin		2016-05-20		08:56:02				
+-----		Import Data Master Employee		admin		2016-05-20		09:00:38				
+-----		Import Data Master Employee		admin		2016-05-20		09:03:27				
+-----		IMPORT CARD		admin		2016-05-20		09:03:48				
+				admin		2016-05-20		09:40:50		Approve		PRO20160419165637
+				admin		2016-05-20		09:41:47		Approve		PRO20160419165637
+				admin		2016-05-20		09:44:25		Approve		PRO20160419165637
+				admin		2016-05-20		09:44:43		Approve		PRO20160419165637
+				admin		2016-05-20		09:54:59		Approve		PRO20160419165637
+				admin		2016-05-20		09:59:04		Approve		PRO20160419165637
+				admin		2016-05-20		10:03:57		Approve		PRO20160419165637
+				admin		2016-05-20		10:14:10		Approve		PRO20160419165637
+				admin		2016-05-20		10:15:21		Approve		PRO20160419165637
+				admin		2016-05-20		10:15:44		Approve		PRO20160419165637
+				admin		2016-05-20		10:47:14		Approve		PRO20160419165637
+				admin		2016-05-20		10:48:11		Approve		PRO20160419165637
+				admin		2016-05-20		10:48:33		Approve		PRO20160419165637
+				admin		2016-05-20		11:22:18		Approve		PRO20160419165637
+				admin		2016-05-20		13:11:56		Approve		PRO20160419165637
+				admin		2016-05-20		13:50:46		Approve		PRO20160419165637
+				admin		2016-05-20		13:57:23		Approve		PRO20160419165637
+				admin		2016-05-20		13:58:42		Approve		PRO20160419165637
+				admin		2016-05-20		14:20:18		Approve		PRO20160419165637
+				admin		2016-05-20		14:22:13		Approve		PRO20160419165637
+Employee		Master Employee		admin		2016-05-20		14:22:45		Update		ID010105795
+Employee		Master Employee		admin		2016-05-20		14:22:45		Update		Change ID
+				admin		2016-05-20		14:23:06		Approve		PRO20160419165637
+				admin		2016-05-20		14:23:36		Approve		PRO20160419165637
+Employee		Master Employee		admin		2016-05-20		14:33:09		Update		ID010406069
+Employee		Master Employee		admin		2016-05-20		14:33:09		Update		Change ID
+Employee		Master Employee		admin		2016-05-20		14:40:17		Update		ID011407441
+Employee		Master Employee		admin		2016-05-20		14:40:17		Update		Change ID
+Employee		Master Employee		admin		2016-05-20		14:43:48		Update		ID011307306
+Employee		Master Employee		admin		2016-05-20		14:43:48		Update		Change ID
+				admin		2016-05-20		14:49:43		Approve		PRO20160419165637
+				admin		2016-05-20		14:52:03		Approve		PRO20160419165637
+				admin		2016-05-20		09:03:54		Approve		PRO20160419165637
+				admin		2016-05-20		04:27:02		Approve		PRO20160419165637
+				admin		2016-05-20		16:32:23		Approve		PRO20160419165637
+				admin		2016-05-20		16:34:54		Approve		PRO20160419165637
+				admin		2016-05-20		16:41:11		Approve		PRO20160419165637
+				admin		2016-05-20		16:42:19		Approve		PRO20160419165637

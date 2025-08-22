@@ -1,0 +1,9 @@
+admin		Admin		Access Employee		Add/Update Group Access Employee -> SPVTRK
+admin		Admin		Access Menu		Add/Update Group Access Menu -> SPVTRK
+dewi		Admin		Manage User		Add User Management -> SPVTRK
+admin		Admin		Access Menu		Add/Update Group Access Menu -> picinput
+admin		Admin		Access Employee		Add/Update Group Access Employee -> eko
+eko		Admin		Manage User		Update User Management -> picinput
+eko		Admin		Manage User		Update User Management -> picinput
+admin		Admin		Access Employee		Add/Update Group Access Employee -> SPVTRK
+Azzli		Admin		tbsecusrmgta.php		Add User Management -> admin

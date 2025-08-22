@@ -1,0 +1,9 @@
+				admin		2016-08-09		14:23:58		Approve		PRO20160419165637
+				admin		2016-08-09		11:44:22		Approve		PRO20160419165637
+				admin		2016-08-09		13:44:16		Approve		PRO20160419165637
+Setting		Holiday		admin		2016-08-09		14:03:42		Delete		2016-07-04 => Cuti Bersama Idul Fitri 2016
+Setting		Holiday		admin		2016-08-09		14:03:42		Delete		2016-07-08 => Cuti Bersama Idul Fitri 2016
+Settings		Holiday		admin		2016-08-09		14:03:54		Add		2016-08-04
+Settings		Holiday		admin		2016-08-09		14:04:51		Update		2016-08-04 => 2016-07-04
+Settings		Holiday		admin		2016-08-09		14:06:36		Update		2016-07-04 => 2016-07-04
+Settings		Holiday		admin		2016-08-09		14:06:43		Update		2016-07-04 => 2016-07-04

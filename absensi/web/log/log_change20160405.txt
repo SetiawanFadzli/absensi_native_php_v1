@@ -1,0 +1,11 @@
+admin		Admin		Access Menu		Add/Update Group Access Menu -> Leader
+admin		Admin		Access Employee		Add/Update Group Access Employee -> LeaderTrucking
+adman		Admin		Manage User		Add User Management -> Leader
+adman		Admin		Manage User		Update User Management -> Leader
+adman		Admin		Manage User		Update User Management -> Leader
+admin		Admin		Access Employee		Add/Update Group Access Employee -> LeaderTrucking
+admin		Admin		Access Menu		Add/Update Group Access Menu -> Leader
+admin		Admin		Access Menu		Add/Update Group Access Menu -> Leader
+admin		Admin		Access Menu		Add/Update Group Access Menu -> Leader
+admin		Admin		Access Menu		Add/Update Group Access Menu -> Leader
+admin		Admin		Access Employee		Add/Update Group Access Employee -> LeaderTrucking

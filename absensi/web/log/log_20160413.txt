@@ -1,0 +1,53 @@
+				admin		2016-04-13		08:05:17		Approve		PRO20160405084635
+				eko		2016-04-13		08:06:02		Approve		PRO20160405084635
+Attendance		Overtime Letter		eko		2016-04-13		08:06:31		Delete		20160407-A0990-131125-A0990
+				admin		2016-04-13		08:11:30		Approve		PRO20160405084635
+				aang		2016-04-13		08:13:10		Approve		PRO20160405084635
+				eko		2016-04-13		08:16:43		Approve		PRO20160405084635
+				dodi		2016-04-13		08:21:06		Approve		PRO20160405084635
+				dodi		2016-04-13		08:38:26		Approve		PRO20160405084635
+Attendance		Overtime Letter		dodi		2016-04-13		08:39:31		Add		121116-A0719
+Attendance		Overtime Letter		dodi		2016-04-13		08:40:00		Delete		20160413-A0719-121116-A0719
+Attendance		Overtime Letter		dodi		2016-04-13		08:42:00		Add		121116-A0719
+Attendance		Overtime Letter		dodi		2016-04-13		08:43:15		Rejected		20160413-A0719-121116-A0719
+Attendance		Overtime Letter		dodi		2016-04-13		08:44:56		Delete		20160413-A0719-121116-A0719
+				dodi		2016-04-13		08:47:44		Approve		PRO20160405084635
+				joko		2016-04-13		08:48:09		Approve		PRO20160405084635
+				admin		2016-04-13		08:48:34		Approve		PRO20160405084635
+				yudi		2016-04-13		08:49:32		Approve		PRO20160405084635
+				dodi		2016-04-13		10:43:52		Approve		PRO20160405084635
+				admin		2016-04-13		10:54:38		Approve		PRO20160405084635
+				dodi		2016-04-13		11:17:40		Approve		PRO20160405084635
+Attendance		Overtime Letter		dodi		2016-04-13		11:47:46		Add		121116-A0719
+Attendance		Overtime Letter		dodi		2016-04-13		11:48:56		Rejected		20160413-A0719-121116-A0719
+Attendance		Overtime Letter		dodi		2016-04-13		11:49:45		Approved		20160413-A0719-121116-A0719
+Attendance		Overtime Letter		dodi		2016-04-13		11:51:54		Rejected		20160413-A0719-121116-A0719
+Attendance		Overtime Letter		dodi		2016-04-13		11:55:03		Approved		20160413-A0719-121116-A0719
+Attendance		Overtime Letter		dodi		2016-04-13		11:58:16		Rejected		20160413-A0719-121116-A0719
+Attendance		Overtime Letter		dodi		2016-04-13		11:59:06		Approved		20160413-A0719-121116-A0719
+Attendance		Overtime Letter		dodi		2016-04-13		12:00:01		Rejected		20160413-A0719-121116-A0719
+Attendance		Overtime Letter		dodi		2016-04-13		12:14:02		Approved		20160413-A0719-121116-A0719
+				dodi		2016-04-13		13:28:14		Approve		PRO20160405084635
+				Azzli		2016-04-13		14:12:04		Approve		PRO20160405084635
+Employee		Log Education Employee		dodi		2016-04-13		15:49:44		Add		090302-R0422
+Employee		Master Personal Employee		dodi		2016-04-13		16:08:07		Update		121116-A0719
+Employee		Log Education Employee		dodi		2016-04-13		16:39:25		Add		121116-A0719
+-----		Import Data Master Employee Religion		dodi		2016-04-13		16:53:30				
+-----		Import Data Master Employee Education		dodi		2016-04-13		16:53:48				
+-----		Import Data Master Employee Religion		dodi		2016-04-13		16:54:43				
+-----		Import Data Master Employee Education		dodi		2016-04-13		16:54:56				
+-----		Import Data Master Employee Education		dodi		2016-04-13		16:58:26				
+-----		Import Data Master Employee Education		dodi		2016-04-13		16:58:52				
+-----		Import Data Master Employee Education		dodi		2016-04-13		17:03:16				
+-----		Import Data Master Employee Education		dodi		2016-04-13		17:07:16				
+-----		Import Data Master Employee Education		dodi		2016-04-13		17:19:33				
+-----		Import Data Master Employee Education		dodi		2016-04-13		17:23:27				
+-----		Import Data Master Employee Education		dodi		2016-04-13		17:25:08				
+-----		Import Data Master Employee Education		dodi		2016-04-13		17:25:47				
+-----		Import Data Master Employee Education		dodi		2016-04-13		17:30:04				
+-----		Import Data Master Employee Education		dodi		2016-04-13		17:31:27				
+				dodi		2016-04-13		17:43:41		Approve		PRO20160405084635
+				eko		2016-04-13		17:43:54		Approve		PRO20160405084635
+				dodi		2016-04-13		17:48:29		Approve		PRO20160405084635
+				joko		2016-04-13		17:57:19		Approve		PRO20160405084635
+				joko		2016-04-13		17:59:56		Approve		PRO20160405084635

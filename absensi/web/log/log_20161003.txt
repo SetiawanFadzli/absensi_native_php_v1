@@ -1,0 +1,27 @@
+				admin		2016-10-03		10:31:36		Approve		PRO20160419165637
+				admin		2016-10-03		10:39:08		Approve		PRO20160419165637
+				admin		2016-10-03		10:39:09		Approve		PRO20160419165637
+-----		IMPORT CARD		admin		2016-10-03		11:11:10				
+				admin		2016-10-03		13:50:51		Approve		PRO20160419165637
+-----		IMPORT CARD		admin		2016-10-03		14:47:09				
+-----		IMPORT CARD		admin		2016-10-03		14:47:51				
+-----		IMPORT CARD		admin		2016-10-03		14:48:23				
+-----		IMPORT CARD		admin		2016-10-03		14:49:20				
+-----		IMPORT CARD		admin		2016-10-03		14:53:57				
+-----		IMPORT CARD		admin		2016-10-03		14:56:56				
+-----		IMPORT CARD		admin		2016-10-03		15:09:00				
+-----		IMPORT CARD		admin		2016-10-03		15:09:19				
+-----		IMPORT CARD		admin		2016-10-03		15:10:14				
+-----		IMPORT CARD		admin		2016-10-03		15:10:34				
+-----		IMPORT CARD		admin		2016-10-03		15:10:43				
+-----		IMPORT CARD		admin		2016-10-03		15:11:23				
+-----		IMPORT CARD		admin		2016-10-03		15:11:39				
+-----		IMPORT CARD		admin		2016-10-03		15:27:22				
+-----		IMPORT CARD		admin		2016-10-03		16:05:08				
+				admin		2016-10-03		16:07:11		Approve		PRO20160419165637
+-----		IMPORT CARD		admin		2016-10-03		16:14:26				
+-----		IMPORT CARD		admin		2016-10-03		16:15:19				
+Employee		Master Employee		admin		2016-10-03		16:16:07		Update		1015
+Employee		Master Employee		admin		2016-10-03		16:16:07		Update		Change ID
+Employee		Master Employee		admin		2016-10-03		16:17:55		Update		1015
+Employee		Master Employee		admin		2016-10-03		16:17:55		Update		Change ID

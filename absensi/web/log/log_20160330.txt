@@ -1,0 +1,24 @@
+Attendance		Leave Permit		dodi		2016-03-30		09:59:14		Add		121016-E0656
+Attendance		Leave Permit		dodi		2016-03-30		09:59:49		Delete		20160330095914-121016-E0656
+Attendance		Leave Permit		dodi		2016-03-30		10:09:05		Add		121016-E0656
+Attendance		Leave Permit		dodi		2016-03-30		10:09:38		Delete		20160330100905-121016-E0656
+Attendance		Leave Permit		dodi		2016-03-30		10:20:24		Add		121016-E0656
+Attendance		Leave Permit		dodi		2016-03-30		10:21:01		Delete		20160330102024-121016-E0656
+Attendance		Leave Permit		dodi		2016-03-30		10:25:56		Delete		20160329171313-121016-E0656
+Attendance		Leave Permit		dodi		2016-03-30		10:26:42		Add		121016-E0656
+Attendance		Leave Permit		dodi		2016-03-30		10:42:52		Add		121016-E0656
+Attendance		Leave Permit		dodi		2016-03-30		10:44:52		Delete		20160330104252-121016-E0656
+Setting		Table Shift		dodi		2016-03-30		15:06:56		Add / Update		test
+Employee		Master Employee		dodi		2016-03-30		15:08:46		Add		123456789
+Employee		Master Employee		dodi		2016-03-30		15:08:46		Update		Change ID
+Employee		Master Employee		dodi		2016-03-30		15:17:03		Update		123456789
+Employee		Master Employee		dodi		2016-03-30		15:17:03		Update		Change ID
+Setting		Standard Work		dodi		2016-03-30		15:30:48		Delete		test - 
+Setting		Table Shift		dodi		2016-03-30		15:31:24		Add / Update		test
+Employee		Master Employee		dodi		2016-03-30		15:32:00		Update		123456789
+Employee		Master Employee		dodi		2016-03-30		15:32:00		Update		Change ID
+Delete		Table Shift		dodi		2016-03-30		15:33:13				
+Setting		Table Shift		dodi		2016-03-30		15:34:20		Add / Update		test
+Employee		Master Employee		dodi		2016-03-30		15:38:00		Update		123456789
+Employee		Master Employee		dodi		2016-03-30		15:38:00		Update		Change ID
+Delete		Table Shift		dodi		2016-03-30		15:38:20				

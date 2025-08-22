@@ -1,0 +1,29 @@
+Employee		Log Work Experience Employee		admin		2016-01-19		08:03:55		Add		002
+Employee		Log Career Employee		admin		2016-01-19		08:04:42		Add		002
+Employee		Master Employee		admin		2016-01-19		08:46:25		Update		001
+Attendance		Overtime Letter		admin		2016-01-19		08:47:30		Add		001
+Attendance		Overtime Letter		admin		2016-01-19		08:47:36		Approved		20160119084730-001
+-----		Import Data Master Employee		dodi		2016-01-19		10:21:31				
+Employee		Master Employee		dodi		2016-01-19		10:22:34		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-19		10:22:34		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-19		10:22:34		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-19		10:22:34		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-19		10:22:34		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-19		10:22:34		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-19		10:22:34		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-19		10:22:34		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-19		10:22:34		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-19		10:22:34		Delete		Master Employee AND Master Personal
+-----		Import Data Master Employee		dodi		2016-01-19		10:23:30				
+Settings		Holiday		admin		2016-01-19		10:31:02		Add		2016-01-01
+Settings		Holiday		admin		2016-01-19		10:31:20		Add		2016-02-08
+Attendance		Manual Input		admin		2016-01-19		10:32:52		Add		001
+Attendance, Manual Input, admin, Add		001		admin		2016-01-19		10:32:52				
+Attendance		Manual Input		dodi		2016-01-19		10:46:27		Add		12006
+Attendance		Manual Input		dodi		2016-01-19		10:55:56		Add		12006
+Attendance, Manual Input, dodi, Add		12006		dodi		2016-01-19		10:55:56				
+Employee		Master Employee		dodi		2016-01-19		14:25:28		Update		10024
+Benefit		Other Transaction List		admin		2016-01-19		14:39:42		Delete		20160119143849
+Benefit		Other Transaction List		admin		2016-01-19		14:47:01		Delete		20160119143949
+-----		Import Data Master Employee		dodi		2016-01-19		14:59:31				
+-----		Import Data Master Employee		dodi		2016-01-19		15:01:37				

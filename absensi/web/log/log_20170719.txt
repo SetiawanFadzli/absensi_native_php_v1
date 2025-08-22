@@ -1,0 +1,10 @@
+				admin		2017-07-19		09:59:33		Approve		PRO20160419165637
+				admin		2017-07-19		10:06:37		Approve		PRO20160419165637
+				admin		2017-07-19		10:42:19		Approve		PRO20160419165637
+				admin		2017-07-19		10:55:58		Approve		PRO20160419165637
+Setting		Ramadhan		admin		2017-07-19		11:05:04		Update		2017-06-27 => 2017-06-27
+Setting		Holiday		admin		2017-07-19		11:08:54		Delete		2017-06-28 => Idul Fitri 1438 H
+Setting		Holiday		admin		2017-07-19		11:08:54		Delete		2017-06-27 => Idul Fitri 1438 H
+				admin		2017-07-19		11:12:55		Approve		PRO20160419165637
+Settings		Holiday		admin		2017-07-19		11:13:19		Add		2017-06-29
+Settings		Holiday		admin		2017-07-19		11:13:32		Add		2017-06-30

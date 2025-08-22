@@ -1,0 +1,16 @@
+				Ratnah		2016-04-20		08:06:26		Approve		PRO20160414190016
+				toto		2016-04-20		08:52:38		Approve		PRO20160414190016
+Payroll		THR Table		Ratnah		2016-04-20		08:55:16		Update		THR2016
+				Ratnah		2016-04-20		10:34:04		Approve		PRO20160414190016
+				dodi		2016-04-20		11:25:23		Approve		PRO20160414190016
+				toto		2016-04-20		11:30:29		Approve		PRO20160414190016
+				toto		2016-04-20		12:43:32		Approve		PRO20160414190016
+				Ratnah		2016-04-20		13:01:09		Approve		PRO20160414190016
+				Ratnah		2016-04-20		13:06:03		Approve		PRO20160414190016
+				Ratnah		2016-04-20		13:41:31		Approve		PRO20160414190016
+				dodi		2016-04-20		13:52:04		Approve		PRO20160414190016
+				dodi		2016-04-20		15:36:30		Approve		PRO20160414190016
+Employee		Log Salary Employee		toto		2016-04-20		16:16:45		Update		121116-A0729
+Employee		Log Salary Employee		toto		2016-04-20		16:18:46		Update		121116-A0729
+Employee		Log Salary Employee		toto		2016-04-20		16:19:13		Update		131001-T0928
+				dodi		2016-04-20		17:00:55		Approve		PRO20160414190016

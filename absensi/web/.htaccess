@@ -1,0 +1,6 @@
+<FilesMatch ".(htaccess|htpasswd|ini|phps|fla|psd|log|sh)$">
+Order Allow,Deny
+Deny From All
+</FilesMatch>
+
+php_value max_input_vars 9999

@@ -1,0 +1,4 @@
+Organization		Company		admin		2016-02-10		13:52:48		Update		002 => 002
+Update		Change ID Company		admin		2016-02-10		13:52:49				
+-----		Import Data Master Employee		admin		2016-02-10		14:03:00				
+Attendance		Leave Permit		admin		2016-02-10		16:52:09		Add		121116-A0719

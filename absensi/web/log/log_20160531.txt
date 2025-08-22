@@ -1,0 +1,5 @@
+				toto		2016-05-31		11:16:57		Approve		PRO20160419165637
+				toto		2016-05-31		13:58:04		Approve		PRO20160419165637
+				toto		2016-05-31		15:51:46		Approve		PRO20160419165637
+				toto		2016-05-31		16:19:25		Approve		PRO20160419165637
+Setting		Table Shift		toto		2016-05-31		16:38:27		Add / Update		staff830

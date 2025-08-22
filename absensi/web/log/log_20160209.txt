@@ -1,0 +1,35 @@
+Setting		Holiday		dodi		2016-02-09		08:44:58		Delete		2016-02-09 => CUTI BERSAMA IMLEK
+Settings		Holiday		dodi		2016-02-09		08:45:36		Add		2016-07-04
+Settings		Holiday		dodi		2016-02-09		08:46:10		Add		2016-07-05
+Settings		Holiday		dodi		2016-02-09		08:46:44		Add		2016-07-08
+Attendance		Shift Schedule		admin		2016-02-09		08:58:38		Add		normal
+Employee		Master Employee		admin		2016-02-09		08:58:55		Update		111116-M2009
+Employee		Master Employee		admin		2016-02-09		09:02:28		Update		111116-M2009
+Employee		Master Employee		admin		2016-02-09		09:27:13		Update		111116-M2009
+Employee		Master Employee		dodi		2016-02-09		11:32:49		Update		121116-A0719
+Add		Leave		dodi		2016-02-09		11:37:16				
+Attendance		Leave Permit		dodi		2016-02-09		11:38:22		Add		121116-A0719
+Attendance		Leave Permit		dodi		2016-02-09		11:59:38		Add		121116-A0719
+Attendance		Leave Permit		dodi		2016-02-09		13:34:25		Approved		20160209115938-121116-A0719
+Attendance		Leave Permit		dodi		2016-02-09		13:44:08		Add		121116-A0719
+Attendance		Leave Permit		dodi		2016-02-09		13:44:18		Approved		20160209134408-121116-A0719
+Attendance		Leave Permit		dodi		2016-02-09		13:46:54		Approved		20160209134408-121116-A0719
+Attendance		Leave Permit		dodi		2016-02-09		13:47:17		Add		121116-A0719
+Attendance		Leave Permit		dodi		2016-02-09		13:47:23		Approved		20160209134717-121116-A0719
+Attendance		Leave Permit		dodi		2016-02-09		13:51:16		Approved		20160209134717-121116-A0719
+Attendance		Leave Permit		dodi		2016-02-09		13:51:40		Add		121116-A0719
+Attendance		Leave Permit		dodi		2016-02-09		14:08:23		Approved		20160209135140-121116-A0719
+Attendance		Leave Permit		dodi		2016-02-09		14:09:58		Approved		20160209135140-121116-A0719
+Attendance		Leave Permit		dodi		2016-02-09		14:18:39		Add		121116-A0719
+Attendance		Leave Permit		dodi		2016-02-09		14:18:45		Approved		20160209141839-121116-A0719
+Attendance		Leave Permit		dodi		2016-02-09		14:37:22		Add		121116-A0719
+Attendance		Leave Permit		dodi		2016-02-09		14:37:27		Approved		20160209143722-121116-A0719
+Attendance		Leave Permit		dodi		2016-02-09		14:39:10		Add		121116-A0719
+Attendance		Leave Permit		dodi		2016-02-09		14:39:23		Approved		20160209143910-121116-A0719
+Employee		Master Employee		dodi		2016-02-09		16:00:31		Update		121116-A0719
+Employee		Master Employee		dodi		2016-02-09		16:14:18		Update		121116-A0719
+Employee		Master Employee		dodi		2016-02-09		16:15:50		Update		121116-A0719
+Employee		Master Employee		dodi		2016-02-09		16:17:01		Update		121116-A0719
+Employee		Master Employee		dodi		2016-02-09		16:23:43		Update		121116-A0719
+Attendance		Leave Permit		dodi		2016-02-09		18:25:51		Add		121116-A0719
+Attendance		Leave Permit		dodi		2016-02-09		20:32:57		Add		121116-A0719

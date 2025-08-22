@@ -1,0 +1,8 @@
+admin		Admin		Access Employee		Add/Update Group Access Employee -> PICSPV
+admin		Admin		Access Menu		Add/Update Group Access Menu -> PICSPV
+user1		Admin		Manage User		Add User Management -> PICSPV
+admin		Admin		Access Employee		Add/Update Group Access Employee -> PICSPV
+admin		Admin		Access Employee		Delete Group Access Employee -> PICSPV
+admin		Admin		Access Employee		Add/Update Group Access Employee -> PICSPV
+admin		Admin		Access Employee		Delete Group Access Employee -> 
+admin		Admin		Access Employee		Add/Update Group Access Employee -> PICSPV

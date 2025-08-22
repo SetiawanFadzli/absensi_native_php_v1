@@ -1,0 +1,3 @@
+Setting		Table Shift		dodi		2016-04-01		13:53:34		Add / Update		SHIFTTRK2
+Attendance		Overtime Letter		dodi		2016-04-01		15:43:11		Add		141013-N6107
+Attendance		Overtime Letter		dodi		2016-04-01		15:44:52		Add		090302-R0422

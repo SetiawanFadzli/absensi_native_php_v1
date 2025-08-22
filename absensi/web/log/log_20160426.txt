@@ -1,0 +1,127 @@
+				toto		2016-04-26		08:10:22		Approve		PRO201604191656377
+				admin		2016-04-26		08:23:32		Approve		PRO20160419165637
+				admin		2016-04-26		08:43:13		Approve		PRO20160419165637
+				toto		2016-04-26		08:43:55		Approve		PRO20160419165637
+				toto		2016-04-26		08:45:31		Approve		PRO20160419165637
+				toto		2016-04-26		08:45:35		Approve		PRO20160419165637
+				admin		2016-04-26		08:58:15		Approve		PRO20160419165637
+Employee		Master Employee		admin		2016-04-26		09:05:38		Update		121020-A0666
+Employee		Master Employee		admin		2016-04-26		09:05:38		Update		Change ID
+Employee		Master Employee		admin		2016-04-26		09:06:22		Update		101007-A0537
+Employee		Master Employee		admin		2016-04-26		09:06:22		Update		Change ID
+Employee		Master Employee		admin		2016-04-26		09:07:37		Update		141013-N6107
+Employee		Master Employee		admin		2016-04-26		09:07:37		Update		Change ID
+Employee		Master Employee		toto		2016-04-26		09:08:07		Update		121116-A0719
+Employee		Master Employee		toto		2016-04-26		09:08:07		Update		Change ID
+Employee		Master Employee		toto		2016-04-26		09:08:16		Update		121116-A0719
+Employee		Master Employee		toto		2016-04-26		09:08:16		Update		Change ID
+				admin		2016-04-26		10:05:46		Approve		PRO20160419165637
+				dodi		2016-04-26		10:32:22		Approve		PRO20160419165637
+Employee		Master Employee		admin		2016-04-26		10:44:53		Update		121116-A0729
+Employee		Master Employee		admin		2016-04-26		10:44:53		Update		Change ID
+Employee		Master Employee		admin		2016-04-26		10:48:35		Update		121116-A0729
+Employee		Master Employee		admin		2016-04-26		10:48:35		Update		Change ID
+				dodi		2016-04-26		10:55:05		Approve		PRO20160419165637
+				dodi		2016-04-26		11:03:25		Approve		PRO20160419165637
+Employee		Master Employee		admin		2016-04-26		11:12:04		Update		130306-A0827
+Employee		Master Employee		admin		2016-04-26		11:12:04		Update		Change ID
+Organization		Company		admin		2016-04-26		11:25:49		Update		002 => 002
+Update		Change ID Company		admin		2016-04-26		11:25:49				
+				admin		2016-04-26		11:25:58		Approve		PRO20160419165637
+Organization		Company		admin		2016-04-26		11:30:17		Update		002 => 002
+Update		Change ID Company		admin		2016-04-26		11:30:17				
+				admin		2016-04-26		11:31:50		Approve		PRO20160419165637
+Organization		Company		admin		2016-04-26		11:33:26		Update		002 => 002
+Update		Change ID Company		admin		2016-04-26		11:33:26				
+				admin		2016-04-26		11:34:02		Approve		PRO20160419165637
+Organization		Visi Misi		admin		2016-04-26		11:34:30		Update		002
+				admin		2016-04-26		11:36:48		Approve		PRO20160419165637
+Notification		Setting Email Host		admin		2016-04-26		11:39:10		Delete		Sgl.it@sgl.co.id
+				admin		2016-04-26		11:39:38		Approve		PRO20160419165637
+				admin		2016-04-26		11:41:03		Approve		PRO20160419165637
+				dodi		2016-04-26		11:44:39		Approve		PRO20160419165637
+				admin		2016-04-26		11:48:09		Approve		PRO20160419165637
+Setting		Table Shift		admin		2016-04-26		12:49:53		Add / Update		1
+Setting		Standard Work		admin		2016-04-26		12:50:12		Delete		SUMMIRUBER - 
+Setting		Standard Work		admin		2016-04-26		12:50:12		Delete		POSHIFT2 - 
+Setting		Standard Work		admin		2016-04-26		12:50:12		Delete		DRVTRK2 - 
+Setting		Standard Work		admin		2016-04-26		12:50:28		Delete		DRIVER - 
+Setting		Standard Work		admin		2016-04-26		12:51:35		Delete		ALFIN - 
+Setting		Standard Work		admin		2016-04-26		12:51:35		Delete		TIRTA - 
+Setting		Standard Work		admin		2016-04-26		12:51:35		Delete		ATANG - 
+Setting		Standard Work		admin		2016-04-26		12:51:35		Delete		TRKFERY - 
+Setting		Standard Work		admin		2016-04-26		12:51:35		Delete		SHIFTTRK3 - 
+Setting		Standard Work		admin		2016-04-26		12:51:35		Delete		SHIFTTRK2 - 
+Setting		Standard Work		admin		2016-04-26		12:51:35		Delete		DRIVERTRK - 
+Setting		Standard Work		admin		2016-04-26		12:51:35		Delete		KLCNNSHIFT - 
+Setting		Standard Work		admin		2016-04-26		12:51:35		Delete		KLCTRK01 - 
+Setting		Standard Work		admin		2016-04-26		12:51:35		Delete		PO - 
+Setting		Standard Work		admin		2016-04-26		12:51:35		Delete		HO - 
+Setting		Standard Work		admin		2016-04-26		12:51:35		Delete		OB - 
+Setting		Standard Work		admin		2016-04-26		12:51:35		Delete		CDP - 
+Setting		Standard Work		admin		2016-04-26		12:51:35		Delete		KLCTRK - 
+Setting		Standard Work		admin		2016-04-26		12:51:42		Delete		KLCWH - 
+Setting		Standard Work		admin		2016-04-26		12:51:42		Delete		GIIC - 
+Setting		Standard Work		admin		2016-04-26		12:51:42		Delete		WHHO - 
+Setting		Table Shift		admin		2016-04-26		12:52:14		Add / Update		1
+Setting		Table Shift		admin		2016-04-26		12:53:15		Add / Update		2
+Setting		Standard Work		admin		2016-04-26		12:54:17		Delete		1 - 
+Setting		Table Shift		admin		2016-04-26		12:55:01		Add / Update		1
+Attendance		Shift Schedule		admin		2016-04-26		12:57:02		Add		Normal
+Employee		Master Employee		admin		2016-04-26		12:58:57		Update		101007-A0537
+Employee		Master Employee		admin		2016-04-26		12:58:57		Update		Change ID
+				toto		2016-04-26		12:59:00		Approve		PRO20160419165637
+Employee		Master Employee		toto		2016-04-26		13:00:14		Add		123
+Employee		Master Employee		toto		2016-04-26		13:00:14		Update		Change ID
+				admin		2016-04-26		13:00:56		Approve		PRO20160419165637
+Employee		Master Employee		toto		2016-04-26		13:02:25		Update		123
+Employee		Master Employee		toto		2016-04-26		13:02:25		Update		Change ID
+Employee		Master Employee		toto		2016-04-26		13:02:30		Delete		Master Employee AND Master Personal
+				admin		2016-04-26		13:25:53		Approve		PRO20160419165637
+Employee		Master Employee		admin		2016-04-26		13:45:29		Update		101007-A0537
+Employee		Master Employee		admin		2016-04-26		13:45:29		Update		Change ID
+				toto		2016-04-26		14:13:15		Approve		PRO20160419165637
+				toto		2016-04-26		14:17:54		Approve		PRO20160419165637
+				toto		2016-04-26		14:20:37		Approve		PRO20160419165637
+				toto		2016-04-26		14:27:03		Approve		PRO20160419165637
+Attendance		Manual Input		toto		2016-04-26		14:45:27		Add		121116-A0719
+Attendance		Manual Input		toto		2016-04-26		14:46:34		Add		121116-A0719
+Attendance		Manual Input		toto		2016-04-26		14:47:07		Add		121116-A0719
+Attendance		Manual Input		toto		2016-04-26		14:47:49		Delete		121116-A0719
+Attendance		Manual Input		toto		2016-04-26		14:48:09		Add		121116-A0719
+Employee		Master Employee		toto		2016-04-26		15:02:26		Update		121116-A0719
+Employee		Master Employee		toto		2016-04-26		15:02:26		Update		Change ID
+				admin		2016-04-26		15:06:04		Approve		PRO20160419165637
+				admin		2016-04-26		15:07:10		Approve		PRO20160419165637
+				admin		2016-04-26		15:08:47		Approve		PRO20160419165637
+Employee		Master Employee		toto		2016-04-26		15:12:41		Update		121116-A0719
+Employee		Master Employee		toto		2016-04-26		15:12:41		Update		Change ID
+Employee		Master Employee		toto		2016-04-26		15:15:04		Update		121116-A0719
+Employee		Master Employee		toto		2016-04-26		15:15:04		Update		Change ID
+				admin		2016-04-26		15:28:38		Approve		PRO20160419165637
+Employee		Master Employee		toto		2016-04-26		15:31:25		Update		121116-A0719
+Employee		Master Employee		toto		2016-04-26		15:31:25		Update		Change ID
+Employee		Master Employee		toto		2016-04-26		15:34:52		Add		1
+Employee		Master Employee		toto		2016-04-26		15:34:52		Update		Change ID
+				toto		2016-04-26		15:49:43		Approve		PRO20160419165637
+				toto		2016-04-26		16:03:30		Approve		PRO20160419165637
+Employee		Master Employee		toto		2016-04-26		16:05:28		Update		1
+Employee		Master Employee		toto		2016-04-26		16:05:28		Update		Change ID
+Employee		Master Employee		toto		2016-04-26		16:06:48		Update		1
+Employee		Master Employee		toto		2016-04-26		16:06:48		Update		Change ID
+Employee		Master Employee		toto		2016-04-26		16:08:10		Update		1
+Employee		Master Employee		toto		2016-04-26		16:08:10		Update		Change ID
+Employee		Master Employee		toto		2016-04-26		16:08:43		Update		1
+Employee		Master Employee		toto		2016-04-26		16:08:43		Update		Change ID
+Employee		Master Employee		toto		2016-04-26		16:15:01		Update		141013-N6107
+Employee		Master Employee		toto		2016-04-26		16:15:01		Update		Change ID
+Employee		Master Employee		toto		2016-04-26		16:22:21		Update		1
+Employee		Master Employee		toto		2016-04-26		16:22:21		Update		Change ID
+Employee		Master Employee		toto		2016-04-26		16:28:47		Update		1
+Employee		Master Employee		toto		2016-04-26		16:28:47		Update		Change ID
+Employee		Master Employee		admin		2016-04-26		16:30:27		Update		1
+Employee		Master Employee		admin		2016-04-26		16:30:27		Update		Change ID
+				admin		2016-04-26		17:11:56		Approve		PRO20160419165637
+				admin		2016-04-26		17:17:07		Approve		PRO20160419165637
+Employee		Master Employee		admin		2016-04-26		17:17:21		Update		1
+Employee		Master Employee		admin		2016-04-26		17:17:21		Update		Change ID

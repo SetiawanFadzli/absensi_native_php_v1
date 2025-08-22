@@ -1,0 +1,12 @@
+Employee		Master Employee		admin		2016-02-15		10:05:07		Update		121116-A0719
+Employee		Master Employee		admin		2016-02-15		10:05:29		Update		121116-A0719
+Employee		Master Employee		admin		2016-02-15		10:17:15		Update		121116-A0729
+Setting		Table Shift		admin		2016-02-15		11:24:01		Add / Update		HO
+Setting		Table Shift		admin		2016-02-15		12:57:03		Add / Update		HO
+Setting		Table Shift		admin		2016-02-15		13:21:50		Add / Update		HO
+Setting		Table Shift		admin		2016-02-15		13:24:03		Add / Update		HO
+Setting		Table Shift		admin		2016-02-15		15:08:05		Add / Update		TRUCKING
+Setting		Table Shift		admin		2016-02-15		15:30:45		Add / Update		TRUCKING
+Setting		Table Shift		admin		2016-02-15		15:45:31		Add / Update		TRUCKING
+Setting		Table Shift		admin		2016-02-15		15:58:17		Add / Update		TRUCKING
+Setting		Table Shift		admin		2016-02-15		16:31:15		Add / Update		TRUCKING

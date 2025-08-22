@@ -1,0 +1,27 @@
+				admin		2016-04-21		11:09:40		Approve		PRO20160419165637
+				dodi		2016-04-21		12:45:57		Approve		PRO20160419165637
+				admin		2016-04-21		12:51:24		Approve		PRO20160419165637
+Employee		Master Employee		admin		2016-04-21		12:56:15		Update		100921-E0524
+Employee		Master Employee		admin		2016-04-21		12:56:15		Update		Change ID
+				dodi		2016-04-21		12:57:43		Approve		PRO20160419165637
+Employee		Master Employee		dodi		2016-04-21		13:23:46		Update		121116-A0719
+Employee		Master Employee		dodi		2016-04-21		13:23:46		Update		Change ID
+				agung		2016-04-21		13:27:06		Approve		PRO20160419165637
+				agung		2016-04-21		13:36:17		Approve		PRO20160419165637
+				agung		2016-04-21		13:36:25		Approve		PRO20160419165637
+				agung		2016-04-21		13:36:56		Approve		PRO20160419165637
+				dodi		2016-04-21		14:03:00		Approve		PRO20160419165637
+				dodi		2016-04-21		15:41:17		Approve		PRO20160419165637
+Attendance		Overtime Letter		dodi		2016-04-21		16:54:06		Add		121116-A0719
+Attendance		Overtime Letter		dodi		2016-04-21		16:55:59		Add		121116-A0719
+Attendance		Overtime Letter		dodi		2016-04-21		17:00:01		Add		121116-A0719
+Attendance		Overtime Letter		dodi		2016-04-21		17:04:45		Add		121116-A0719
+Attendance		Overtime Letter		dodi		2016-04-21		17:05:11		Rejected		20160421--121116-A0719
+Attendance		Overtime Letter		dodi		2016-04-21		17:05:18		Delete		20160421--121116-A0719
+Attendance		Overtime Letter		dodi		2016-04-21		17:06:16		Add		121116-A0719
+Attendance		Overtime Letter		dodi		2016-04-21		17:07:11		Rejected		20160421--121116-A0719
+Attendance		Overtime Letter		dodi		2016-04-21		17:07:18		Delete		20160421--121116-A0719
+Attendance		Overtime Letter		dodi		2016-04-21		17:07:37		Add		121116-A0719
+Attendance		Overtime Letter		dodi		2016-04-21		17:08:01		Add		121116-A0719
+Attendance		Overtime Letter		dodi		2016-04-21		17:09:42		Add		121116-A0719
+				dodi		2016-04-21		17:44:13		Approve		PRO20160419165637

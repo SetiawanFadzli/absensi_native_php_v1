@@ -1,0 +1,73 @@
+Employee		Log Salary Employee		admin		2016-02-18		09:08:22		Update		121116-A0729
+-----		Import Data Master Employee		ratnah		2016-02-18		09:10:43				
+Employee		Master Employee		admin		2016-02-18		09:20:09		Update		121116-A0719
+Employee		Master Employee		admin		2016-02-18		09:20:09		Update		Change ID
+-----		Import Data Master Employee		ratnah		2016-02-18		09:20:57				
+Employee		Log Employee Transfer		ratnah		2016-02-18		09:32:09		Approve		PRO20160218093155
+-----		Import Data Master Employee		ratnah		2016-02-18		09:33:56				
+Employee		Log Mutation Employee		ratnah		2016-02-18		09:34:41		Update		081006-A0414 | 2016-02-18
+Settings		Holiday		ratnah		2016-02-18		09:52:54		Update		2016-09-12 => 2016-09-12
+Settings		Holiday		ratnah		2016-02-18		09:58:00		Update		2016-07-06 => 2016-07-06
+Payroll		Setting Overtime		ratnah		2016-02-18		10:08:58		Add		staff
+Payroll		Setting Overtime		ratnah		2016-02-18		10:09:04		Update		staff-Religiousday-
+Payroll		Setting Overtime		ratnah		2016-02-18		10:10:09		Update		staff-Religiousday-
+Payroll		Family Allowance		admin		2016-02-18		10:27:18		Add		FamAllw
+Payroll		Meal Allowance		admin		2016-02-18		10:28:23		Add		MealAllw
+Payroll		Position Allowance		admin		2016-02-18		10:29:03		Add		TitleManager
+Payroll		Position Allowance		admin		2016-02-18		10:29:32		Add		TitleAsistMgr
+Payroll		Transport Allowance		admin		2016-02-18		10:31:06		Add		TransAllw
+Employee		Log Salary Employee		admin		2016-02-18		10:33:51		Update		111116-M2009
+Payroll		Shift Allowance		admin		2016-02-18		11:07:49		Add		TesSfhu
+Payroll		Shift Allowance		admin		2016-02-18		11:14:16		Add		Testes
+Payroll		Shift Allowance		admin		2016-02-18		11:16:35		Update		Testes | 
+Payroll		Shift Allowance		admin		2016-02-18		11:16:41		Update		Testes | 
+Payroll		Shift Allowance		admin		2016-02-18		11:17:17		Update		Testes | 
+Payroll		Shift Allowance		admin		2016-02-18		13:25:59		Add		Testtt2
+Payroll		Setting Level Transaction		toto		2016-02-18		13:45:01		Delete		Staff-002,PT SUMISHO GLOBAL LOGISTICS INDONESIA
+Payroll		Shift Allowance		admin		2016-02-18		14:02:24		Add		Testes
+Payroll		Shift Allowance		toto		2016-02-18		14:04:36		Update		Shift2 | 2016-02-01
+Payroll		Shift Allowance		admin		2016-02-18		14:07:12		Update		Testes | 2016-02-23
+Payroll		Shift Allowance		admin		2016-02-18		14:08:19		Update		Testes | 2016-02-23
+Payroll		Service Allowance		admin		2016-02-18		14:10:14		Delete		Testes
+Payroll		Shift Allowance		toto		2016-02-18		14:18:22		Add		Shift2
+Payroll		Shift Allowance		toto		2016-02-18		14:18:55		Add		Shift21
+Payroll		Shift Allowance		toto		2016-02-18		14:19:41		Add		Shift3
+Attendance		Leave Permit		ratnah		2016-02-18		14:33:02		Add		090302-R0422
+Attendance		Leave Permit		ratnah		2016-02-18		14:43:13		Delete		20160218143302-090302-R0422
+Attendance		Leave Permit		ratnah		2016-02-18		14:43:28		Add		090302-R0422
+Attendance		Leave Permit		ratnah		2016-02-18		14:50:55		Delete		20160218144328-090302-R0422
+Attendance		Leave Permit		ratnah		2016-02-18		14:51:39		Add		090302-R0422
+Payroll		Meal Allowance		admin		2016-02-18		14:59:23		Add		Testes
+Attendance		Leave Permit		ratnah		2016-02-18		14:59:50		Approved		20160218145139-090302-R0422
+Payroll		Port Allowance		admin		2016-02-18		15:01:18		Add		TesTes
+Payroll		Port Allowance		admin		2016-02-18		15:01:25		Update		TesTes
+Payroll		Port Allowance		admin		2016-02-18		15:01:31		Update		TesTes
+Payroll		Meal Allowance		admin		2016-02-18		15:01:51		Delete		TesTes-2016-02-01-2016-02-29
+Attendance		Leave Permit		ratnah		2016-02-18		15:08:21		Update		090302-R0422 | 2016-02-18
+Attendance		Leave Permit		ratnah		2016-02-18		15:08:43		Update		090302-R0422 | 2016-02-18
+Attendance		Leave Permit		ratnah		2016-02-18		15:09:06		Approved		20160218145139-090302-R0422
+Attendance		Leave Permit		ratnah		2016-02-18		15:09:24		Update		090302-R0422 | 2016-02-18
+Attendance		Leave Permit		ratnah		2016-02-18		15:11:39		Approved		20160218145139-090302-R0422
+Payroll		Shift Allowance		toto		2016-02-18		15:19:52		Update		Shift21 | 2015-01-01
+Payroll		Shift Allowance		toto		2016-02-18		15:21:01		Add		Shift2ho
+Payroll		Shift Allowance		toto		2016-02-18		15:24:19		Add		Shift3N
+Attendance		Leave Permit		ratnah		2016-02-18		15:25:05		Add		090302-R0422
+Payroll		Shift Allowance		toto		2016-02-18		15:25:12		Update		Shift3N | 2015-01-01
+Attendance		Leave Permit		ratnah		2016-02-18		15:26:03		Delete		20160218152505-090302-R0422
+Attendance		Leave Permit		ratnah		2016-02-18		15:38:10		Add		130306-A0827
+Attendance		Leave Permit		ratnah		2016-02-18		15:38:21		Delete		20160218153810-130306-A0827
+Employee		Master Employee		toto		2016-02-18		15:48:17		Update		111116-M2009
+Employee		Master Employee		toto		2016-02-18		15:48:17		Update		Change ID
+Payroll		Port Allowance		toto		2016-02-18		15:54:28		Add		PortAllw
+Employee		Log Salary Employee		toto		2016-02-18		15:54:55		Update		111116-M2009
+Attendance		Overtime Letter		ratnah		2016-02-18		15:55:53		Add		121116-A0719
+Payroll		Function Allowance		admin		2016-02-18		15:56:57		Add		TesTes
+Payroll		Function Allowance		admin		2016-02-18		15:57:48		Add		TesSfhu
+Attendance		Overtime Letter		ratnah		2016-02-18		16:02:13		Add		121116-A0719
+Payroll		Function Allowance		admin		2016-02-18		16:03:29		Add		Tessdfds
+Payroll		Function Allowance		admin		2016-02-18		16:04:29		Update		Tessdfds
+Payroll		Function Allowance		admin		2016-02-18		16:04:40		Delete		Tessdfds-2016-02-01-2016-02-29
+Payroll		Function Allowance		admin		2016-02-18		16:06:26		Delete		Tessdfds-2016-02-01-2016-02-29
+Payroll		Family Allowance		toto		2016-02-18		16:06:54		Update		FamAllw
+Attendance		Overtime Letter		ratnah		2016-02-18		16:50:05		Add		121116-A0719
+Attendance		Overtime Letter		ratnah		2016-02-18		16:57:43		Update		121116-A0719

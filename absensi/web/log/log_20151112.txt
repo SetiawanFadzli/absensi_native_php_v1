@@ -1,0 +1,10 @@
+Setting		Standard Work		admin		2015-11-12		09:06:54		Delete		 - 
+Setting		Standard Work		admin		2015-11-12		09:10:06		Delete		 - 
+Setting		Standard Work		admin		2015-11-12		09:13:07		Delete		 - 
+Setting		Standard Work		admin		2015-11-12		09:13:54		Delete		Manufactur - 
+Setting		Standard Work		admin		2015-11-12		09:14:03		Delete		RmdhanN - 
+Setting		Standard Work		admin		2015-11-12		09:14:03		Delete		RmdhanM - 
+Employee		Master Employee		admin		2015-11-12		10:25:11		Add		10
+Employee		Log Salary Employee		admin		2015-11-12		11:04:35		Update		9
+Employee		Log Salary Employee		admin		2015-11-12		13:06:24		Update		10
+Employee		Log Salary Employee		admin		2015-11-12		13:08:22		Update		10

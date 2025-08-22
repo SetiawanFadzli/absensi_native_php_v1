@@ -1,0 +1,37 @@
+				admin		2016-05-27		08:23:15		Approve		PRO20160419165637
+Employee		Master Employee		admin		2016-05-27		08:30:23		Update		1012
+Employee		Master Employee		admin		2016-05-27		08:30:24		Update		Change ID
+Employee		Master Employee		admin		2016-05-27		08:30:51		Update		1012
+Employee		Master Employee		admin		2016-05-27		08:30:51		Update		Change ID
+Employee		Master Employee		admin		2016-05-27		08:33:22		Update		1012
+Employee		Master Employee		admin		2016-05-27		08:33:22		Update		Change ID
+				admin		2016-05-27		09:11:25		Approve		PRO20160419165637
+				admin		2016-05-27		11:29:58		Approve		PRO20160419165637
+				admin		2016-05-27		13:23:04		Approve		PRO20160419165637
+				admin		2016-05-27		14:26:31		Approve		PRO20160419165637
+Setting		Table Shift		admin		2016-05-27		14:31:08		Add / Update		staff830
+Setting		Table Shift		admin		2016-05-27		14:48:49		Add / Update		staff830
+Employee		Master Employee		admin		2016-05-27		15:03:12		Update		ID011206750
+Employee		Master Employee		admin		2016-05-27		15:03:12		Update		Change ID
+Employee		Master Employee		admin		2016-05-27		15:22:24		Update		ID011307306
+Employee		Master Employee		admin		2016-05-27		15:22:24		Update		Change ID
+Employee		Master Employee		admin		2016-05-27		15:26:27		Add		99
+Employee		Master Employee		admin		2016-05-27		15:26:27		Update		Change ID
+Employee		Master Employee		admin		2016-05-27		15:50:07		Update		ID011407441
+Employee		Master Employee		admin		2016-05-27		15:50:07		Update		Change ID
+Employee		Master Employee		admin		2016-05-27		15:50:21		Update		ID011307306
+Employee		Master Employee		admin		2016-05-27		15:50:21		Update		Change ID
+Employee		Master Employee		admin		2016-05-27		15:50:37		Update		99
+Employee		Master Employee		admin		2016-05-27		15:50:37		Update		Change ID
+Employee		Master Employee		admin		2016-05-27		15:51:44		Update		99
+Employee		Master Employee		admin		2016-05-27		15:51:44		Update		Change ID
+Employee		Master Employee		admin		2016-05-27		16:30:45		Update		99
+Employee		Master Employee		admin		2016-05-27		16:30:45		Update		Change ID
+Employee		Master Employee		admin		2016-05-27		16:31:02		Update		ID011307306
+Employee		Master Employee		admin		2016-05-27		16:31:02		Update		Change ID
+Employee		Master Employee		admin		2016-05-27		16:35:09		Update		ID011407441
+Employee		Master Employee		admin		2016-05-27		16:35:09		Update		Change ID
+Employee		Master Employee		admin		2016-05-27		16:35:21		Update		99
+Employee		Master Employee		admin		2016-05-27		16:35:21		Update		Change ID
+Employee		Master Employee		admin		2016-05-27		16:38:11		Update		1010
+Employee		Master Employee		admin		2016-05-27		16:38:11		Update		Change ID

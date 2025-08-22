@@ -1,0 +1,21 @@
+admin		Admin		Manage User		Delete User Management -> admin77
+admin		Admin		Manage User		Delete User Management -> admin3
+admin		Admin		Manage User		Delete User Management -> Admin2
+admin		Admin		Manage User		Delete User Management -> irma
+admin		Admin		Manage User		Delete User Management -> crown
+admin		Admin		Manage User		Delete User Management -> novan
+admin		Admin		Manage User		Delete User Management -> bon
+admin		Admin		Manage User		Delete User Management -> everyone
+admin		Admin		Manage User		Delete User Management -> toto
+toto		Admin		Manage User		Add User Management -> admin
+admin		Admin		Access Employee		Delete Group Access Employee -> Hasting-Enginer
+admin		Admin		Access Employee		Delete Group Access Employee -> Hasting-Poject
+admin		Admin		Access Employee		Delete Group Access Employee -> Hasting-Procure
+admin		Admin		Access Employee		Delete Group Access Employee -> AdminHasting
+admin		Admin		Access Employee		Delete Group Access Employee -> Hasting-Sitac
+admin		Admin		Access Employee		Delete Group Access Employee -> Hasting-IT
+Dodi		Admin		Manage User		Add User Management -> admin
+Dodi		Admin		Manage User		Add User Management -> admin
+Dodi		Admin		Manage User		Add User Management -> admin
+Toto		Admin		Manage User		Add User Management -> admin
+Toto		Admin		Manage User		Update User Management -> admin

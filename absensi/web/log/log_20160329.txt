@@ -1,0 +1,23 @@
+Employee		Master Employee		toto		2016-03-29		14:59:51		Update		121016-F0648
+Employee		Master Employee		toto		2016-03-29		14:59:51		Update		Change ID
+Employee		Master Employee		toto		2016-03-29		15:59:57		Update		140818-T6085
+Employee		Master Employee		toto		2016-03-29		15:59:57		Update		Change ID
+Employee		Master Employee		toto		2016-03-29		16:02:39		Update		140818-T6085
+Employee		Master Employee		toto		2016-03-29		16:02:39		Update		Change ID
+Attendance		Leave Permit		dodi		2016-03-29		16:09:25		Add		121016-E0656
+Attendance		Leave Permit		dodi		2016-03-29		16:14:02		Delete		20160329160925-121016-E0656
+Attendance		Leave Permit		dodi		2016-03-29		16:22:48		Add		121016-E0656
+Attendance		Leave Permit		dodi		2016-03-29		16:33:00		Add		121016-E0656
+Attendance		Leave Permit		dodi		2016-03-29		16:33:46		Delete		20160329163300-121016-E0656
+Attendance		Leave Permit		dodi		2016-03-29		16:37:45		Add		121016-E0656
+Attendance		Leave Permit		dodi		2016-03-29		16:38:16		Delete		20160329163745-121016-E0656
+Employee		Master Employee		dodi		2016-03-29		16:47:07		Update		121016-E0656
+Employee		Master Employee		dodi		2016-03-29		16:47:07		Update		Change ID
+Attendance		Late Permit		dodi		2016-03-29		16:49:03		Add		121016-E0656
+Attendance		Late Permit		dodi		2016-03-29		16:49:35		Delete		20160329164903-121016-E0656
+Attendance		Leave Permit		dodi		2016-03-29		16:56:22		Delete		20160329162248-121016-E0656
+Attendance		Leave Permit		dodi		2016-03-29		16:57:30		Delete		20160329162248-121016-E0656
+Attendance		Leave Permit		dodi		2016-03-29		16:58:13		Add		121016-E0656
+Attendance		Leave Permit		dodi		2016-03-29		17:02:28		Delete		20160329165813-121016-E0656
+Attendance		Leave Permit		dodi		2016-03-29		17:13:13		Add		121016-E0656
+Attendance		Leave Permit		dodi		2016-03-29		17:17:47		Add		121016-E0656

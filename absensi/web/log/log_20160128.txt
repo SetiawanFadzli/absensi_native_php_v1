@@ -1,0 +1,25 @@
+Employee		Log Salary Employee		dodi		2016-01-28		08:35:27		Update		121116-A0719
+Employee		Master Employee		dodi		2016-01-28		09:21:39		Update		120703-A0630
+Setting		Table Shift		admin		2016-01-28		09:23:27		Add / Update		Office
+Setting		Table Shift		admin		2016-01-28		09:25:07		Add / Update		Office
+Setting		Standard Work		admin		2016-01-28		09:25:40		Delete		Security - 
+Setting		Standard Work		admin		2016-01-28		09:25:40		Delete		Produksi - 
+Setting		Table Shift		admin		2016-01-28		09:39:40		Add / Update		Oprasional
+Employee		Master Employee		dodi		2016-01-28		09:45:52		Add		99999999
+Employee		Log Salary Employee		dodi		2016-01-28		10:45:46		Update		121116-A0719
+Employee		Log Salary Employee		dodi		2016-01-28		13:21:47		Update		121116-A0719
+Employee		Log Salary Employee		dodi		2016-01-28		13:22:16		Update		121116-A0719
+Employee		Log Salary Employee		dodi		2016-01-28		13:30:29		Update		121116-A0719
+Employee		Log Salary Employee		dodi		2016-01-28		13:37:58		Update		121116-A0719
+Employee		Log Salary Employee		dodi		2016-01-28		13:42:43		Update		121116-A0719
+Employee		Log Salary Employee		dodi		2016-01-28		13:50:07		Update		121116-A0719
+Employee		Log Salary Employee		dodi		2016-01-28		13:50:27		Update		121116-A0719
+Employee		Log Salary Employee		dodi		2016-01-28		14:13:24		Update		121116-A0719
+Employee		Log Salary Employee		dodi		2016-01-28		14:13:39		Update		121116-A0719
+Employee		Master Personal Employee		dodi		2016-01-28		15:30:02		Update		121116-A0719
+Employee		Master Personal Employee		dodi		2016-01-28		16:02:45		Update		121116-A0719
+Employee		Master Personal Employee		dodi		2016-01-28		16:02:57		Update		121116-A0719
+Setting		Table Shift		admin		2016-01-28		16:53:53		Add / Update		Office
+Setting		Table Shift		admin		2016-01-28		16:54:08		Add / Update		Office
+Setting		Table Shift		admin		2016-01-28		17:02:36		Add / Update		Office
+Setting		Table Shift		admin		2016-01-28		17:03:34		Add / Update		Office

@@ -1,0 +1,16 @@
+				admin		2016-05-09		08:10:13		Approve		PRO20160419165637
+				admin		2016-05-09		08:11:04		Approve		PRO20160419165637
+				admin		2016-05-09		08:12:20		Approve		PRO20160419165637
+				admin		2016-05-09		08:12:38		Approve		PRO20160419165637
+				dodi		2016-05-09		08:13:32		Approve		PRO20160419165637
+				dodi		2016-05-09		08:20:25		Approve		PRO20160419165637
+				dodi		2016-05-09		11:38:15		Approve		PRO20160419165637
+-----		Import Data Master Employee		dodi		2016-05-09		11:41:04				
+				dodi		2016-05-09		13:20:56		Approve		PRO20160419165637
+-----		Import Data Master Employee		dodi		2016-05-09		13:30:56				
+-----		IMPORT CARD		dodi		2016-05-09		13:38:51				
+-----		Import Data Master Employee		dodi		2016-05-09		13:56:27				
+-----		IMPORT CARD		dodi		2016-05-09		13:56:54				
+-----		IMPORT CARD		dodi		2016-05-09		13:58:39				
+-----		IMPORT CARD		dodi		2016-05-09		14:02:38				
+				toto		2016-05-09		15:11:44		Approve		PRO20160419165637

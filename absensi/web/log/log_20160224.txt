@@ -1,0 +1,19 @@
+Attendance		Shift Schedule		admin		2016-02-24		14:42:05		Delete		 | 
+Attendance		Shift Schedule		ADMIN		2016-02-24		15:28:49		Add		DOID
+Attendance		Shift Schedule		toto		2016-02-24		15:48:08		Add		work1
+Attendance		Shift Schedule		toto		2016-02-24		15:51:14		Update		work1 | 2016-02-01
+Attendance		Shift Schedule		toto		2016-02-24		15:51:42		Delete		 | 
+Attendance		Shift Schedule		toto		2016-02-24		15:51:49		Delete		 | 
+Attendance		Shift Schedule		toto		2016-02-24		15:52:10		Add		dela
+Attendance		Shift Schedule		toto		2016-02-24		16:55:13		Update		dela | 2016-02-01
+Attendance		Shift Schedule		toto		2016-02-24		17:04:16		Delete		 | 
+Attendance		Shift Schedule		toto		2016-02-24		17:06:06		Delete		 | 
+Attendance		Shift Schedule		toto		2016-02-24		17:06:45		Delete		 | 
+Attendance		Shift Schedule		toto		2016-02-24		17:08:03		Delete		 | 
+Attendance		Shift Schedule		toto		2016-02-24		17:08:21		Delete		 | 
+Attendance		Shift Schedule		toto		2016-02-24		17:09:33		Delete		 | 
+Attendance		Shift Schedule		toto		2016-02-24		17:10:09		Delete		 | 
+Attendance		Shift Schedule		toto		2016-02-24		17:11:37		Delete		 | 
+Attendance		Shift Schedule		toto		2016-02-24		17:12:40		Delete		 | 
+Attendance		Shift Schedule		toto		2016-02-24		17:12:59		Delete		 | 
+Attendance		Shift Schedule		toto		2016-02-24		17:13:34		Delete		 | 

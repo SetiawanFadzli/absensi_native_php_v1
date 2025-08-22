@@ -1,0 +1,44 @@
+-----				Ratnah		2016-03-15		10:34:32				
+-----				Ratnah		2016-03-15		10:37:50				
+-----				Ratnah		2016-03-15		10:37:58				
+-----				Ratnah		2016-03-15		10:46:40				
+-----				Ratnah		2016-03-15		10:47:28				
+-----				Ratnah		2016-03-15		10:47:46				
+-----				Ratnah		2016-03-15		10:48:05				
+Benefit		Loan Order		dodi		2016-03-15		11:01:54		Add		20160201_A0719
+Benefit		Loan Order		dodi		2016-03-15		11:08:37		Update		20160201_A0719 => 20160201_A0719
+Benefit		Loan Order		dodi		2016-03-15		11:10:08		Update		20160201_A0719 => 20160201_A0719
+Benefit		Loan Order		dodi		2016-03-15		11:11:10		Update		20160201_A0719 => 20160201_A0719
+Benefit		Loan Order		dodi		2016-03-15		11:12:50		Update		20160201_A0719 => 20160201_A0719
+Benefit		Loan Order		dodi		2016-03-15		11:17:08		Update		20160201_A0719 => 20160201_A0719
+Benefit		Loan Order		dodi		2016-03-15		11:17:56		Update		20160201_A0719 => 20160201_A0719
+Benefit		Loan Order		dodi		2016-03-15		11:27:13		Update		20160201_A0719 => 20160201_A0719
+Benefit		Loan Order		dodi		2016-03-15		11:31:51		Update		20160201_A0719 => 20160201_A0719
+Benefit		Loan Order		dodi		2016-03-15		11:40:21		Update		20160201_A0719 => 20160201_A0719
+Benefit		Loan List		dodi		2016-03-15		11:40:32		Delete		20160201_A0719-121116-A0719
+Benefit		Loan Order		dodi		2016-03-15		11:42:58		Add		20160201_A0719
+-----		Import Data Loan request		Ratnah		2016-03-15		11:43:49				
+-----		Import Data Loan request		Ratnah		2016-03-15		11:46:17				
+-----		Import Data Loan request		Ratnah		2016-03-15		11:48:48				
+-----		Import Data Loan request		Ratnah		2016-03-15		11:49:39				
+-----		Import Data Loan request		Ratnah		2016-03-15		13:01:35				
+-----		Import Data Loan request		Ratnah		2016-03-15		13:01:56				
+-----		Import Data Loan request		Ratnah		2016-03-15		13:03:02				
+-----		Import Data Loan request		Ratnah		2016-03-15		13:04:09				
+-----		Import Data Loan request		Ratnah		2016-03-15		13:06:34				
+-----		Import Data Loan request		Ratnah		2016-03-15		13:15:35				
+-----		Import Data Loan request		Ratnah		2016-03-15		13:16:42				
+-----		Import Data Loan request		Ratnah		2016-03-15		13:17:06				
+-----		Import Data Loan request		Ratnah		2016-03-15		13:18:05				
+-----		Import Data Loan request		Ratnah		2016-03-15		13:20:44				
+-----		Import Data Loan request		Ratnah		2016-03-15		13:21:23				
+-----		Import Data Loan request		Ratnah		2016-03-15		13:29:13				
+-----		Import Data Loan request		Ratnah		2016-03-15		13:29:54				
+-----		Import Data Loan request		Ratnah		2016-03-15		13:31:51				
+-----		Import Data Loan request		Ratnah		2016-03-15		13:32:30				
+-----		Import Data Loan request		Ratnah		2016-03-15		13:33:33				
+-----		Import Data Loan request		Ratnah		2016-03-15		13:35:27				
+-----		Import Data Loan request		Ratnah		2016-03-15		13:37:50				
+-----		Import Data Loan request		Ratnah		2016-03-15		16:10:28				
+-----		Import Data Loan request		Ratnah		2016-03-15		16:12:03				
+-----		Import Data Loan request		Ratnah		2016-03-15		16:12:28				

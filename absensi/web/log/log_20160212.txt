@@ -1,0 +1,16 @@
+Organization		Company		admin		2016-02-12		09:29:42		Update		002 => 002
+Update		Change ID Company		admin		2016-02-12		09:29:42				
+Setting		Table Shift		admin		2016-02-12		10:15:18		Add / Update		Office
+Setting		Table Shift		admin		2016-02-12		10:15:36		Add / Update		Office
+Add		Leave		toto		2016-02-12		10:37:23				
+Setting		Leave		toto		2016-02-12		10:38:03		Delete		C
+Setting		Table Shift		admin		2016-02-12		10:44:11		Add / Update		Office
+Setting		Table Shift		admin		2016-02-12		10:44:38		Add / Update		Office
+Setting		Table Shift		admin		2016-02-12		10:52:37		Add / Update		Office
+Employee		Master Employee		admin		2016-02-12		11:02:05		Update		111116-M2009
+Setting		Table Shift		admin		2016-02-12		11:07:00		Add / Update		Office
+Setting		Table Shift		admin		2016-02-12		11:33:13		Add / Update		Office
+Employee		Master Employee		admin		2016-02-12		13:39:39		Update		111116-M2009
+Attendance		Shift Change		admin		2016-02-12		13:48:50		Add		20160212134850
+Setting		Table Shift		admin		2016-02-12		14:38:45		Add / Update		Oprasional
+Attendance		Shift Change		admin		2016-02-12		15:19:16		Add		20160212151916

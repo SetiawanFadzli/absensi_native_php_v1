@@ -1,0 +1,4 @@
+Organization		Visi Misi		admin		2016-02-23		13:25:42		Update		002
+Attendance		Leave		admin		2016-02-23		15:04:12		Update		P3 => P3
+Payroll		Shift Allowance		admin		2016-02-23		15:13:28		Add		SHIFT2
+Payroll		Payroll Lock Process		admin		2016-02-23		16:10:43		Add/Update		-----

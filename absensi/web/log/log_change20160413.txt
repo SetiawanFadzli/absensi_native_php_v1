@@ -1,0 +1,2 @@
+eko		Admin		tbsecusrmgta.php		Update User Management -> picinput
+aang		Admin		tbsecusrmgta.php		Add User Management -> picinput

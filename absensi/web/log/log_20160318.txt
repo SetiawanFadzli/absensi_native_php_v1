@@ -1,0 +1,28 @@
+Attendance		Leave		Ratnah		2016-03-18		08:29:54		Update		T2 => T2
+Settings		Bank		dodi		2016-03-18		14:04:02		Add		BSMI
+Employee		Log Salary Employee		dodi		2016-03-18		14:04:30		Update		120223-H5376
+Settings		Bank		dodi		2016-03-18		14:05:13		Add		Citibank
+Settings		Bank		dodi		2016-03-18		14:05:39		Add		BII
+Employee		Master Employee		dodi		2016-03-18		14:07:18		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-03-18		14:10:03		Update		130909-K5378
+Employee		Master Employee		dodi		2016-03-18		14:10:03		Update		Change ID
+Employee		Log Salary Employee		dodi		2016-03-18		14:10:24		Update		130909-K5378
+Employee		Log Salary Employee		dodi		2016-03-18		14:10:42		Update		130909-K5378
+Employee		Master Employee		dodi		2016-03-18		14:11:34		Update		130429-S5380
+Employee		Master Employee		dodi		2016-03-18		14:11:34		Update		Change ID
+Employee		Log Salary Employee		dodi		2016-03-18		14:11:53		Update		130429-S5380
+Employee		Master Employee		dodi		2016-03-18		14:13:09		Update		120903-R5379
+Employee		Master Employee		dodi		2016-03-18		14:13:09		Update		Change ID
+Employee		Log Salary Employee		dodi		2016-03-18		14:14:00		Update		120903-R5379
+Employee		Master Employee		dodi		2016-03-18		14:24:44		Update		140501-K5381
+Employee		Master Employee		dodi		2016-03-18		14:24:44		Update		Change ID
+Employee		Log Salary Employee		dodi		2016-03-18		14:25:36		Update		140501-K5381
+Employee		Master Employee		dodi		2016-03-18		14:26:35		Update		140916-W5382
+Employee		Master Employee		dodi		2016-03-18		14:26:35		Update		Change ID
+Employee		Log Salary Employee		dodi		2016-03-18		14:27:15		Update		140916-W5382
+Employee		Master Employee		dodi		2016-03-18		14:32:46		Update		150604-N5383
+Employee		Master Employee		dodi		2016-03-18		14:32:46		Update		Change ID
+Employee		Log Salary Employee		dodi		2016-03-18		14:33:06		Update		150604-N5383
+-----		Import Data overtime		dodi		2016-03-18		15:00:41				
+-----		Import Data overtime		dodi		2016-03-18		15:06:08				
+-----		Import Data overtime		dodi		2016-03-18		15:13:00				

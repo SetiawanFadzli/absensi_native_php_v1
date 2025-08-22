@@ -1,0 +1,56 @@
+Attendance		Overtime Letter		dodi		2016-04-06		08:17:29		Delete		20160405-A0729-121116-A0729
+Attendance		Overtime Letter		dodi		2016-04-06		08:17:29		Delete		20160405-A0700-121116-A0700
+Attendance		Overtime Letter		dodi		2016-04-06		08:17:45		Delete		20160405-A0719-121116-A0719
+Attendance		Overtime Letter		dodi		2016-04-06		08:17:45		Delete		20160405-A0285-020520-A0285
+Employee		Log Salary Employee		admin		2016-04-06		09:20:33		Update		080609-H0403
+Attendance		Overtime Letter		user1		2016-04-06		09:57:59		Add		121116-A0729
+Attendance		Overtime Letter		dodi		2016-04-06		09:58:43		Approved		20160406-A0729-121116-A0729
+Attendance		Overtime Letter		user1		2016-04-06		09:58:59		Delete		20160406-A0729-121116-A0729
+Attendance		Overtime Letter		user1		2016-04-06		10:15:51		Add		000320-Y0159
+Attendance		Overtime Letter		mila		2016-04-06		10:17:00		Approved		20160406-A0285-020520-A0285
+Attendance		Overtime Letter		mila		2016-04-06		10:17:00		Approved		20160406-A0015-950103-A0015
+Attendance		Overtime Letter		user1		2016-04-06		10:20:53		Delete		20160406-A0015-950103-A0015
+Attendance		Overtime Letter		user1		2016-04-06		10:22:41		Delete		20160406-A0015-950103-A0015
+Attendance		Overtime Letter		user1		2016-04-06		10:22:53		Delete		20160406-A0285-020520-A0285
+Attendance		Overtime Letter		user1		2016-04-06		10:38:20		Add		100705-S0487
+Attendance		Overtime Letter		user1		2016-04-06		10:46:29		Delete		20160406-A0700-121116-A0700
+Attendance		Overtime Letter		user1		2016-04-06		10:46:29		Delete		20160406-A6073-140610-A6073
+Attendance		Overtime Letter		user1		2016-04-06		10:46:29		Delete		20160406-S0487-100705-S0487
+Attendance		Overtime Letter		user1		2016-04-06		11:18:52		Add		100705-S0487
+Attendance		Overtime Letter		user1		2016-04-06		11:24:25		Delete		20160406-A0700-121116-A0700
+Attendance		Overtime Letter		user1		2016-04-06		11:24:25		Delete		20160406-A6073-140610-A6073
+Attendance		Overtime Letter		user1		2016-04-06		11:24:25		Delete		20160406-S0487-100705-S0487
+Attendance		Overtime Letter		user1		2016-04-06		11:29:41		Add		*
+Attendance		Overtime Letter		user1		2016-04-06		11:33:16		Add		*
+Attendance		Overtime Letter		user1		2016-04-06		11:35:15		Add		*
+Attendance		Overtime Letter		user1		2016-04-06		11:42:24		Delete		20160406-S0487-100705-S0487
+Employee		Log Salary Employee		toto		2016-04-06		12:44:51		Update		080609-H0403
+Employee		Log Salary Employee		toto		2016-04-06		13:05:40		Update		080609-H0403
+Attendance		Overtime Letter		user1		2016-04-06		13:06:09		Delete		20160406-D0999-131201-D0999
+Employee		Master Employee		toto		2016-04-06		13:57:46		Update		080609-H0403
+Employee		Master Employee		toto		2016-04-06		13:57:46		Update		Change ID
+Attendance		Overtime Letter		user1		2016-04-06		13:58:16		Delete		20160406-A0987-131116-A0987
+Employee		Master Employee		toto		2016-04-06		14:00:45		Update		121116-A0719
+Employee		Master Employee		toto		2016-04-06		14:00:45		Update		Change ID
+Attendance		Overtime Letter		user1		2016-04-06		14:02:51		Add		*
+Employee		Master Employee		toto		2016-04-06		14:05:22		Update		080609-H0403
+Employee		Master Employee		toto		2016-04-06		14:05:22		Update		Change ID
+Employee		Log Salary Employee		toto		2016-04-06		14:18:46		Update		080609-H0403
+Payroll		THR Table		toto		2016-04-06		14:25:40		Add		THR2016
+Employee		Log Salary Employee		toto		2016-04-06		14:25:58		Update		121116-A0719
+Employee		Master Employee		toto		2016-04-06		14:41:32		Update		121116-A0719
+Employee		Master Employee		toto		2016-04-06		14:41:32		Update		Change ID
+Attendance		Overtime Letter		mila		2016-04-06		14:41:44		Approved		20160406-A0719-121116-A0719
+Attendance		Overtime Letter		mila		2016-04-06		14:41:44		Approved		20160406-A0930-131007-A0930
+Attendance		Overtime Letter		mila		2016-04-06		14:41:44		Approved		20160406-A0414-081006-A0414
+Employee		Log Salary Employee		toto		2016-04-06		14:41:50		Update		160118-L6150
+Attendance		Overtime Letter		user1		2016-04-06		14:42:45		Delete		20160406-A063-961111-A063
+Employee		Master Employee		toto		2016-04-06		14:43:04		Update		160118-L6150
+Employee		Master Employee		toto		2016-04-06		14:43:04		Update		Change ID
+Employee		Master Employee		toto		2016-04-06		14:45:02		Update		160118-L6150
+Employee		Master Employee		toto		2016-04-06		14:45:02		Update		Change ID
+Employee		Master Employee		toto		2016-04-06		14:46:29		Update		160118-L6150
+Employee		Master Employee		toto		2016-04-06		14:46:29		Update		Change ID
+Attendance		Overtime Letter		mila		2016-04-06		14:53:12		Rejected		20160406-A0414-081006-A0414
+Attendance		Overtime Letter		mila		2016-04-06		14:54:37		Approved		20160406-A0414-081006-A0414
+Employee		Log Salary Employee		toto		2016-04-06		15:02:23		Update		090302-R0422

@@ -1,0 +1,9 @@
+Attendance		ReEntry Permit		admin		2015-10-05		11:23:34		Approved		20150622055858-20150622055858
+Attendance		ReEntry Permit		admin		2015-10-05		11:23:48		Approved		20150622055858-20150622055858
+Attendance		ReEntry Permit		admin		2015-10-05		11:25:16		Approved		20150622055858-20150622055858
+Attendance		ReEntry Permit		admin		2015-10-05		11:25:38		Approved		20150622055858-20150622055858
+Attendance		ReEntry Permit		admin		2015-10-05		11:25:49		Approved		20150622055858-20150622055858
+Attendance		ReEntry Permit		admin		2015-10-05		11:26:10		Approved		20150622055858-20150622055858
+Attendance		ReEntry Permit		admin		2015-10-05		11:27:22		Approved		20150622055858-20150622055858
+Attendance		ReEntry Permit		admin		2015-10-05		11:29:17		Approved		20150622055858-20150622055858
+Attendance		ReEntry Permit		admin		2015-10-05		11:30:36		Approved		20150622055858-05019

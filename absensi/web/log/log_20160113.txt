@@ -1,0 +1,162 @@
+Organozation		Company Policy		admin		2016-01-13		08:51:52		Update		2123 => 
+Organozation		Company Policy		admin		2016-01-13		08:53:51		Update		2123 => 
+Organization		Company		ADMIN		2016-01-13		09:12:54		Add		002
+Update		Change ID Company		ADMIN		2016-01-13		09:12:54				
+Organization		Company		admin		2016-01-13		09:14:10		Update		002 => 002
+Organization		Company		admin		2016-01-13		09:14:31		Update		002 => 002
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:25		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:29		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:29		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:29		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:29		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:29		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:30		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:30		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:30		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:30		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:30		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:30		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:30		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:30		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:30		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:30		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:30		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:30		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:30		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:30		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:30		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:30		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:30		Delete		Master Employee AND Master Personal
+Employee		Master Employee		admin		2016-01-13		09:15:30		Delete		Master Employee AND Master Personal
+Organization		Division		admin		2016-01-13		09:20:12		Add		001
+Organization		Division		admin		2016-01-13		09:20:26		Add		002
+Organization		Division		admin		2016-01-13		09:20:39		Add		003
+Organization		Division		admin		2016-01-13		09:20:49		Add		004
+Organization		Division		admin		2016-01-13		09:21:09		Add		005
+Organization		Department		admin		2016-01-13		09:21:31		Add		001
+Organization		Department		admin		2016-01-13		09:21:42		Add		002
+Organization		Department		admin		2016-01-13		09:22:02		Add		003
+Organization		Department		admin		2016-01-13		09:22:13		Add		004
+Organization		Department		admin		2016-01-13		09:22:36		Add		005
+Organization		Department		admin		2016-01-13		09:22:52		Add		006
+Organization		Department		admin		2016-01-13		09:23:13		Add		1001
+Organization		Department		admin		2016-01-13		09:23:25		Add		1002
+Organization		Department		admin		2016-01-13		09:23:41		Add		1003
+Organization		Department		admin		2016-01-13		09:23:53		Add		1004
+Organization		Department		admin		2016-01-13		09:24:11		Add		2001
+Organization		Department		admin		2016-01-13		09:24:36		Add		2002
+Organization		Department		admin		2016-01-13		09:28:15		Add		3001
+Organization		Department		admin		2016-01-13		09:28:34		Add		3002
+Organization		Department		admin		2016-01-13		09:28:47		Add		3003
+Organization		Department		admin		2016-01-13		09:28:59		Add		3004
+Organization		Department		admin		2016-01-13		09:29:11		Add		3005
+Organization		Department		admin		2016-01-13		09:29:27		Add		3006
+Organization		Department		admin		2016-01-13		09:29:40		Add		3007
+Organization		Department		admin		2016-01-13		09:29:52		Add		3008
+Organization		Department		admin		2016-01-13		09:30:34		Add		3009
+Organization		Department		admin		2016-01-13		09:31:16		Add		4001
+Organization		Department		admin		2016-01-13		09:31:27		Add		4002
+Organization		Department		admin		2016-01-13		09:31:37		Add		4003
+Organization		Department		admin		2016-01-13		09:31:47		Add		4004
+Organization		Department		admin		2016-01-13		09:31:59		Add		4005
+Organization		Department		admin		2016-01-13		09:32:11		Add		4006
+Organization		Department		admin		2016-01-13		09:32:21		Add		4007
+Organization		Department		admin		2016-01-13		09:32:31		Add		4008
+Organization		Department		admin		2016-01-13		09:32:42		Add		4009
+Organization		Department		admin		2016-01-13		09:32:52		Add		4010
+Organization		Position		admin		2016-01-13		09:50:14		Add		001
+Organization		Position		admin		2016-01-13		09:56:19		Add		002
+Organization		Position		admin		2016-01-13		09:56:33		Add		003
+Organization		Position		admin		2016-01-13		09:56:45		Add		004
+Organization		Position		admin		2016-01-13		09:56:56		Add		005
+Organization		Position		admin		2016-01-13		09:57:06		Add		006
+Organization		Position		admin		2016-01-13		09:57:15		Add		007
+Organization		Position		admin		2016-01-13		09:57:24		Add		008
+Organization		Position		admin		2016-01-13		09:57:41		Add		009
+Organization		Position		admin		2016-01-13		09:57:54		Add		010
+Organization		Position		admin		2016-01-13		09:58:09		Add		011
+Organization		Position		admin		2016-01-13		09:58:29		Add		012
+Organization		Position		admin		2016-01-13		09:58:41		Add		013
+Organization		Position		admin		2016-01-13		09:58:51		Add		014
+Organization		Position		admin		2016-01-13		09:59:04		Add		015
+Organization		Visi Misi		admin		2016-01-13		10:00:06		Update		002
+Employee		Master Employee		admin		2016-01-13		10:02:12		Add		001
+Payroll		Family Allowance		admin		2016-01-13		11:30:40		Add		FMLAllw
+Employee		Log Salary Employee		admin		2016-01-13		11:32:29		Update		001
+Employee		Log Salary Employee		admin		2016-01-13		11:32:43		Update		001
+Attendance		tbtcutoffa.php		admin		2016-01-13		11:34:37		Add		
+Setting		Standard Working		admin		2016-01-13		11:39:04		Add		002,PT SUMISHO GLOBAL LOGISTICS INDONESIA - 2016
+Employee		Log Salary Employee		admin		2016-01-13		11:39:50		Update		001
+Employee		Master Employee		admin		2016-01-13		11:51:10		Update		001
+Attendance		Manual Input		admin		2016-01-13		11:51:57		Add		001
+Attendance		Manual Input		admin		2016-01-13		11:53:38		Add		001
+Setting		Announcement		admin		2016-01-13		11:56:51		Delete		AN20140813095353
+Setting		Announcement		admin		2016-01-13		11:56:51		Delete		AN20140812160524
+Setting		Announcement		admin		2016-01-13		11:56:51		Delete		AN20140812135551
+Setting		Announcement		admin		2016-01-13		11:56:51		Delete		AN20140718111053
+Setting		Announcement		admin		2016-01-13		11:56:51		Delete		AN20140717090105
+Notification		Announcement		admin		2016-01-13		11:58:21		Add		AN20160113115821
+Notification		Announcement		admin		2016-01-13		13:06:34		Update		AN20160113115821 => AN20160113115821
+Attendance		Manual Input		admin		2016-01-13		13:12:11		Add		001
+Attendance, Manual Input, admin, Add		001		admin		2016-01-13		13:12:11				
+Payroll		Setting Overtime		admin		2016-01-13		13:25:08		Update		Staff-everyday-
+Payroll		Setting Overtime		admin		2016-01-13		13:25:12		Update		Staff-everyday-
+Setting		Leave		admin		2016-01-13		14:04:01		Delete		S
+Setting		Leave		admin		2016-01-13		14:04:01		Delete		K
+Setting		Leave		admin		2016-01-13		14:04:01		Delete		H
+Setting		Leave		admin		2016-01-13		14:04:01		Delete		F9
+Setting		Leave		admin		2016-01-13		14:04:01		Delete		F8
+Setting		Leave		admin		2016-01-13		14:04:01		Delete		F7
+Setting		Leave		admin		2016-01-13		14:04:01		Delete		F6
+Setting		Leave		admin		2016-01-13		14:04:01		Delete		F5
+Setting		Leave		admin		2016-01-13		14:04:01		Delete		F4
+Setting		Leave		admin		2016-01-13		14:04:01		Delete		F3
+Setting		Leave		admin		2016-01-13		14:04:01		Delete		F2
+Setting		Leave		admin		2016-01-13		14:04:01		Delete		F11
+Setting		Leave		admin		2016-01-13		14:04:01		Delete		F10
+Setting		Leave		admin		2016-01-13		14:04:01		Delete		F1
+Setting		Leave		admin		2016-01-13		14:04:01		Delete		E
+Setting		Leave		admin		2016-01-13		14:04:01		Delete		CS
+Setting		Leave		admin		2016-01-13		14:04:01		Delete		CP
+Setting		Leave		admin		2016-01-13		14:04:01		Delete		CM
+Setting		Leave		admin		2016-01-13		14:04:01		Delete		CK
+Setting		Leave		admin		2016-01-13		14:04:01		Delete		CB
+Setting		Leave		admin		2016-01-13		14:04:01		Delete		C1
+Setting		Leave		admin		2016-01-13		14:04:01		Delete		C
+Add		Leave		admin		2016-01-13		14:04:50				
+Add		Leave		admin		2016-01-13		14:21:15				
+Add		Leave		admin		2016-01-13		14:24:48				
+Add		Leave		admin		2016-01-13		14:25:11				
+Add		Leave		admin		2016-01-13		14:25:33				
+Add		Leave		admin		2016-01-13		14:26:02				
+Payroll		Setting Overtime		admin		2016-01-13		14:48:24		Update		Staff-everyday-
+Payroll		Setting Overtime		admin		2016-01-13		14:48:39		Update		Staff-everyday-
+Payroll		Setting Overtime		admin		2016-01-13		14:53:36		Update		Staff-everyday-
+Setting		Standard Work		admin		2016-01-13		15:24:04		Delete		Staff - 
+Employee		Master Employee		admin		2016-01-13		15:24:20		Update		001
+Attendance		Shift Schedule		admin		2016-01-13		16:01:44		Update		Staff | 2016-01-01
+Organization		Company		admin		2016-01-13		16:47:54		Update		002 => 002

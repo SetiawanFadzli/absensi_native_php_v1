@@ -1,0 +1,10 @@
+				admin		2018-07-18		09:31:51		Approve		PRO20160419165637
+Employee		Master Employee		admin		2018-07-18		10:13:20		Update		ID011407441
+Employee		Master Employee		admin		2018-07-18		10:13:20		Update		Change ID
+Employee		Master Employee		admin		2018-07-18		10:19:28		Add		8888888
+Employee		Master Employee		admin		2018-07-18		10:19:28		Update		Change ID
+				admin		2018-07-18		10:27:34		Approve		PRO20160419165637
+Employee		Master Employee		admin		2018-07-18		10:35:07		Add		11111111
+Employee		Master Employee		admin		2018-07-18		10:35:07		Update		Change ID
+				admin		2018-07-18		10:38:15		Approve		PRO20160419165637
+				admin		2018-07-18		14:13:05		Approve		PRO20160419165637

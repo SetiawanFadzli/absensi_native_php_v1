@@ -1,0 +1,58 @@
+Benefit		Loan Order		dodi		2016-03-11		08:30:33		Add		20160217_A0719
+Employee		Log Salary Employee		toto		2016-03-11		09:34:51		Update		990205-J0121
+Attendance		Leave Permit		toto		2016-03-11		09:37:43		Add		990205-J0121
+Employee		Log Salary Employee		toto		2016-03-11		09:38:21		Update		990205-J0121
+Employee		Log Salary Employee		toto		2016-03-11		09:38:58		Update		990205-J0121
+Benefit		Other Transaction List		dodi		2016-03-11		09:40:46		Delete		20160311092304
+Benefit		Other Transaction List		dodi		2016-03-11		09:49:06		Delete		20160311094054
+Benefit		Other Transaction List		dodi		2016-03-11		09:50:10		Delete		20160311094054
+Benefit		Other Transaction List		dodi		2016-03-11		09:57:21		Delete		20160311095140
+Benefit		Other Transaction List		dodi		2016-03-11		09:57:27		Delete		20160311095140
+Payroll		Setting Parameter		toto		2016-03-11		09:58:31		Update		PPH21-Jakarta
+Payroll		Setting Parameter		toto		2016-03-11		09:58:47		Update		PPH21-Jakarta
+-----		Import Data Loan request		dodi		2016-03-11		10:02:33				
+-----		Import Data Loan request		dodi		2016-03-11		10:06:25				
+Payroll		Setting Parameter		toto		2016-03-11		10:09:13		Update		PPH21-Jakarta
+-----		Import Data Loan request		dodi		2016-03-11		10:21:24				
+-----		Import Data Loan request		dodi		2016-03-11		10:22:57				
+-----		Import Data Loan request		dodi		2016-03-11		10:27:56				
+Payroll		Setting Level Transaction		toto		2016-03-11		10:35:54		Delete		Manager-002,PT SUMISHO GLOBAL LOGISTICS INDONESIA
+-----		Import Data Loan request		dodi		2016-03-11		13:39:41				
+-----		Import Data Loan request		dodi		2016-03-11		13:41:32				
+Payroll		Transport Allowance		dodi		2016-03-11		14:59:26		Add		15000
+Payroll		Transport Allowance		dodi		2016-03-11		14:59:58		Delete		15000-2016-03-01-2016-03-31
+Payroll		Transport Allowance		dodi		2016-03-11		15:06:11		Add		15000
+Payroll		Transport Allowance		dodi		2016-03-11		15:06:48		Add		15800
+Payroll		Transport Allowance		dodi		2016-03-11		15:07:02		Update		15000
+Payroll		Transport Allowance		dodi		2016-03-11		15:07:35		Add		17950
+Payroll		Transport Allowance		dodi		2016-03-11		15:08:52		Add		19800
+Payroll		Transport Allowance		dodi		2016-03-11		15:09:08		Add		20000
+Payroll		Transport Allowance		dodi		2016-03-11		15:10:41		Add		196000
+Payroll		Transport Allowance		dodi		2016-03-11		15:11:00		Update		19600
+Payroll		Transport Allowance		dodi		2016-03-11		15:11:36		Add		20800
+Payroll		Transport Allowance		dodi		2016-03-11		15:11:55		Add		21800
+Payroll		Transport Allowance		dodi		2016-03-11		15:12:27		Add		24200
+Payroll		Transport Allowance		dodi		2016-03-11		15:12:49		Add		25000
+Payroll		Transport Allowance		dodi		2016-03-11		15:13:07		Add		25800
+Payroll		Transport Allowance		dodi		2016-03-11		15:13:48		Add		27800
+Payroll		Transport Allowance		dodi		2016-03-11		15:14:29		Add		28750
+Payroll		Transport Allowance		dodi		2016-03-11		15:14:53		Add		29800
+Payroll		Transport Allowance		dodi		2016-03-11		15:15:17		Update		29800
+Payroll		Transport Allowance		dodi		2016-03-11		15:15:27		Update		28750
+Payroll		Transport Allowance		dodi		2016-03-11		15:16:01		Update		17950
+Payroll		Transport Allowance		dodi		2016-03-11		15:16:10		Update		19800
+Payroll		Transport Allowance		dodi		2016-03-11		15:16:19		Update		20000
+Payroll		Transport Allowance		dodi		2016-03-11		15:16:30		Update		15800
+Payroll		Transport Allowance		dodi		2016-03-11		15:16:38		Update		20800
+Payroll		Transport Allowance		dodi		2016-03-11		15:16:47		Update		19600
+Payroll		Transport Allowance		dodi		2016-03-11		15:17:13		Update		25000
+Payroll		Transport Allowance		dodi		2016-03-11		15:17:21		Update		15000
+Payroll		Transport Allowance		dodi		2016-03-11		15:17:28		Update		27800
+Payroll		Transport Allowance		dodi		2016-03-11		15:17:37		Update		25800
+Payroll		Transport Allowance		dodi		2016-03-11		15:17:46		Update		24200
+Payroll		Transport Allowance		dodi		2016-03-11		15:17:56		Update		21800
+-----		Import Data Master Employee Allowance		dodi		2016-03-11		15:46:19				
+Employee		Log Salary Employee		dodi		2016-03-11		15:47:07		Update		121116-A0719
+Payroll		Service Allowance		toto		2016-03-11		16:21:01		Delete		SHIFT2
+Payroll		Service Allowance		toto		2016-03-11		16:21:01		Delete		SHIFT1
+-----		Import Data Loan request		dodi		2016-03-11		16:35:08				

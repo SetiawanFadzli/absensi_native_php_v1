@@ -1,0 +1,20 @@
+				admin		2016-05-17		08:02:44		Approve		PRO20160419165637
+				admin		2016-05-17		09:23:46		Approve		PRO20160419165637
+Setting		Table Shift		admin		2016-05-17		09:27:45		Add / Update		Staff830
+Setting		Table Shift		admin		2016-05-17		09:30:34		Add / Update		Staff800
+Setting		Table Shift		admin		2016-05-17		09:31:54		Add / Update		Staff800
+				admin		2016-05-17		14:10:43		Approve		PRO20160419165637
+Employee		Master Employee		admin		2016-05-17		14:18:41		Update		ID019205443
+Employee		Master Employee		admin		2016-05-17		14:18:41		Update		Change ID
+Setting		Table Shift		admin		2016-05-17		15:01:24		Add / Update		Staff800
+Setting		Table Shift		admin		2016-05-17		15:08:12		Add / Update		Staff800
+Setting		Table Shift		admin		2016-05-17		15:09:33		Add / Update		Staff800
+Setting		Table Shift		admin		2016-05-17		15:10:07		Add / Update		Staff800
+				admin		2016-05-17		15:10:22		Approve		PRO20160419165637
+				admin		2016-05-17		15:10:54		Approve		PRO20160419165637
+Setting		Table Shift		admin		2016-05-17		15:10:58		Add / Update		Staff800
+Setting		Table Shift		admin		2016-05-17		15:30:46		Add / Update		Staff800
+				admin		2016-05-17		15:42:43		Approve		PRO20160419165637
+				admin		2016-05-17		15:46:36		Approve		PRO20160419165637
+				admin		2016-05-17		15:54:12		Approve		PRO20160419165637
+				admin		2016-05-17		17:35:55		Approve		PRO20160419165637

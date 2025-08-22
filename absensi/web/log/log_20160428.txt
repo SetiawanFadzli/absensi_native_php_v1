@@ -1,0 +1,74 @@
+				admin		2016-04-28		10:56:52		Approve		PRO20160419165637
+				admin		2016-04-28		11:11:10		Approve		PRO20160419165637
+-----		Import Data Master Employee		admin		2016-04-28		11:24:14				
+-----		Import Data Master Employee		admin		2016-04-28		11:26:14				
+-----		IMPORT CARD		admin		2016-04-28		11:29:50				
+-----		IMPORT CARD		admin		2016-04-28		11:30:00				
+-----		IMPORT CARD		admin		2016-04-28		11:30:16				
+-----		IMPORT CARD		admin		2016-04-28		11:30:30				
+-----		IMPORT CARD		admin		2016-04-28		11:30:47				
+-----		IMPORT CARD		admin		2016-04-28		11:31:06				
+-----		IMPORT CARD		admin		2016-04-28		11:31:24				
+-----		IMPORT CARD		admin		2016-04-28		11:31:29				
+-----		IMPORT CARD		admin		2016-04-28		11:32:03				
+-----		IMPORT CARD		admin		2016-04-28		11:32:10				
+-----		IMPORT CARD		admin		2016-04-28		11:32:28				
+-----		IMPORT CARD		admin		2016-04-28		11:32:41				
+-----		IMPORT CARD		admin		2016-04-28		11:32:53				
+-----		IMPORT CARD		admin		2016-04-28		11:33:13				
+-----		IMPORT CARD		admin		2016-04-28		11:33:19				
+-----		IMPORT CARD		admin		2016-04-28		11:33:27				
+-----		IMPORT CARD		admin		2016-04-28		11:33:55				
+-----		IMPORT CARD		admin		2016-04-28		11:33:56				
+-----		IMPORT CARD		admin		2016-04-28		11:34:07				
+-----		IMPORT CARD		admin		2016-04-28		11:36:38				
+-----		IMPORT CARD		admin		2016-04-28		11:37:53				
+-----		IMPORT CARD		admin		2016-04-28		11:38:05				
+-----		IMPORT CARD		admin		2016-04-28		11:39:03				
+-----		IMPORT CARD		admin		2016-04-28		11:39:11				
+-----		IMPORT CARD		admin		2016-04-28		11:45:16				
+-----		IMPORT CARD		admin		2016-04-28		11:45:27				
+-----		IMPORT CARD		admin		2016-04-28		11:45:34				
+-----		Log Work Experience Employee		admin		2016-04-28		11:50:34				
+-----		Log Work Experience Employee		admin		2016-04-28		11:50:58				
+-----		Log Work Experience Employee		admin		2016-04-28		11:51:11				
+-----		Log Work Experience Employee		admin		2016-04-28		11:51:57				
+-----		Log Work Experience Employee		admin		2016-04-28		11:52:24				
+-----		Log Work Experience Employee		admin		2016-04-28		11:53:09				
+-----		Log Work Experience Employee		admin		2016-04-28		11:53:23				
+-----		Import Data Master Employee		admin		2016-04-28		11:57:31				
+-----		Import Data Master Employee		admin		2016-04-28		11:59:19				
+-----		Import Data Master Employee		admin		2016-04-28		11:59:56				
+-----		IMPORT CARD		admin		2016-04-28		12:02:38				
+-----		IMPORT CARD		admin		2016-04-28		12:02:46				
+-----		IMPORT CARD		admin		2016-04-28		12:03:16				
+-----		IMPORT CARD		admin		2016-04-28		12:03:29				
+-----		IMPORT CARD		admin		2016-04-28		12:03:57				
+-----		IMPORT CARD		admin		2016-04-28		12:04:20				
+-----		IMPORT CARD		admin		2016-04-28		12:04:34				
+-----		IMPORT CARD		admin		2016-04-28		12:04:41				
+-----		IMPORT CARD		admin		2016-04-28		12:04:50				
+-----		IMPORT CARD		admin		2016-04-28		12:05:08				
+-----		IMPORT CARD		admin		2016-04-28		12:05:28				
+-----		IMPORT CARD		admin		2016-04-28		12:05:59				
+-----		IMPORT CARD		admin		2016-04-28		12:06:12				
+-----		IMPORT CARD		admin		2016-04-28		12:06:40				
+-----		IMPORT CARD		admin		2016-04-28		12:06:56				
+-----		Import Data Master Employee		admin		2016-04-28		12:52:35				
+-----		Import Data Master Employee		admin		2016-04-28		12:53:45				
+-----		Import Data Master Employee		admin		2016-04-28		12:54:09				
+-----		Import Data Master Employee		admin		2016-04-28		12:54:44				
+-----		Import Data Master Employee		admin		2016-04-28		12:56:13				
+-----		Import Data Master Employee		admin		2016-04-28		12:57:48				
+-----		Import Data Master Employee		admin		2016-04-28		13:00:25				
+-----		IMPORT CARD		admin		2016-04-28		13:00:59				
+-----		Import Data Master Employee		admin		2016-04-28		14:10:06				
+-----		Import Data Master Employee		admin		2016-04-28		14:11:27				
+-----		Import Data Master Employee		admin		2016-04-28		14:42:09				
+-----		IMPORT CARD		admin		2016-04-28		14:42:40				
+				admin		2016-04-28		15:20:02		Approve		PRO20160419165637
+-----		IMPORT CARD		admin		2016-04-28		16:36:30				
+-----		IMPORT CARD		admin		2016-04-28		16:37:07				
+-----		IMPORT CARD		admin		2016-04-28		16:37:32				
+-----		IMPORT CARD		admin		2016-04-28		17:04:06				
+-----		IMPORT CARD		admin		2016-04-28		17:07:49				

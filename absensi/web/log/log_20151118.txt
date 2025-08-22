@@ -1,0 +1,42 @@
+Attendance		Early Out Permit		admin		2015-11-18		14:20:50		Add		07032
+Attendance		Early Out Permit		admin		2015-11-18		14:20:57		Approved		20151102161740-DIR012
+Attendance		Early Out Permit		admin		2015-11-18		14:21:09		Rejected		20151118142049-07032
+Attendance		Late Permit		admin		2015-11-18		14:21:48		Add		DIR012
+Attendance		Late Permit		admin		2015-11-18		14:22:12		Add		15005
+Attendance		Late Permit		admin		2015-11-18		14:22:26		Add		08020
+Attendance		Late Permit		admin		2015-11-18		14:35:58		Add		07032
+Attendance		Late Permit		admin		2015-11-18		14:36:04		Approved		20151118143558-07032
+Attendance		Late Permit		admin		2015-11-18		14:36:20		Rejected		20151102162405-11008
+Attendance		Leave Permit		admin		2015-11-18		14:37:06		Add		DIR012
+Attendance		Leave Permit		admin		2015-11-18		14:41:11		Add		DIR012
+Attendance		Leave Permit		admin		2015-11-18		14:41:19		Approved		20151118144111-DIR012
+Attendance		Leave Permit		admin		2015-11-18		14:41:25		Approved		20151118144111-DIR012
+Attendance		Leave Permit		admin		2015-11-18		14:41:37		Approved		20151118144111-DIR012
+Attendance		Leave Permit		admin		2015-11-18		14:41:41		Approved		20151102160239-05019
+Attendance		Leave Permit		admin		2015-11-18		14:45:53		Approved		20151118144111-DIR012
+Attendance		Leave Permit		admin		2015-11-18		14:49:32		Approved		20151118144111-DIR012
+Attendance		Leave Permit		admin		2015-11-18		14:49:40		Rejected		20151102160239-05019
+Attendance		Leave Permit		admin		2015-11-18		14:50:04		Add		9008
+Attendance		Leave Permit		admin		2015-11-18		14:50:08		Approved		20151118145004-9008
+Attendance		Manual Input		admin		2015-11-18		15:26:36		Add		12006
+Attendance		Manual Input		admin		2015-11-18		15:27:12		Add		12006
+Attendance		Manual Input		admin		2015-11-18		15:41:10		Add		12006
+Attendance		Manual Input		admin		2015-11-18		15:46:49		Add		12006
+Attendance		Manual Input		admin		2015-11-18		15:48:26		Add		12006
+Attendance		Manual Input		admin		2015-11-18		15:48:48		Add		12006
+Attendance		Manual Input		admin		2015-11-18		15:49:29		Add		12006
+Attendance		Manual Input		admin		2015-11-18		15:54:16		Add		12006
+Attendance		Manual Input		admin		2015-11-18		15:54:42		Add		12006
+Attendance		Manual Input		admin		2015-11-18		15:55:32		Add		12006
+Attendance, Manual Input, admin, Add		12006		admin		2015-11-18		15:55:32				
+Attendance		Manual Input		admin		2015-11-18		15:56:10		Add		10024
+Attendance		Manual Input		admin		2015-11-18		15:56:10		Add		05019
+Attendance		Manual Input		admin		2015-11-18		15:56:58		Add		10024
+Attendance		Manual Input		admin		2015-11-18		15:56:58		Add		05019
+Attendance		Manual Input		admin		2015-11-18		16:02:09		Add		10024
+Attendance		Manual Input		admin		2015-11-18		16:02:09		Add		05019
+Attendance		Manual Input		admin		2015-11-18		16:05:57		Add		10024
+Attendance		Manual Input		admin		2015-11-18		16:05:57		Add		05019
+Attendance		Overtime Letter		admin		2015-11-18		16:06:49		Add		15012
+Attendance		Shift Change		admin		2015-11-18		16:07:51		Add		20151118160751
+Attendance		ReEntry Permit		admin		2015-11-18		16:08:01		Approved		20151103103727-05019

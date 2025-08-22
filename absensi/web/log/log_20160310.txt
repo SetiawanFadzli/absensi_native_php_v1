@@ -1,0 +1,23 @@
+Benefit		Loan Order		dodi		2016-03-10		10:46:31		Add		
+Benefit		Loan Order		Admin		2016-03-10		10:47:43		Add		
+Payroll		Setting Loan List		Admin		2016-03-10		11:19:55		Update		Staff => company
+Payroll		Setting Loan List		Admin		2016-03-10		11:21:25		Add		Staff
+Payroll		Setting Loan List		Admin		2016-03-10		11:22:24		Delete		company
+Payroll		Setting Loan List		Admin		2016-03-10		11:22:54		Add		Loan Company
+Payroll		Setting Loan List		Admin		2016-03-10		11:24:55		Delete		Loan Company
+Payroll		Setting Loan List		Admin		2016-03-10		11:25:20		Add		company loan
+Benefit		Loan Order		Admin		2016-03-10		11:25:48		Add		
+Payroll		Setting Loan List		Admin		2016-03-10		11:25:57		Delete		company loan
+Payroll		Setting Loan List		Admin		2016-03-10		11:26:23		Add			company loan
+Benefit		Loan Order		Admin		2016-03-10		11:26:36		Add		
+Benefit		Loan Order		Admin		2016-03-10		11:27:52		Add		
+Benefit		Loan List		Admin		2016-03-10		11:49:13		Delete		-121116-A0719
+Benefit		Loan Order		Admin		2016-03-10		11:49:37		Add		
+Benefit		Loan List		Admin		2016-03-10		11:49:46		Delete		-121116-A0719
+Benefit		Loan Order		dodi		2016-03-10		13:33:43		Add		20160201_A0719
+Benefit		Loan List		dodi		2016-03-10		17:11:18		Delete		-121116-A0719
+Benefit		Loan List		dodi		2016-03-10		17:11:50		Delete		-121116-A0719
+Benefit		Loan List		dodi		2016-03-10		17:12:35		Delete		-121116-A0719
+Benefit		Loan List		dodi		2016-03-10		17:13:12		Delete		-121116-A0719
+Benefit		Loan List		dodi		2016-03-10		17:15:14		Delete		20160201_A0719-121116-A0719
+-----		Import Data Loan request		dodi		2016-03-10		17:15:27				

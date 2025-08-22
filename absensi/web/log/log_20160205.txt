@@ -1,0 +1,14 @@
+Organization		Company		admin		2016-02-05		15:00:04		Update		002 => 002
+Update		Change ID Company		admin		2016-02-05		15:00:04				
+Attendance		Shift Schedule		admin		2016-02-05		15:08:55		Update		Staff | 2015-12-01
+Setting		Table Shift		toto		2016-02-05		15:15:53		Add / Update		Oprasional
+		Shift Schedule		dodi		2016-02-05		16:06:21		import		Oprasional | 2016-01-01
+		Shift Schedule		dodi		2016-02-05		16:16:04		import		Oprasional | 2016-01-01
+Attendance		Shift Schedule		dodi		2016-02-05		16:18:14		Delete		 | 
+-----		Import Data Scedule		dodi		2016-02-05		16:48:11				
+-----		Import Data Scedule		dodi		2016-02-05		16:50:50				
+-----		Import Data Scedule		dodi		2016-02-05		16:53:08				
+-----		Import Data Scedule		dodi		2016-02-05		16:55:53				
+-----		Import Data Scedule		dodi		2016-02-05		16:59:18				
+-----		Import Data Scedule		dodi		2016-02-05		17:05:09				
+-----		Import Data Scedule		dodi		2016-02-05		17:05:59				

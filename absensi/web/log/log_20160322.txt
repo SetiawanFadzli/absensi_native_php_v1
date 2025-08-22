@@ -1,0 +1,28 @@
+-----		Import Data Loan request		dodi		2016-03-22		13:41:38				
+-----		Import Data Loan request		dodi		2016-03-22		13:43:48				
+-----		Import Data Loan request		dodi		2016-03-22		13:44:44				
+Benefit		Other Transaction List		dodi		2016-03-22		14:04:41		Delete		20160322111504
+-----		Import Data Loan request		dodi		2016-03-22		14:05:07				
+-----		Import Data Loan request		dodi		2016-03-22		14:10:00				
+-----		Import Data Loan request		dodi		2016-03-22		14:11:24				
+-----		Import Data Loan request		dodi		2016-03-22		14:13:54				
+-----		Import Data Loan request		dodi		2016-03-22		14:14:24				
+Benefit		Other Transaction List		dodi		2016-03-22		14:15:00		Delete		20160201_A289
+-----		Import Data Loan request		dodi		2016-03-22		14:15:11				
+-----		Import Data Loan request		dodi		2016-03-22		14:15:26				
+-----		Import Data Loan request		dodi		2016-03-22		14:18:20				
+Employee		Master Employee		dodi		2016-03-22		14:59:27		Update		141013-N6107
+Employee		Master Employee		dodi		2016-03-22		14:59:27		Update		Change ID
+Benefit		Other Transaction List		dodi		2016-03-22		15:19:56		Delete		20160201_A289
+Benefit		Other Transaction List		dodi		2016-03-22		15:19:56		Delete		20160201_A0719
+Benefit		Other Transaction List		dodi		2016-03-22		15:19:56		Delete		20160201_A0639
+Setting		Table Shift		dodi		2016-03-22		15:35:01		Add / Update		GIIC
+Setting		Table Shift		dodi		2016-03-22		15:35:12		Add / Update		GIIC
+Benefit		Other Transaction List		dodi		2016-03-22		15:43:37		Delete		20160201_A0719
+Benefit		Other Transaction List		dodi		2016-03-22		15:43:37		Delete		20160201_A0639
+-----		Import Data Loan request		dodi		2016-03-22		15:52:05				
+-----		Import Data Loan request		dodi		2016-03-22		15:53:39				
+Employee		Master Employee		toto		2016-03-22		16:55:49		Update		141013-N6107
+Employee		Master Employee		toto		2016-03-22		16:55:49		Update		Change ID
+Employee		Master Employee		toto		2016-03-22		17:12:35		Update		080107-R0386
+Employee		Master Employee		toto		2016-03-22		17:12:35		Update		Change ID

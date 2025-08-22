@@ -1,0 +1,10 @@
+Setting		Ramadhan		azzli		2019-05-02		10:35:56		Add		2019-05-06
+Setting		Table Shift		azzli		2019-05-02		10:45:24		Add / Update		staff830_2
+Setting		Table Shift		azzli		2019-05-02		10:45:54		Add / Update		staff830_2
+Employee		Master Employee		azzli		2019-05-02		11:01:09		Update		ID011407441
+Employee		Master Employee		azzli		2019-05-02		11:01:09		Update		Change ID
+Employee		Master Employee		azzli		2019-05-02		11:26:58		Update		ID011407441
+Employee		Master Employee		azzli		2019-05-02		11:26:58		Update		Change ID
+Employee		Master Employee		azzli		2019-05-02		11:32:59		Update		ID011407441
+Employee		Master Employee		azzli		2019-05-02		11:32:59		Update		Change ID
+Setting		Table Shift		azzli		2019-05-02		11:42:09		Add / Update		staff830_2

@@ -1,0 +1,45 @@
+Attendance		Leave Permit		ratnah		2016-02-20		08:53:26		Add		121116-A0719
+Attendance		Manual Input		ratnah		2016-02-20		08:58:44		Add		121116-A0719
+Payroll		Position Allowance		admin		2016-02-20		09:17:12		Add		Keeper
+Payroll		Position Allowance		admin		2016-02-20		09:17:19		Delete		TitleAsist-2016-02-01-2025-12-31
+Payroll		Position Allowance		admin		2016-02-20		09:17:19		Delete		TitleManag-2016-02-01-2025-12-31
+Payroll		Position Allowance		admin		2016-02-20		09:19:27		Add		Leader
+Payroll		Position Allowance		admin		2016-02-20		09:20:36		Add		Foreman
+Payroll		Position Allowance		admin		2016-02-20		09:21:39		Add		Junior Superviso
+Payroll		Position Allowance		admin		2016-02-20		09:21:56		Update		Junior SVP
+Payroll		Position Allowance		admin		2016-02-20		09:25:04		Add		SeniorSVP
+Payroll		Position Allowance		admin		2016-02-20		09:25:13		Update		JuniorSVP
+Payroll		Position Allowance		admin		2016-02-20		09:26:52		Add		AsistJunMGR
+Payroll		Position Allowance		admin		2016-02-20		09:27:12		Update		AstJunMGR
+Payroll		Position Allowance		admin		2016-02-20		09:28:15		Add		AstSenMGR
+Payroll		Position Allowance		admin		2016-02-20		09:29:08		Add		JunMGR
+Payroll		Position Allowance		admin		2016-02-20		09:30:04		Add		SenMGR
+Payroll		Position Allowance		admin		2016-02-20		09:31:49		Add		MGR
+Payroll		Function Allowance		admin		2016-02-20		09:32:51		Delete		FunctManager-2016-01-01-2025-12-31
+Payroll		Function Allowance		admin		2016-02-20		09:35:18		Add		DivWarehouse
+Payroll		Function Allowance		admin		2016-02-20		09:36:34		Add		WH1
+Payroll		Function Allowance		admin		2016-02-20		09:37:39		Add		FunctAll1
+Payroll		Function Allowance		admin		2016-02-20		09:38:18		Add		FunctAll2
+Payroll		Function Allowance		admin		2016-02-20		09:38:49		Add		FunctAll3
+Payroll		Function Allowance		admin		2016-02-20		09:39:33		Add		FunctAll4
+Payroll		Function Allowance		admin		2016-02-20		09:40:10		Add		FunctAll5
+Payroll		Function Allowance		admin		2016-02-20		09:40:44		Add		FunctAll6
+Payroll		Function Allowance		admin		2016-02-20		09:41:19		Add		FunctAll7
+Payroll		Family Allowance		admin		2016-02-20		09:42:20		Update		FamAllw
+Payroll		Family Allowance		admin		2016-02-20		09:42:36		Update		FamAllw
+Payroll		Family Allowance		admin		2016-02-20		09:43:04		Add		FamAlw1
+Payroll		Port Allowance		admin		2016-02-20		09:44:16		Update		PortAllw
+-----		Import Data Master Employee Allowance		ratnah		2016-02-20		10:12:03				
+-----		Import Data Master Employee Allowance		ratnah		2016-02-20		10:14:20				
+-----		Import Data Master Employee Allowance		ratnah		2016-02-20		10:14:30				
+-----		Import Data Master Employee Allowance		ratnah		2016-02-20		10:16:31				
+-----		Import Data Master Employee Allowance		ratnah		2016-02-20		10:16:50				
+-----		Import Data Master Employee Allowance		ratnah		2016-02-20		10:21:42				
+-----		Import Data Master Employee Allowance		ratnah		2016-02-20		10:22:28				
+-----		Import Data Master Employee Allowance		ratnah		2016-02-20		10:27:39				
+-----		Import Data Master Employee Allowance		ratnah		2016-02-20		10:35:36				
+Payroll		Family Allowance		admin		2016-02-20		10:37:45		Update		FamAllw1
+-----		Import Data Master Employee		ratnah		2016-02-20		11:30:42				
+-----		Import Data Master Employee		ratnah		2016-02-20		11:33:47				
+Employee		Master Employee		ratnah		2016-02-20		11:35:02		Delete		Master Employee AND Master Personal
+-----		Import Data Master Employee		ratnah		2016-02-20		11:35:48				

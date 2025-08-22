@@ -1,0 +1,44 @@
+				dodi		2016-03-05		09:07:16		Approve		DEM20160303150945
+Attendance		Overtime Letter		dodi		2016-03-05		09:10:30		Approved		20160215_S0702-121116-S0702
+				dodi		2016-03-05		09:11:46		Approve		DEM20160303150945
+Attendance		Overtime Letter		dodi		2016-03-05		09:21:23		Rejected		20160215_S0702-121116-S0702
+Attendance		Overtime Letter		dodi		2016-03-05		09:21:32		Approved		20160215_S0702-121116-S0702
+Attendance		Overtime Letter		dodi		2016-03-05		09:22:10		Rejected		20160215_S0702-121116-S0702
+Attendance		Overtime Letter		dodi		2016-03-05		09:22:59		Approved		20160215_S0702-121116-S0702
+Attendance		Overtime Letter		dodi		2016-03-05		09:26:06		Approved		20160215_S0702-121116-S0702
+Attendance		Overtime Letter		dodi		2016-03-05		09:26:17		Rejected		20160215_S0702-121116-S0702
+				toto		2016-03-05		09:26:39		Approve		DEM20160303150945
+Attendance		Overtime Letter		dodi		2016-03-05		09:26:41		Approved		20160215_S0702-121116-S0702
+Attendance		Overtime Letter		dodi		2016-03-05		09:27:33		Approved		20160215_S0702-121116-S0702
+Attendance		Overtime Letter		dodi		2016-03-05		09:27:40		Rejected		20160215_S0702-121116-S0702
+Attendance		Overtime Letter		dodi		2016-03-05		09:27:49		Approved		20160215_S0702-121116-S0702
+Attendance		Overtime Letter		dodi		2016-03-05		09:31:08		Approved		20160215_S0702-121116-S0702
+Attendance		Overtime Letter		dodi		2016-03-05		09:31:16		Rejected		20160215_S0702-121116-S0702
+Attendance		Overtime Letter		dodi		2016-03-05		09:33:01		Approved		20160215_S0702-121116-S0702
+Attendance		Overtime Letter		dodi		2016-03-05		09:34:53		Approved		20160215_S0702-121116-S0702
+Attendance		Overtime Letter		dodi		2016-03-05		09:37:51		Rejected		20160129_S0778-130116-S0778
+Attendance		Overtime Letter		dodi		2016-03-05		09:38:14		Update		130116-S0778
+Attendance		Overtime Letter		dodi		2016-03-05		09:39:34		Update		130116-S0778
+Attendance		Overtime Letter		dodi		2016-03-05		09:40:41		Update		130116-S0778
+Attendance		Overtime Letter		dodi		2016-03-05		09:41:50		Update		130116-S0778
+Attendance		Leave Permit		dodi		2016-03-05		09:52:13		Rejected		20160303170951-121116-A0729
+Attendance		Leave Permit		dodi		2016-03-05		09:52:24		Approved		20160303170951-121116-A0729
+Attendance		Leave Permit		dodi		2016-03-05		09:54:41		Rejected		20160303170951-121116-A0729
+Attendance		Leave Permit		dodi		2016-03-05		09:55:03		Update		121116-A0729 | 2016-03-03
+Attendance		Leave Permit		dodi		2016-03-05		09:59:02		Update		121116-A0729 | 2016-03-03
+Attendance		Early Out Permit		dodi		2016-03-05		10:01:31		Rejected		20160210160113-131007-U0934
+Attendance		Early Out Permit		dodi		2016-03-05		10:03:15		Update		131007-U0934
+Attendance		Late Permit		dodi		2016-03-05		10:03:58		Add		121116-A0719
+Attendance		Late Permit		dodi		2016-03-05		10:05:04		Update		121116-A0719
+Attendance		Late Permit		dodi		2016-03-05		10:06:03		Update		121116-A0719
+Attendance		Late Permit		dodi		2016-03-05		10:06:09		Rejected		20160305100358-121116-A0719
+Attendance		Late Permit		dodi		2016-03-05		10:06:17		Update		121116-A0719
+				dodi		2016-03-05		10:10:20		Approve		DEM20160303150945
+Attendance		ReEntry Permit		dodi		2016-03-05		10:16:57		Add		121116-A0719
+Attendance		ReEntry Permit		dodi		2016-03-05		10:21:53		Update		121116-A0719
+Attendance		ReEntry Permit		dodi		2016-03-05		10:21:59		Rejected		20160305101657-121116-A0719
+Attendance		ReEntry Permit		dodi		2016-03-05		10:22:06		Update		121116-A0719
+				dodi		2016-03-05		11:07:54		Approve		DEM20160303150945
+-----		Import Data Leave		dodi		2016-03-05		11:54:39				
+				toto		2016-03-05		11:54:55		Approve		DEM20160303150945
+				dodi		2016-03-05		12:05:38		Approve		DEM20160303150945

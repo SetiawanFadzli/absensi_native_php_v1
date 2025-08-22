@@ -1,0 +1,27 @@
+Employee		Memorandum		admin		2015-11-10		11:00:37		Add		15004
+Employee		Log Employee Transfer		admin		2015-11-10		11:00:58		Approve		SP120151110110022
+Employee		Memorandum		admin		2015-11-10		11:05:15		Add		15012
+Employee		Log Employee Transfer		admin		2015-11-10		11:05:20		Approve		20151110110502
+				admin		2015-11-10		11:05:47		Add		15005
+Employee		Log Employee Transfer		admin		2015-11-10		11:05:54		Approve		20151110110537
+Employee		Master Employee		admin		2015-11-10		11:12:16		Update		15012
+Employee		Master Employee		admin		2015-11-10		11:12:30		Update		12006
+Employee		Log Contracts Employee		admin		2015-11-10		13:36:48		Add		12006
+Employee		Memorandum		admin		2015-11-10		13:46:57		Add		12006
+Employee		Log Employee Transfer		admin		2015-11-10		13:47:01		Approve		SP120151110134646
+Employee		Log Courses/Training/Seminar Employee		admin		2015-11-10		14:03:58		Add		12006
+Employee		Log Career Employee		admin		2015-11-10		14:04:43		Add		12006
+Employee		Log Sick Employee		admin		2015-11-10		14:07:22		Add		12006
+Employee		Log Education Employee		admin		2015-11-10		14:11:51		Add		12006
+Employee		Log Language Employee		admin		2015-11-10		14:13:18		Add		12006
+Employee		Log Test Result Employee		admin		2015-11-10		14:15:30		Add		12006
+Employee		Log Others Employee		admin		2015-11-10		14:20:56		Add		12006
+Employee		Log Work Experience Employee		admin		2015-11-10		14:29:19		Add		12006
+Employee		Master Employee		admin		2015-11-10		14:49:35		Add		6
+Employee		Log Family Employee		admin		2015-11-10		14:53:29		Add		6
+Employee		Log Emeregency Employee		admin		2015-11-10		14:55:47		Add		6
+Employee		Log Education Employee		admin		2015-11-10		14:56:33		Add		6
+Employee		Log Certificate Employee		admin		2015-11-10		14:57:10		Add		6
+Employee		Log Language Employee		admin		2015-11-10		15:01:14		Add		6
+Employee		Log Courses/Training/Seminar Employee		admin		2015-11-10		15:05:27		Add		6
+Employee		Log Skill Employee		admin		2015-11-10		15:06:56		Add		6

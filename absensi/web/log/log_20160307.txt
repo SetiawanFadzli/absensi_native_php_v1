@@ -1,0 +1,47 @@
+				dodi		2016-03-07		10:08:08		Approve		DEM20160303150945
+				dodi		2016-03-07		10:09:24		Approve		DEM20160303150945
+-----		Import Data overtime		dodi		2016-03-07		10:20:23				
+-----		Import Data overtime		dodi		2016-03-07		10:36:46				
+-----		Import Data Master Employee Shift		dodi		2016-03-07		11:02:15				
+				dodi		2016-03-07		11:19:18		Approve		DEM20160303150945
+				dodi		2016-03-07		11:25:50		Approve		DEM20160303150945
+				dodi		2016-03-07		11:36:01		Approve		DEM20160303150945
+				dodi		2016-03-07		11:48:05		Approve		DEM20160303150945
+Attendance		Leave Permit		dodi		2016-03-07		12:00:18		Rejected		20160126_F279-020102-F279
+				toto		2016-03-07		12:00:50		Approve		DEM20160303150945
+Attendance		Leave		dodi		2016-03-07		12:05:08		Update		T => T
+Attendance		Leave Permit		dodi		2016-03-07		12:05:44		Update		020102-F279 | 2016-01-26
+				toto		2016-03-07		13:00:33		Approve		DEM20160303150945
+				dodi		2016-03-07		13:09:57		Approve		DEM20160303150945
+				dodi		2016-03-07		13:10:07		Approve		DEM20160303150945
+				dodi		2016-03-07		13:10:09		Approve		DEM20160303150945
+				dodi		2016-03-07		13:12:11		Approve		DEM20160303150945
+				dodi		2016-03-07		13:21:09		Approve		DEM20160303150945
+Attendance		Leave		dodi		2016-03-07		13:27:39		Update		T => T
+Attendance		Leave		dodi		2016-03-07		13:28:00		Update		P5 => P5
+				dodi		2016-03-07		13:29:16		Approve		DEM20160303150945
+				dodi		2016-03-07		13:48:45		Approve		DEM20160303150945
+-----		Import Data Master Employee Shift		dodi		2016-03-07		13:58:08				
+Employee		Master Employee		dodi		2016-03-07		14:01:21		Update		121116-A0719
+Employee		Master Employee		dodi		2016-03-07		14:01:21		Update		Change ID
+Attendance		Overtime Letter		dodi		2016-03-07		14:04:07		Rejected		20160215_Y6149-160118-Y6149
+Attendance		Overtime Letter		dodi		2016-03-07		14:04:34		Update		160118-Y6149
+Attendance		Leave Permit		dodi		2016-03-07		14:06:59		Rejected		20160303170951-121116-A0729
+Attendance		Leave Permit		dodi		2016-03-07		14:07:08		Update		121116-A0729 | 2016-03-03
+Setting		Table Shift		dodi		2016-03-07		14:39:01		Add / Update		WEREHOUSE
+Attendance		Shift Schedule		dodi		2016-03-07		14:47:57		Delete		 | 
+Attendance		Shift Schedule		dodi		2016-03-07		14:48:25		Add		WH1
+				dodi		2016-03-07		14:48:48		Approve		DEM20160303150945
+Attendance		Shift Schedule		dodi		2016-03-07		14:51:14		Add		DIAN ARIESKA
+Attendance		Shift Schedule		dodi		2016-03-07		14:51:46		Add		SUHAYA
+				dodi		2016-03-07		14:55:14		Approve		DEM20160303150945
+Attendance		Shift Schedule		dodi		2016-03-07		14:59:54		Update		WH1 | 2016-01-01
+Setting		Table Shift		toto		2016-03-07		15:12:49		Add / Update		TRUCKING
+Attendance		Shift Schedule		dodi		2016-03-07		15:30:26		Add		A
+Attendance		Shift Schedule		dodi		2016-03-07		15:35:50		Delete		 | 
+Attendance		Leave		dodi		2016-03-07		15:53:43		Update		P3 => P3
+Employee		Log Salary Employee		dodi		2016-03-07		16:21:54		Update		121116-A0719
+Employee		Log Salary Employee		dodi		2016-03-07		16:23:13		Update		121116-A0719
+		rptadailytsarptdefault.php		dodi		2016-03-07		16:30:23		Add		101001-J4729
+		rptadailytsarptdefault.php		dodi		2016-03-07		16:30:23		Add		101001-J4729
+Setting		Table Shift		toto		2016-03-07		16:39:52		Add / Update		PO

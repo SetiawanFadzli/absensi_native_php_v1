@@ -1,0 +1,22 @@
+				admin		2016-05-11		08:04:37		Approve		PRO20160419165637
+				admin		2016-05-11		08:32:20		Approve		PRO20160419165637
+Organization		Position		admin		2016-05-11		09:33:33		Delete		
+-----		Import Data Master Employee		admin		2016-05-11		09:33:59				
+-----		IMPORT CARD		admin		2016-05-11		10:02:01				
+-----		IMPORT CARD		admin		2016-05-11		10:04:56				
+-----		IMPORT CARD		admin		2016-05-11		10:16:17				
+-----		IMPORT CARD		admin		2016-05-11		10:43:26				
+-----		IMPORT CARD		admin		2016-05-11		10:56:26				
+-----		Import Data Master Employee		admin		2016-05-11		11:00:43				
+-----		IMPORT CARD		admin		2016-05-11		11:01:15				
+-----		IMPORT CARD		admin		2016-05-11		11:04:25				
+				admin		2016-05-11		11:25:30		Approve		PRO20160419165637
+Setting		Table Shift		admin		2016-05-11		11:55:39		Add / Update		Staff800
+Setting		Table Shift		admin		2016-05-11		11:55:53		Add / Update		Staff800
+Employee		Master Employee		admin		2016-05-11		12:00:47		Update		ID010005761
+Employee		Master Employee		admin		2016-05-11		12:00:47		Update		Change ID
+				admin		2016-05-11		13:19:25		Approve		PRO20160419165637
+				admin		2016-05-11		14:02:01		Approve		PRO20160419165637
+				admin		2016-05-11		14:08:10		Approve		PRO20160419165637
+				admin		2016-05-11		16:06:35		Approve		PRO20160419165637
+				admin		2016-05-11		21:04:13		Approve		PRO20160419165637

@@ -1,0 +1,7 @@
+Attendance		Shift Schedule		dodi		2016-02-04		14:15:56		Add		Staff
+Attendance		Shift Schedule		dodi		2016-02-04		14:23:01		Update		Staff | 2016-02-01
+Attendance		Shift Schedule		dodi		2016-02-04		14:24:24		Update		Staff | 2016-02-01
+Attendance		Shift Schedule		dodi		2016-02-04		15:17:27		Update		Staff | 2016-02-01
+Attendance		Shift Schedule		dodi		2016-02-04		15:21:39		Update		Staff | 2016-02-01
+Attendance		Shift Schedule		dodi		2016-02-04		16:39:39		Update		Staff | 2016-02-01
+Attendance		Shift Schedule		dodi		2016-02-04		16:39:59		Update		Staff | 2016-02-01

@@ -1,0 +1,10 @@
+Setting		Standard Working				2015-06-26		09:41:49		Add		EMI,PT. Energy Management Indonesia - 2015
+Setting		Standard Working				2015-06-26		09:47:10		Update		001,PT. Hastings Mitratama - 2015 => 001,PT. Hastings Mitratama - 2015
+Setting		Ramadhan				2015-06-26		09:54:08		Update		2015-06-16 => 2015-06-18
+Setting		Ramadhan				2015-06-26		09:55:50		Update		2015-06-18 => 2015-06-18
+Employee		Nation				2015-06-26		10:09:08		Update		1 => 1
+Employee		Nation				2015-06-26		10:12:40		Update		5 => 5
+Employee		Nation				2015-06-26		10:12:46		Update		4 => 4
+Employee		Nation				2015-06-26		10:12:53		Update		3 => 3
+Employee		Nation				2015-06-26		10:13:00		Update		2 => 2
+Attendance		Leave Permit				2015-06-26		14:30:45		Add		D001013

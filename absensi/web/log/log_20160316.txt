@@ -1,0 +1,29 @@
+-----		Import Data Master Employee		dodi		2016-03-16		13:22:11				
+-----		Import Data Master Employee		dodi		2016-03-16		13:45:01				
+-----		Import Data Master Employee		dodi		2016-03-16		13:50:22				
+-----		Import Data Master Employee		dodi		2016-03-16		13:53:48				
+-----		Import Data Master Employee		dodi		2016-03-16		13:55:10				
+-----		Import Data Master Employee		dodi		2016-03-16		13:56:23				
+Organization		Position		dodi		2016-03-16		14:27:24		Add		029
+Organization		Position		dodi		2016-03-16		14:28:08		Add		030
+Organization		Position		dodi		2016-03-16		14:35:55		Add		000
+Organization		Position		dodi		2016-03-16		14:38:09		Add		031
+Organization		Position		dodi		2016-03-16		14:38:20		Update		031 => 031
+-----		Import Data Master Employee		dodi		2016-03-16		14:40:02				
+-----		Import Data Master Employee		dodi		2016-03-16		14:44:38				
+-----		Import Data Master Employee		dodi		2016-03-16		14:46:27				
+-----		Import Data Master Employee		dodi		2016-03-16		14:48:17				
+Employee		Log Salary Employee		toto		2016-03-16		14:57:15		Update		160215-I6152
+Employee		Log Salary Employee		toto		2016-03-16		14:58:45		Update		160215-I6152
+Employee		Log Salary Employee		toto		2016-03-16		15:22:11		Update		160125-D6151
+Employee		Log Salary Employee		toto		2016-03-16		15:22:48		Update		160118-E6148
+Employee		Log Salary Employee		toto		2016-03-16		15:23:18		Update		160118-Y6149
+Employee		Log Salary Employee		toto		2016-03-16		15:23:49		Update		160118-L6150
+Employee		Master Employee		toto		2016-03-16		16:17:21		Update		990201-A120
+Employee		Master Employee		toto		2016-03-16		16:17:21		Update		Change ID
+Employee		Master Employee		toto		2016-03-16		16:18:21		Update		150819-M6136
+Employee		Master Employee		toto		2016-03-16		16:18:21		Update		Change ID
+Employee		Master Employee		toto		2016-03-16		16:19:14		Update		121112-A0684
+Employee		Master Employee		toto		2016-03-16		16:19:14		Update		Change ID
+Employee		Master Employee		toto		2016-03-16		16:19:47		Update		140213-R6009
+Employee		Master Employee		toto		2016-03-16		16:19:47		Update		Change ID

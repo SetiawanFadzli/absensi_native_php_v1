@@ -1,0 +1,22 @@
+Organozation		Company Policy		Admin		2015-12-16		09:41:03		Add		
+Setting		Field		Admin		2015-12-16		09:46:40		Delete		19
+Setting		Field		Admin		2015-12-16		09:46:40		Delete		18
+Setting		Retirement		admin		2015-12-16		10:16:01		Delete		STF,Staff
+Setting		Retiring Age		admin		2015-12-16		10:27:05		Add		All Level
+Setting		Retiring Age		admin		2015-12-16		10:32:21		Add		All Level
+Employee		Memorandum		Admin		2015-12-16		11:31:37		Add		10024
+Employee		Log Employee Transfer		Admin		2015-12-16		11:31:50		Approve		SP120151216113133
+Employee		Master Employee		Admin		2015-12-16		11:32:07		Update		10024
+Employee		Memorandum		admin		2015-12-16		13:46:37		Add		10024
+Employee		Log Employee Transfer		admin		2015-12-16		13:46:41		Approve		20151216134614
+				Admin		2015-12-16		14:54:40		Add		15012
+Attendance		Early Out Permit		Admin		2015-12-16		15:56:15		Add		05019
+Attendance		Early Out Permit		Admin		2015-12-16		15:56:19		Approved		20151216155615-05019
+Attendance		Early Out Permit		everyone		2015-12-16		15:58:02		Add		10024
+Attendance		Early Out Permit		everyone		2015-12-16		15:58:06		Approved		20151216155802-10024
+Attendance		Early Out Permit		everyone		2015-12-16		16:01:37		Add		10024
+Attendance		Early Out Permit		everyone		2015-12-16		16:01:47		Approved		20151216160137-10024
+Attendance		Early Out Permit		everyone		2015-12-16		16:02:36		Approved		20151216160137-10024
+Attendance		Early Out Permit		everyone		2015-12-16		16:05:13		Add		10024
+Attendance		Late Permit		everyone		2015-12-16		16:15:09		Add		10024
+Attendance		Leave Permit		everyone		2015-12-16		16:28:22		Add		10024

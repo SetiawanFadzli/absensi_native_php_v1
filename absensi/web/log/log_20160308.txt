@@ -1,0 +1,19 @@
+Setting		Table Shift		toto		2016-03-08		09:39:11		Add / Update		OB
+Setting		Table Shift		toto		2016-03-08		09:50:55		Add / Update		OB
+Attendance		Shift Schedule		dodi		2016-03-08		10:02:40		Add		
+Attendance		Shift Schedule		dodi		2016-03-08		10:04:05		Add		
+Employee		Master Employee		dodi		2016-03-08		10:18:21		Add		123456789
+Employee		Master Employee		dodi		2016-03-08		10:18:21		Update		Change ID
+Employee		Master Employee		admin		2016-03-08		10:21:29		Add		12343
+Employee		Master Employee		admin		2016-03-08		10:21:29		Update		Change ID
+Attendance		Shift Schedule		dodi		2016-03-08		10:36:22		Update		 | 2016-01-01
+Attendance		Shift Schedule		dodi		2016-03-08		10:36:29		Update		 | 2016-01-01
+Employee		Master Employee		admin		2016-03-08		10:39:41		Update		12343
+Employee		Master Employee		admin		2016-03-08		10:39:41		Update		Change ID
+Employee		Master Employee		admin		2016-03-08		10:39:50		Delete		Master Employee AND Master Personal
+Attendance		Shift Schedule		admin		2016-03-08		11:54:58		Add		TEST
+Attendance		Leave		dodi		2016-03-08		13:34:35		Update		P5 => P5
+Attendance		Leave		dodi		2016-03-08		13:35:07		Update		T2 => T2
+Attendance		Leave		dodi		2016-03-08		13:35:18		Update		P3 => P3
+Setting		Table Shift		toto		2016-03-08		13:54:22		Add / Update		WEREHOUSE
+Attendance		Shift Schedule		admin		2016-03-08		15:41:32		Delete		 | 

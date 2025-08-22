@@ -1,0 +1,16 @@
+Employee		Master Employee		admin		2015-11-11		08:21:33		Add		9
+Employee		Log Salary Employee		admin		2015-11-11		08:44:26		Update		9
+Employee		Log Salary Employee		admin		2015-11-11		08:45:12		Update		9
+Employee		Log Salary Employee		bon		2015-11-11		09:40:45		Update		12006
+Employee		Log Salary Employee		bon		2015-11-11		09:41:57		Update		12006
+Payroll		Setting Loan List		admin		2015-11-11		09:45:47		Add		Staff
+Payroll		Setting Loan List		admin		2015-11-11		09:45:56		Update		Staff => Staff
+Employee		Master Employee		bon		2015-11-11		13:46:05		Update		07032
+Employee		Master Employee		bon		2015-11-11		13:48:11		Update		07032
+Employee		Master Employee		bon		2015-11-11		13:48:11		Update		Change ID
+Employee		Log Salary Employee		bon		2015-11-11		13:51:03		Update		6
+Employee		Master Employee		bon		2015-11-11		13:53:06		Update		6
+Employee		Log Salary Employee		bon		2015-11-11		13:54:51		Update		6
+Employee		Master Employee		bon		2015-11-11		14:02:06		Update		6
+Payroll		THR Table		bon		2015-11-11		14:33:58		Update		Natal
+Employee		Log Salary Employee		admin		2015-11-11		15:39:39		Update		11008

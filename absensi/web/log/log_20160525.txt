@@ -1,0 +1,6 @@
+				admin		2016-05-25		08:09:27		Approve		PRO20160419165637
+Setting		Table Shift		admin		2016-05-25		08:12:08		Add / Update		staff800
+Delete		Table Shift		admin		2016-05-25		08:12:17				
+				admin		2016-05-25		09:45:52		Approve		PRO20160419165637
+				admin		2016-05-25		10:36:14		Approve		PRO20160419165637
+				admin		2016-05-25		13:56:04		Approve		PRO20160419165637

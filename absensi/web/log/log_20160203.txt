@@ -1,0 +1,7 @@
+Settings		Holiday		admin		2016-02-03		13:22:27		Add		2016-02-03
+Settings		Holiday		admin		2016-02-03		13:27:37		Update		2016-02-03 => 2016-02-03
+Setting		Holiday		dodi		2016-02-03		14:28:01		Delete		2016-02-03 => Tes
+Setting		Holiday		dodi		2016-02-03		14:28:23		Delete		2016-02-02 => tets
+Settings		Holiday		dodi		2016-02-03		14:29:20		Add		2016-02-08
+Settings		Holiday		dodi		2016-02-03		14:30:07		Add		2016-02-09
+Settings		Holiday		admin		2016-02-03		14:39:14		Update		2016-01-01 => 2016-01-01

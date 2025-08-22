@@ -1,0 +1,56 @@
+Employee		Master Employee		admin		2016-01-20		08:59:02		Update		12006
+Employee		Master Employee		admin		2016-01-20		09:01:20		Update		12006
+Employee		Master Employee		admin		2016-01-20		09:01:49		Update		12006
+Employee		Master Employee		admin		2016-01-20		09:10:54		Update		12006
+Employee		Master Employee		dodi		2016-01-20		09:47:40		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		09:47:54		Delete		Master Employee AND Master Personal
+-----		Import Data Master Employee		dodi		2016-01-20		09:49:52				
+-----		Import Data Master Employee		dodi		2016-01-20		09:52:04				
+-----		Import Data Master Employee		dodi		2016-01-20		09:55:51				
+-----		Import Data Master Employee		dodi		2016-01-20		09:57:06				
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+Employee		Master Employee		dodi		2016-01-20		11:49:02		Delete		Master Employee AND Master Personal
+-----		Import Data Master Employee		dodi		2016-01-20		11:49:16				
+Setting		Standard Working		admin		2016-01-20		14:10:31		Add		002,PT SUMISHO GLOBAL LOGISTICS INDONESIA - 2015
+Employee		Log Salary Employee		admin		2016-01-20		14:33:08		Update		12006
+Attendance		Leave Permit		admin		2016-01-20		16:35:20		Add		12006
+Attendance		Leave Permit		admin		2016-01-20		16:35:27		Approved		20160120163520-12006
+Attendance		Leave Permit		admin		2016-01-20		16:37:23		Add		08020
+Attendance		Leave Permit		admin		2016-01-20		16:37:28		Approved		20160120163723-08020

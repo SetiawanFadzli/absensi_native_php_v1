@@ -1,0 +1,1309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="BookmarkManager">
+    <bookmark url="file://$PROJECT_DIR$/web/common/function/function.php" line="211" mnemonic="8" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f8f2e118-a752-4436-8155-e1a3b14a4374" name="Default" comment="" />
+    <ignored path="hrms_umum.iws" />
+    <ignored path=".idea/workspace.xml" />
+    <ignored path=".idea/dataSources.local.xml" />
+    <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
+    <option name="TRACKING_ENABLED" value="true" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ChangesViewManager" flattened_view="true" show_ignored="false" />
+  <component name="CreatePatchCommitExecutor">
+    <option name="PATCH_PATH" value="" />
+  </component>
+  <component name="DaemonCodeAnalyzer">
+    <disable_hints />
+  </component>
+  <component name="DatabaseView">
+    <option name="FLATTEN" value="false" />
+    <option name="GROUP_BY_TYPE" value="true" />
+    <option name="SORT_CHILDREN" value="false" />
+    <option name="SHOW_TABLE_CONSTRAINTS" value="true" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="default_target" />
+  <component name="FavoritesManager">
+    <favorites_list name="hrms_umum" />
+  </component>
+  <component name="FileEditorManager">
+    <leaf>
+      <file leaf-file-name="rptpayinstbanka.php" pinned="false" current-in-tab="true">
+        <entry file="file://$PROJECT_DIR$/web/report/payroll/rptpayinstbanka.php">
+          <provider selected="true" editor-type-id="text-editor">
+            <state vertical-scroll-proportion="2.459707" vertical-offset="816" max-vertical-offset="9112">
+              <caret line="127" column="28" selection-start-line="127" selection-start-column="28" selection-end-line="127" selection-end-column="28" />
+              <folding>
+                <marker date="1447229291786" expanded="true" signature="1610:1658" placeholder="select * fro..." />
+                <marker date="1447229291786" expanded="true" signature="2149:2197" placeholder="drop table `..." />
+                <marker date="1447229291786" expanded="true" signature="2767:2793" placeholder="select * fro..." />
+                <marker date="1447229291786" expanded="true" signature="5728:5787" placeholder="SELECT * FRO..." />
+                <marker date="1447229291786" expanded="true" signature="5922:6117" placeholder="SELECT * FRO..." />
+                <marker date="1447229291786" expanded="true" signature="7100:7177" placeholder="insert into ..." />
+                <marker date="1447229291786" expanded="true" signature="10181:10230" placeholder="..." />
+                <marker date="1447229291786" expanded="true" signature="12134:12189" placeholder="SELECT * FRO..." />
+                <marker date="1447229291786" expanded="true" signature="12217:12244" placeholder="SELECT * FRO..." />
+                <marker date="1447229291786" expanded="true" signature="13083:13144" placeholder="SELECT * FRO..." />
+                <marker date="1447229291786" expanded="true" signature="13921:14008" placeholder="SELECT * FRO..." />
+                <marker date="1447229291786" expanded="true" signature="14723:14809" placeholder="SELECT * FRO..." />
+                <marker date="1447229291786" expanded="true" signature="16258:16323" placeholder="select `tbtb..." />
+              </folding>
+            </state>
+          </provider>
+        </entry>
+      </file>
+    </leaf>
+  </component>
+  <component name="IdeDocumentHistory">
+    <option name="CHANGED_PATHS">
+      <list>
+        <option value="$PROJECT_DIR$/web/app/settings/tbpaymeala.php" />
+        <option value="$PROJECT_DIR$/web/app/payroll/tbpayprocessa.php" />
+        <option value="$PROJECT_DIR$/web/app/settings/tbpaytransdeducta.php" />
+        <option value="$PROJECT_DIR$/web/app/settings/tbpaymealdeducta.php" />
+        <option value="$PROJECT_DIR$/web/app/settings/tbpaylistthra.php" />
+        <option value="$PROJECT_DIR$/web/app/settings/tbpaylistbonusa.php" />
+        <option value="$PROJECT_DIR$/web/app/settings/tbpaythra.php" />
+        <option value="$PROJECT_DIR$/mobile/payroll_report.php" />
+        <option value="$PROJECT_DIR$/mobile/app/payroll/tbpayreimbursea.php" />
+        <option value="$PROJECT_DIR$/mobile/listmenu.php" />
+        <option value="$PROJECT_DIR$/mobile/common/style/style.css" />
+        <option value="$PROJECT_DIR$/mobile/report/payroll/rptpayslipgajia.php" />
+        <option value="$PROJECT_DIR$/mobile/app/employee/tbempinfa.php" />
+        <option value="$PROJECT_DIR$/web/login-admin.php" />
+        <option value="$PROJECT_DIR$/web/app/admin/tbseclogina.php" />
+        <option value="$PROJECT_DIR$/mobile/app/admin/tbseclogina.php" />
+        <option value="$PROJECT_DIR$/mobile/index.php" />
+        <option value="$PROJECT_DIR$/web/index.php" />
+        <option value="$PROJECT_DIR$/web/app/settings/tbpaybonusa.php" />
+        <option value="$PROJECT_DIR$/mobile/app/admin/tbseclistsecusrmgta.php" />
+        <option value="$PROJECT_DIR$/web/maintenance.php" />
+        <option value="$PROJECT_DIR$/web/app/maintenance/tbrestorea.php" />
+        <option value="$PROJECT_DIR$/web/app/notification/ntfmain.php" />
+        <option value="$PROJECT_DIR$/web/app/attendance/tbalistovertimea.php" />
+        <option value="$PROJECT_DIR$/web/app/attendance/tbalistlatepermita.php" />
+        <option value="$PROJECT_DIR$/web/app/attendance/tbalistearlyouta.php" />
+        <option value="$PROJECT_DIR$/web/app/attendance/tbaleavepermita.php" />
+        <option value="$PROJECT_DIR$/web/app/attendance/tbalistleavepermita.php" />
+        <option value="$PROJECT_DIR$/web/app/attendance/tbalistreentrypermita.php" />
+        <option value="$PROJECT_DIR$/web/report/payroll/rptpayspt1721a1tempa.php" />
+        <option value="$PROJECT_DIR$/mobile/app/admin/tbsecusrmgta.php" />
+        <option value="$PROJECT_DIR$/web/app/organization/tbtlistcompanya.php" />
+        <option value="$PROJECT_DIR$/web/app/attendance/tbalistmanualinputsa.php" />
+        <option value="$PROJECT_DIR$/web/report/payroll/rptannualarpt.php" />
+        <option value="$PROJECT_DIR$/web/listmenu.php" />
+        <option value="$PROJECT_DIR$/web/report/payroll/rptpayjamsosteka.php" />
+        <option value="$PROJECT_DIR$/web/report/payroll/rptpaybpjsa.php" />
+        <option value="$PROJECT_DIR$/web/report/payroll/rptpayslipgajiarpt.php" />
+        <option value="$PROJECT_DIR$/web/report/payroll/rptpaybpjsrpta.php" />
+        <option value="$PROJECT_DIR$/web/report/payroll/rptpayjamsostekarpt.php" />
+        <option value="$PROJECT_DIR$/web/app/settings/tbpaylistleveltrka.php" />
+        <option value="$PROJECT_DIR$/web/app/settings/tbpayleveltrka.php" />
+        <option value="$PROJECT_DIR$/web/function_file/function_processa.php" />
+        <option value="$PROJECT_DIR$/web/app/employee/tbempsalarya.php" />
+        <option value="$PROJECT_DIR$/web/app/payroll/tbpayprocessexeca.php" />
+        <option value="$PROJECT_DIR$/web/report/payroll/rptpayannuala.php" />
+        <option value="$PROJECT_DIR$/web/function_file/function_getcomponent.php" />
+        <option value="$PROJECT_DIR$/web/report/payroll/rptpaypph21yearlyrpta.php" />
+        <option value="$PROJECT_DIR$/web/report/attendance/rptamonthlyleavetsa.php" />
+        <option value="$PROJECT_DIR$/web/report/payroll/rptpayrekapslipa.php" />
+        <option value="$PROJECT_DIR$/web/report/payroll/rptpayinstbanka.php" />
+      </list>
+    </option>
+  </component>
+  <component name="JsGulpfileManager">
+    <detection-done>true</detection-done>
+  </component>
+  <component name="PhpWorkspaceProjectConfiguration" backward_compatibility_performed="true" />
+  <component name="ProjectFrameBounds">
+    <option name="x" value="-8" />
+    <option name="y" value="-8" />
+    <option name="width" value="1382" />
+    <option name="height" value="744" />
+  </component>
+  <component name="ProjectLevelVcsManager" settingsEditedManually="false">
+    <OptionsSetting value="true" id="Add" />
+    <OptionsSetting value="true" id="Remove" />
+    <OptionsSetting value="true" id="Checkout" />
+    <OptionsSetting value="true" id="Update" />
+    <OptionsSetting value="true" id="Status" />
+    <OptionsSetting value="true" id="Edit" />
+    <ConfirmationsSetting value="0" id="Add" />
+    <ConfirmationsSetting value="0" id="Remove" />
+  </component>
+  <component name="ProjectView">
+    <navigator currentView="ProjectPane" proportions="" version="1">
+      <flattenPackages />
+      <showMembers />
+      <showModules />
+      <showLibraryContents />
+      <hideEmptyPackages />
+      <abbreviatePackageNames />
+      <autoscrollToSource />
+      <autoscrollFromSource />
+      <sortByType />
+    </navigator>
+    <panes>
+      <pane id="ProjectPane">
+        <subPane>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="hrms_umum" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="hrms_umum" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="hrms_umum" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="hrms_umum" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="hrms_umum" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="web" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="hrms_umum" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="hrms_umum" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="web" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="report" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="hrms_umum" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="hrms_umum" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="web" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="report" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="payroll" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="hrms_umum" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="hrms_umum" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="web" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="report" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="attendance" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="hrms_umum" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="hrms_umum" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="web" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="function_file" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+          </PATH>
+        </subPane>
+      </pane>
+      <pane id="Scope" />
+    </panes>
+  </component>
+  <component name="PropertiesComponent">
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="last_opened_file_path" value="C:/xampp/htdocs/hrms_emi" />
+    <property name="FullScreen" value="false" />
+    <property name="options.lastSelected" value="reference.idesettings.emmet" />
+    <property name="options.splitter.main.proportions" value="0.3" />
+    <property name="options.splitter.details.proportions" value="0.2" />
+    <property name="list.type.of.created.stylesheet" value="CSS" />
+    <property name="recentsLimit" value="5" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\xampp_php5.5\htdocs\hrms_umum\mobile\report\payroll" />
+      <recent name="C:\xampp_php5.5\htdocs\hrms_umum\web\app\settings" />
+      <recent name="C:\xampp_php5.5\htdocs\hrms_umum\web\report\employee" />
+      <recent name="C:\xampp_php5.5\htdocs\hrms_umum\mobile\app\payroll" />
+      <recent name="C:\xampp_php5.5\htdocs\hrms_umum\mobile\app\employee" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\xampp_php5.5\htdocs\hrms_umum\mobile\app\settings" />
+      <recent name="C:\xampp_php5.5\htdocs\hrms_umum\web\app\employee" />
+      <recent name="C:\xampp_php5.5\htdocs\hrms_umum\mobile\app\employee" />
+    </key>
+  </component>
+  <component name="RunManager" selected="PHPUnit.hrms_umum">
+    <configuration default="false" name="hrms_umum" type="PHPUnitRunConfigurationType" factoryName="PHPUnit" temporary="true">
+      <TestRunner directory="$PROJECT_DIR$" />
+      <RunnerSettings RunnerId="PhpUnitDebugRunner" />
+      <ConfigurationWrapper RunnerId="PhpUnitDebugRunner" />
+      <method />
+    </configuration>
+    <configuration default="true" type="PHPUnitRunConfigurationType" factoryName="PHPUnit">
+      <TestRunner />
+      <method />
+    </configuration>
+    <configuration default="true" type="PhpLocalRunConfigurationType" factoryName="PHP Console">
+      <method />
+    </configuration>
+    <configuration default="true" type="JavascriptDebugType" factoryName="JavaScript Debug">
+      <method />
+    </configuration>
+    <configuration default="true" type="PhpBehatConfigurationType" factoryName="Behat">
+      <BehatRunner />
+      <method />
+    </configuration>
+    <configuration default="true" type="PhpUnitRemoteRunConfigurationType" factoryName="PHPUnit on Server">
+      <method />
+    </configuration>
+    <configuration default="true" type="js.build_tools.gulp" factoryName="Gulp.js">
+      <node-options />
+      <gulpfile />
+      <tasks />
+      <arguments />
+      <pass-parent-envs>true</pass-parent-envs>
+      <envs />
+      <method />
+    </configuration>
+    <list size="1">
+      <item index="0" class="java.lang.String" itemvalue="PHPUnit.hrms_umum" />
+    </list>
+    <recent_temporary>
+      <list size="1">
+        <item index="0" class="java.lang.String" itemvalue="PHPUnit.hrms_umum" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="ShelveChangesManager" show_recycled="false" />
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f8f2e118-a752-4436-8155-e1a3b14a4374" name="Default" comment="" />
+      <created>1441248370884</created>
+      <option name="number" value="Default" />
+      <updated>1441248370884</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="ToolWindowManager">
+    <frame x="-8" y="-8" width="1382" height="744" extended-state="6" />
+    <editor active="true" />
+    <layout>
+      <window_info id="Changes" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" weight="0.33" sideWeight="0.5" order="7" side_tool="false" content_ui="tabs" />
+      <window_info id="Terminal" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" weight="0.33" sideWeight="0.5" order="11" side_tool="false" content_ui="tabs" />
+      <window_info id="TODO" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" weight="0.33" sideWeight="0.5" order="6" side_tool="false" content_ui="tabs" />
+      <window_info id="Database" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" weight="0.32924962" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
+      <window_info id="Structure" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+      <window_info id="Application Servers" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" weight="0.33" sideWeight="0.5" order="10" side_tool="false" content_ui="tabs" />
+      <window_info id="Project" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" weight="0.25567323" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
+      <window_info id="Favorites" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" weight="0.33" sideWeight="0.5" order="2" side_tool="true" content_ui="tabs" />
+      <window_info id="Event Log" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" weight="0.32861635" sideWeight="0.5" order="8" side_tool="true" content_ui="tabs" />
+      <window_info id="Version Control" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" weight="0.33" sideWeight="0.5" order="9" side_tool="false" content_ui="tabs" />
+      <window_info id="Cvs" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" weight="0.25" sideWeight="0.5" order="4" side_tool="false" content_ui="tabs" />
+      <window_info id="Message" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" weight="0.33" sideWeight="0.5" order="0" side_tool="false" content_ui="tabs" />
+      <window_info id="Find" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" weight="0.32952693" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+      <window_info id="Ant Build" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+      <window_info id="Debug" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" weight="0.4" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
+      <window_info id="Commander" active="false" anchor="right" auto_hide="false" internal_type="SLIDING" type="SLIDING" visible="false" weight="0.4" sideWeight="0.5" order="0" side_tool="false" content_ui="tabs" />
+      <window_info id="Run" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" weight="0.33" sideWeight="0.5" order="2" side_tool="false" content_ui="tabs" />
+      <window_info id="Inspection" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" weight="0.4" sideWeight="0.5" order="5" side_tool="false" content_ui="tabs" />
+      <window_info id="Hierarchy" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" weight="0.25" sideWeight="0.5" order="2" side_tool="false" content_ui="combo" />
+    </layout>
+  </component>
+  <component name="Vcs.Log.UiProperties">
+    <option name="RECENTLY_FILTERED_USER_GROUPS">
+      <collection />
+    </option>
+    <option name="RECENTLY_FILTERED_BRANCH_GROUPS">
+      <collection />
+    </option>
+  </component>
+  <component name="VcsContentAnnotationSettings">
+    <option name="myLimit" value="2678400000" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="myTodoPanelSettings">
+      <TodoPanelSettings />
+    </option>
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <option name="time" value="5" />
+    </breakpoint-manager>
+    <watches-manager />
+  </component>
+  <component name="editorHistoryManager">
+    <entry file="file://$PROJECT_DIR$/mobile/app/admin/tbseclistsecusrmgta.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="-5.8846154" vertical-offset="204" max-vertical-offset="3995">
+          <caret line="21" column="12" selection-start-line="21" selection-start-column="12" selection-end-line="21" selection-end-column="12" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/mobile/app/attendance/tbalistleavepermita.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="-5.230769" vertical-offset="510" max-vertical-offset="4216">
+          <caret line="38" column="15" selection-start-line="38" selection-start-column="15" selection-end-line="38" selection-end-column="15" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/Mainmaintenance.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="-0.22099447" vertical-offset="273" max-vertical-offset="816">
+          <caret line="9" column="31" selection-start-line="9" selection-start-column="31" selection-end-line="9" selection-end-column="31" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/maintenance.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.0" vertical-offset="221" max-vertical-offset="510">
+          <caret line="13" column="4" selection-start-line="13" selection-start-column="4" selection-end-line="13" selection-end-column="4" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/common/function/function.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.0" vertical-offset="459" max-vertical-offset="18904">
+          <caret line="8" column="13" selection-start-line="8" selection-start-column="13" selection-end-line="8" selection-end-column="13" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/mysqlsetting.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="-5.388679" vertical-offset="2856" max-vertical-offset="3604">
+          <caret line="0" column="0" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/app/maintenance/tbrestorea.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.0" vertical-offset="1150" max-vertical-offset="3026">
+          <caret line="76" column="18" selection-start-line="76" selection-start-column="18" selection-end-line="76" selection-end-column="18" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/mobile/app/attendance/tbalistovertimea.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="-1.7320755" vertical-offset="2601" max-vertical-offset="4182">
+          <caret line="99" column="20" selection-start-line="99" selection-start-column="20" selection-end-line="99" selection-end-column="20" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/app/notification/ntfmain.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.0" vertical-offset="2550" max-vertical-offset="8262">
+          <caret line="200" column="32" selection-start-line="200" selection-start-column="32" selection-end-line="200" selection-end-column="32" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/app/attendance/tbalistovertimea.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.0" vertical-offset="5100" max-vertical-offset="7174">
+          <caret line="314" column="76" selection-start-line="314" selection-start-column="76" selection-end-line="314" selection-end-column="76" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/app/attendance/tbalistlatepermita.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.0" vertical-offset="4692" max-vertical-offset="6953">
+          <caret line="285" column="77" selection-start-line="285" selection-start-column="77" selection-end-line="285" selection-end-column="77" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/app/attendance/tbaleavepermita.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="-5.4415092" vertical-offset="7542" max-vertical-offset="9248">
+          <caret line="274" column="31" selection-start-line="274" selection-start-column="31" selection-end-line="274" selection-end-column="31" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/app/attendance/tbalistearlyouta.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.0" vertical-offset="4845" max-vertical-offset="6970">
+          <caret line="285" column="77" selection-start-line="285" selection-start-column="77" selection-end-line="285" selection-end-column="77" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/app/attendance/tbalistleavepermita.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.0" vertical-offset="5307" max-vertical-offset="7769">
+          <caret line="324" column="35" selection-start-line="324" selection-start-column="15" selection-end-line="324" selection-end-column="35" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/app/attendance/tbalistreentrypermita.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="-4.018182" vertical-offset="3876" max-vertical-offset="7055">
+          <caret line="244" column="35" selection-start-line="244" selection-start-column="35" selection-end-line="244" selection-end-column="35" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/report/payroll/rptpayspt1721a1tempa.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.5604396" vertical-offset="2958" max-vertical-offset="17459">
+          <caret line="192" column="21" selection-start-line="192" selection-start-column="21" selection-end-line="192" selection-end-column="21" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/mobile/app/admin/tbsecusrmgta.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.6849817" vertical-offset="1275" max-vertical-offset="3791">
+          <caret line="97" column="31" selection-start-line="97" selection-start-column="31" selection-end-line="97" selection-end-column="31" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/mobile/app/employee/tbempsalarya.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.0" vertical-offset="0" max-vertical-offset="12019">
+          <caret line="0" column="0" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/mobile/app/attendance/tbaearlyouta.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.6849817" vertical-offset="0" max-vertical-offset="2176">
+          <caret line="22" column="4" selection-start-line="21" selection-start-column="5" selection-end-line="23" selection-end-column="45" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/login-admin.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="-9.807693" vertical-offset="306" max-vertical-offset="5576">
+          <caret line="33" column="8" selection-start-line="33" selection-start-column="8" selection-end-line="36" selection-end-column="36" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/app/organization/tbtcompanya.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="5.8461537" vertical-offset="13072" max-vertical-offset="14314">
+          <caret line="760" column="12" selection-start-line="760" selection-start-column="12" selection-end-line="760" selection-end-column="67" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/app/organization/tbtlistcompanya.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="8.423077" vertical-offset="3840" max-vertical-offset="5474">
+          <caret line="216" column="5" selection-start-line="216" selection-start-column="5" selection-end-line="216" selection-end-column="5" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/app/attendance/tbalistmanualinputsa.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="52.96154" vertical-offset="1734" max-vertical-offset="8109">
+          <caret line="24" column="26" selection-start-line="24" selection-start-column="26" selection-end-line="24" selection-end-column="26" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/mobile/app/employee/tbempsicka.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.65384614" vertical-offset="918" max-vertical-offset="4522">
+          <caret line="75" column="36" selection-start-line="75" selection-start-column="36" selection-end-line="75" selection-end-column="36" />
+          <folding>
+            <marker date="1443586148299" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1443586148299" expanded="true" signature="-1:-1" placeholder="INSERT INTO ..." />
+            <marker date="1443586148299" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1443586148299" expanded="true" signature="-1:-1" placeholder="{...}" />
+            <marker date="1443586148299" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1443586148299" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1443586148299" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/report/payroll/rptpayslipgajia.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="-0.093406595" vertical-offset="969" max-vertical-offset="6324">
+          <caret line="54" column="21" selection-start-line="54" selection-start-column="21" selection-end-line="54" selection-end-column="21" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/report/payroll/rptpayjamsosteka.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="117.03846" vertical-offset="5457" max-vertical-offset="6137">
+          <caret line="142" column="44" selection-start-line="142" selection-start-column="44" selection-end-line="142" selection-end-column="44" />
+          <folding>
+            <marker date="1447208320864" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447208320864" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1447208320864" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447208320864" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447208320864" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447208320864" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447208320864" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/report/payroll/rptpaybpjsa.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.7106227" vertical-offset="5426" max-vertical-offset="6154">
+          <caret line="342" column="105" selection-start-line="342" selection-start-column="105" selection-end-line="342" selection-end-column="105" />
+          <folding>
+            <marker date="1447208339922" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447208339922" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1447208339922" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447208339922" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447208339922" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447208339922" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447208339922" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/listmenu.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.62271065" vertical-offset="2754" max-vertical-offset="6103">
+          <caret line="182" column="41" selection-start-line="182" selection-start-column="41" selection-end-line="182" selection-end-column="41" />
+          <folding>
+            <marker date="1447209845122" expanded="true" signature="-1:-1" placeholder="INSERT INTO ..." />
+            <marker date="1447209845122" expanded="true" signature="-1:-1" placeholder="DELETE FROM ..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/report/payroll/rptpaydetailsliparpt.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.43589744" vertical-offset="1734" max-vertical-offset="4403">
+          <caret line="116" column="99" selection-start-line="116" selection-start-column="99" selection-end-line="116" selection-end-column="99" />
+          <folding>
+            <marker date="1439260402597" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1439260402597" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1439260402597" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1439260402597" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1439260402597" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1439260402597" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1439260402597" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1439260402597" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1439260402597" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1439260402597" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1439260402597" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1439260402597" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1439260402597" expanded="false" signature="-1:-1" placeholder="..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/app/payroll/tbpayprocessa.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="-1.2142857" vertical-offset="1020" max-vertical-offset="10574">
+          <caret line="21" column="4" selection-start-line="21" selection-start-column="4" selection-end-line="21" selection-end-column="4" />
+          <folding>
+            <marker date="1447208157994" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447208157994" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447208157994" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447208157994" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447208157994" expanded="true" signature="-1:-1" placeholder="select RTRIM..." />
+            <marker date="1447208157994" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447208157994" expanded="true" signature="-1:-1" placeholder="SELECT `comp..." />
+            <marker date="1447208157994" expanded="true" signature="-1:-1" placeholder="SELECT `comp..." />
+            <marker date="1447208157994" expanded="true" signature="-1:-1" placeholder="SELECT `bran..." />
+            <marker date="1447208157994" expanded="true" signature="-1:-1" placeholder="SELECT `comp..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/report/payroll/rptpayslipgajiarpt.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="-0.96520144" vertical-offset="2499" max-vertical-offset="13617">
+          <caret line="116" column="19" selection-start-line="116" selection-start-column="19" selection-end-line="116" selection-end-column="19" />
+          <folding>
+            <marker date="1447208967632" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447208967632" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447208967632" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447208967632" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447208967632" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447208967632" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447208967632" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1447208967632" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1447208967632" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1447208967632" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/report/payroll/rptpaybpjsrpta.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="-10.461538" vertical-offset="6035" max-vertical-offset="7463">
+          <caret line="371" column="47" selection-start-line="371" selection-start-column="47" selection-end-line="371" selection-end-column="47" />
+          <folding>
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="SELECT a.*, ..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213429739" expanded="true" signature="-1:-1" placeholder="..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/report/payroll/rptpayrekapsliparpt.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="-3.4871795" vertical-offset="2142" max-vertical-offset="4131">
+          <caret line="14" column="31" selection-start-line="14" selection-start-column="31" selection-end-line="14" selection-end-column="31" />
+          <folding>
+            <marker date="1439260403501" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1439260403501" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1439260403501" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1439260403501" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1439260403501" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1439260403501" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1439260403501" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1439260403501" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1439260403501" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1439260403501" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1439260403501" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1439260403501" expanded="false" signature="-1:-1" placeholder="..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/report/payroll/rptpayjamsostekarpt.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="-0.51699466" vertical-offset="3026" max-vertical-offset="7922">
+          <caret line="161" column="54" selection-start-line="161" selection-start-column="54" selection-end-line="161" selection-end-column="54" />
+          <folding>
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="SELECT a.*, ..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="select `birt..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447213762135" expanded="true" signature="-1:-1" placeholder="..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/app/settings/tbpaylistleveltrka.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="-14.384615" vertical-offset="1530" max-vertical-offset="4335">
+          <caret line="115" column="32" selection-start-line="115" selection-start-column="32" selection-end-line="115" selection-end-column="32" />
+          <folding>
+            <marker date="1447215611630" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447215611630" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447215611630" expanded="true" signature="-1:-1" placeholder="delete from ..." />
+            <marker date="1447215611630" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447215611630" expanded="true" signature="-1:-1" placeholder="select `leve..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/app/settings/tbpayleveltrka.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="7.230769" vertical-offset="3112" max-vertical-offset="8228">
+          <caret line="172" column="22" selection-start-line="172" selection-start-column="22" selection-end-line="172" selection-end-column="22" />
+          <folding>
+            <marker date="1447223818386" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447223818386" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447223818386" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447223818386" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447223818386" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447223818386" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447223818386" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447223818386" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447223818386" expanded="true" signature="-1:-1" placeholder="DELETE FROM ..." />
+            <marker date="1447223818386" expanded="true" signature="-1:-1" placeholder="INSERT INTO ..." />
+            <marker date="1447223818386" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447223818386" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447223818386" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447223818386" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447223818386" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447223818386" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447223818386" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447223818386" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447223818386" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447223818386" expanded="false" signature="-1:-1" placeholder="..." />
+            <marker date="1447223818386" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447223818386" expanded="false" signature="-1:-1" placeholder="..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/payroll.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.39534885" vertical-offset="0" max-vertical-offset="559">
+          <caret line="13" column="4" selection-start-line="13" selection-start-column="4" selection-end-line="13" selection-end-column="4" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/app/employee/tbempsalarya.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="-11.653846" vertical-offset="18329" max-vertical-offset="27914">
+          <caret line="1096" column="0" selection-start-line="1096" selection-start-column="0" selection-end-line="1096" selection-end-column="0" />
+          <folding>
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="DELETE FROM ..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="INSERT INTO ..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="INSERT INTO ..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="DELETE FROM ..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="INSERT INTO ..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="DELETE FROM ..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="INSERT INTO ..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="DELETE FROM ..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="INSERT INTO ..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="DELETE FROM ..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="INSERT INTO ..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT `date..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT `id`,..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT DISTI..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT DISTI..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT DISTI..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT DISTI..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT DISTI..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT DISTI..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT DISTI..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT DISTI..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT DISTI..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT DISTI..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT DISTI..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT DISTI..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT DISTI..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT DISTI..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT DISTI..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT DISTI..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT DISTI..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT DISTI..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT DISTI..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447226550292" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/app/payroll/tbpayprocessexeca.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="-8.769231" vertical-offset="3801" max-vertical-offset="13243">
+          <caret line="237" column="0" selection-start-line="237" selection-start-column="0" selection-end-line="237" selection-end-column="0" />
+          <folding>
+            <marker date="1447225880091" expanded="true" signature="-1:-1" placeholder="select TRIM(..." />
+            <marker date="1447225880091" expanded="true" signature="-1:-1" placeholder="select RTRIM..." />
+            <marker date="1447225880091" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447225880091" expanded="true" signature="-1:-1" placeholder="SELECT `leav..." />
+            <marker date="1447225880091" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447225880091" expanded="true" signature="-1:-1" placeholder="select `empi..." />
+            <marker date="1447225880091" expanded="true" signature="-1:-1" placeholder="SELECT COUNT..." />
+            <marker date="1447225880091" expanded="true" signature="-1:-1" placeholder="SELECT `date..." />
+            <marker date="1447225880091" expanded="true" signature="-1:-1" placeholder="SELECT `date..." />
+            <marker date="1447225880091" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1447225880091" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447225880091" expanded="true" signature="-1:-1" placeholder="SELECT `date..." />
+            <marker date="1447225880091" expanded="true" signature="-1:-1" placeholder="select `date..." />
+            <marker date="1447225880091" expanded="true" signature="-1:-1" placeholder="select SUBST..." />
+            <marker date="1447225880091" expanded="true" signature="-1:-1" placeholder="select SUBST..." />
+            <marker date="1447225880091" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1447225880091" expanded="true" signature="-1:-1" placeholder="select sum(`..." />
+            <marker date="1447225880091" expanded="true" signature="-1:-1" placeholder="select sum(C..." />
+            <marker date="1447225880091" expanded="true" signature="-1:-1" placeholder="select sum(`..." />
+            <marker date="1447225880091" expanded="true" signature="-1:-1" placeholder="select sum(C..." />
+            <marker date="1447225880091" expanded="true" signature="-1:-1" placeholder="delete from ..." />
+            <marker date="1447225880091" expanded="true" signature="-1:-1" placeholder="INSERT INTO ..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/report/payroll/rptannualarpt.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="-208.6923" vertical-offset="1340" max-vertical-offset="18598">
+          <caret line="398" column="81" selection-start-line="398" selection-start-column="81" selection-end-line="398" selection-end-column="81" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/report/payroll/rptpayannuala.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="-0.7307692" vertical-offset="7053" max-vertical-offset="7939">
+          <caret line="416" column="13" selection-start-line="416" selection-start-column="13" selection-end-line="416" selection-end-column="13" />
+          <folding>
+            <element signature="n#style#0;n#input#0;n#td#1;n#tr#3;n#table#0;n#div#0;n#div#0;n#form#0;n#body#0;n#html#0;n#!!top" expanded="true" />
+            <marker date="1447226156523" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447226156523" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1447226156523" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447226156523" expanded="true" signature="-1:-1" placeholder="DELETE FROM ..." />
+            <marker date="1447226156523" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447226156523" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1447226156523" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447226156523" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1447226156523" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1447226156523" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1447226156523" expanded="true" signature="-1:-1" placeholder="insert into ..." />
+            <marker date="1447226156523" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447226156523" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447226156523" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447226156523" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/report/payroll/rptpaypph21yearlyrpta.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.62271065" vertical-offset="1836" max-vertical-offset="4131">
+          <caret line="128" column="76" selection-start-line="128" selection-start-column="76" selection-end-line="128" selection-end-column="76" />
+          <folding>
+            <marker date="1447227998364" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1447227998364" expanded="true" signature="-1:-1" placeholder="SELECT a.`em..." />
+            <marker date="1447227998364" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227998364" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/report/payroll/rptpaypph21yearlya.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="-0.2802198" vertical-offset="153" max-vertical-offset="6222">
+          <caret line="0" column="0" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+          <folding>
+            <marker date="1446431755174" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1446431755174" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1446431755174" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1446431755174" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1446431755174" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1446431755174" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1446431755174" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1446431755174" expanded="true" signature="-1:-1" placeholder="SELECT `id`,..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/function_file/function_getcomponent.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="1.2862669" vertical-offset="30649" max-vertical-offset="34051">
+          <caret line="1842" column="30" selection-start-line="1842" selection-start-column="30" selection-end-line="1842" selection-end-column="30" />
+          <folding>
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT `fixa..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT `fixa..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT `fixa..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT `fixa..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT `fixa..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT `loan..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT `fixa..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT `amou..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT `fixa..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT `date..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT `stmn..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT `amou..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT `amou..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT `fixa..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT `fixa..." />
+            <marker date="1447227390406" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/report/attendance/rptarecapitulationarpt.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.37362638" vertical-offset="408" max-vertical-offset="30311">
+          <caret line="36" column="43" selection-start-line="36" selection-start-column="30" selection-end-line="36" selection-end-column="43" />
+          <folding>
+            <marker date="1439260391229" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1439260391229" expanded="true" signature="-1:-1" placeholder="Select * fro..." />
+            <marker date="1439260391229" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1439260391229" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1439260391229" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1439260391229" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1439260391229" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1439260391229" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1439260391229" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1439260391229" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1439260391229" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1439260391229" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1439260391229" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1439260391229" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1439260391229" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1439260391229" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1439260391229" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1439260391229" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1439260391229" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1439260391229" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1439260391229" expanded="true" signature="-1:-1" placeholder="..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/report/attendance/rptarecapitulationa.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="2.397436" vertical-offset="204" max-vertical-offset="6392">
+          <caret line="89" column="24" selection-start-line="89" selection-start-column="24" selection-end-line="89" selection-end-column="24" />
+          <folding>
+            <marker date="1443150062555" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1443150062555" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1443150062555" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1443150062555" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1443150062555" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1443150062555" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1443150062555" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/report/attendance/rptaweeklytsa.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.8095238" vertical-offset="153" max-vertical-offset="5865">
+          <caret line="35" column="56" selection-start-line="35" selection-start-column="56" selection-end-line="35" selection-end-column="56" />
+          <folding>
+            <marker date="1443150062591" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1443150062591" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1443150062591" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1443150062591" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1443150062591" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1443150062591" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1443150062591" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/report/payroll/rptpayrekapslipa.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.74725276" vertical-offset="4284" max-vertical-offset="9860">
+          <caret line="276" column="66" selection-start-line="276" selection-start-column="66" selection-end-line="276" selection-end-column="66" />
+          <folding>
+            <marker date="1447229139814" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447229139814" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1447229139814" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447229139814" expanded="true" signature="-1:-1" placeholder="SELECT a.*, ..." />
+            <marker date="1447229139814" expanded="true" signature="-1:-1" placeholder="insert into ..." />
+            <marker date="1447229139814" expanded="true" signature="-1:-1" placeholder="DROP TABLE $..." />
+            <marker date="1447229139814" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447229139814" expanded="true" signature="-1:-1" placeholder="..." />
+            <marker date="1447229139814" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447229139814" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447229139814" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447229139814" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447229139814" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/function_file/function_processa.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.72893775" vertical-offset="62825" max-vertical-offset="65331">
+          <caret line="3719" column="62" selection-start-line="3719" selection-start-column="48" selection-end-line="3719" selection-end-column="62" />
+          <folding>
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="DELETE FROM ..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="INSERT INTO ..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="INSERT INTO ..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="DELETE FROM ..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="DELETE FROM ..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="DELETE FROM ..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT a.`em..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT `holi..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT `duri..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT a.`da..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT a.`da..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT a.`da..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT DISTI..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT `shif..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT `empi..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT `time..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT `empi..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT `empi..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT `empi..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT `empi..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT `empi..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT `empi..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT `empi..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT `empi..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT `empi..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT `leav..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT `empi..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="INSERT INTO ..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT `payo..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT `empi..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT `empi..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT b.`em..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="DELETE FROM ..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="DELETE FROM ..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT COUNT..sysobjects..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT a.* F..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="INSERT INTO ..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="INSERT INTO ..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="INSERT INTO ..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="INSERT INTO ..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT COUNT..sysobjects..." />
+            <marker date="1447224042885" expanded="true" signature="-1:-1" placeholder="SELECT COUNT..sysobjects..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/report/attendance/rptamonthlyleavetsa.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.6849817" vertical-offset="4539" max-vertical-offset="9758">
+          <caret line="289" column="32" selection-start-line="289" selection-start-column="18" selection-end-line="289" selection-end-column="32" />
+          <folding>
+            <marker date="1447229050270" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447229050270" expanded="true" signature="-1:-1" placeholder="select * fro..." />
+            <marker date="1447229050270" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447229050270" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447229050270" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447229050270" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447229050270" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447229050270" expanded="true" signature="-1:-1" placeholder="INSERT INTO ..." />
+            <marker date="1447229050270" expanded="true" signature="-1:-1" placeholder="INSERT INTO ..." />
+            <marker date="1447229050270" expanded="true" signature="-1:-1" placeholder="SELECT COUNT..sysobjects..." />
+            <marker date="1447229050270" expanded="true" signature="-1:-1" placeholder="DROP TABLE `..." />
+            <marker date="1447229050270" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447229050270" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447229050270" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447229050270" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+            <marker date="1447229050270" expanded="true" signature="-1:-1" placeholder="SELECT * FRO..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/web/report/payroll/rptpayinstbanka.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="2.459707" vertical-offset="816" max-vertical-offset="9112">
+          <caret line="127" column="28" selection-start-line="127" selection-start-column="28" selection-end-line="127" selection-end-column="28" />
+          <folding>
+            <marker date="1447229291786" expanded="true" signature="1610:1658" placeholder="select * fro..." />
+            <marker date="1447229291786" expanded="true" signature="2149:2197" placeholder="drop table `..." />
+            <marker date="1447229291786" expanded="true" signature="2767:2793" placeholder="select * fro..." />
+            <marker date="1447229291786" expanded="true" signature="5728:5787" placeholder="SELECT * FRO..." />
+            <marker date="1447229291786" expanded="true" signature="5922:6117" placeholder="SELECT * FRO..." />
+            <marker date="1447229291786" expanded="true" signature="7100:7177" placeholder="insert into ..." />
+            <marker date="1447229291786" expanded="true" signature="10181:10230" placeholder="..." />
+            <marker date="1447229291786" expanded="true" signature="12134:12189" placeholder="SELECT * FRO..." />
+            <marker date="1447229291786" expanded="true" signature="12217:12244" placeholder="SELECT * FRO..." />
+            <marker date="1447229291786" expanded="true" signature="13083:13144" placeholder="SELECT * FRO..." />
+            <marker date="1447229291786" expanded="true" signature="13921:14008" placeholder="SELECT * FRO..." />
+            <marker date="1447229291786" expanded="true" signature="14723:14809" placeholder="SELECT * FRO..." />
+            <marker date="1447229291786" expanded="true" signature="16258:16323" placeholder="select `tbtb..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+  </component>
+</project>

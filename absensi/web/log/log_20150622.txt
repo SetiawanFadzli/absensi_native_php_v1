@@ -1,0 +1,2 @@
+Attendance		ReEntry Permit				2015-06-22		05:58:58		Add		05019
+Attendance		Time Schedule				2015-06-22		08:13:19		Update		20150610161622 => 20150610161622

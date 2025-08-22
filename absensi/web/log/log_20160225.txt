@@ -1,0 +1,5 @@
+Employee		Log Contracts Employee		ratnah		2016-02-25		11:57:05		Add		140106-R6001
+Employee		Log Contracts Employee		ratnah		2016-02-25		11:57:25		Add		140106-R6001
+Employee		Log Contracts Employee		ratnah		2016-02-25		11:57:46		Add		140106-R6001
+Attendance		Manual Input		toto		2016-02-25		12:04:50		Add		121016-A0644
+Attendance		Early Out Permit		toto		2016-02-25		12:43:13		Add		121016-A0644

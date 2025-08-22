@@ -1,0 +1,299 @@
+<?php 
+session_start();
+ob_start();
+
+$myurls=explode("/", $_SERVER["PHP_SELF"]);
+$uris=explode("?", $myurls[count($myurls) - 1]);
+$uri=$uris[0];
+
+set_time_limit(7200);
+include "report/phprptinc/ewrcfg3.php"; 
+include "report/phprptinc/ewmysql.php";
+include "report/phprptinc/ewrfn3.php";
+
+include "function_file/function_cookies.php"; 
+require ("function_file/function_crypt.php");		
+require ("function_file/function_pass.php");	
+require "function_file/function_connect_db_klola.php";
+
+require_once ("report/fpdf16/fpdf.php");	
+
+$starttime = ewrpt_microtime();// Get page start time
+$keico_username=getMyCookies("keico_username");
+$conn = ewrpt_Connect();// Open connection to the database
+
+$empid = getMyCookies("empid");
+
+$companyid = getMyCookies("comp");
+$divisionid = getMyCookies("divisionid");
+$deptid = getMyCookies("deptid");
+$datepicker = getMyCookies("datepicker");
+$datepicker2 = getMyCookies("datepicker2");
+
+if(strtolower(connectklola(1)) != "connected"){
+	echo "<script>;alert('Please Check Connection to Database Klola');</script>";
+	echo "Please Check Connection to Database Klola";exit;
+	
+}
+
+
+	if(!empty($empid)){
+	   if(!empty($where))$where.=" and ";
+	   $where.="`tbarawdata`.`empid` ='".$empid."'";	
+	   $whereKL.=" `tbsyskl_emp`.`empid` ='".$empid."'";	
+	}		
+
+	if(!empty($divisionid)){
+	   if(!empty($whereKL))$whereKL.=" and ";
+	   $whereKL.=" `tbsyskl_emp`.`division` ='".$divisionid."'";	
+	}
+	if($whereKL!=""){
+		$whereKL = " where ".$whereKL;
+	}
+
+//$SELECT = "SELECT * FROM tbarawdata where";
+
+
+$pdf = new FPDF('P','mm', 'A4');
+if(strtolower(connectklola(1)) == "connected"){
+	cetak();
+}
+$pdf->Output();
+$pdf->Close();
+
+function cetak(){
+		global $keico_username;	
+		global $pdf;
+		global $r;
+		global $datepicker;
+		global $datepicker2;
+		global $empid;
+		global $empid2;
+		global $n;
+		global $i;
+		global $where;
+		global $whereKL;
+
+
+		$n = 0;
+		$i = 0;
+		//echo "Select * from `tbsyskl_emp` ".$whereKL."";exit;
+		//$selectEmp = sql_query("Select distinct(`tbarawdata`.`empid`) from `tbarawdata` INNER JOIN `tbempinfa` ON `tbarawdata`.empid = `tbempinfa`.`empid` where ".$where." order by `tbempinfa`.`empid`");
+		$selectEmp = mysql_query("Select * from `tbsyskl_emp` ".$whereKL."");
+		//echo "Select * from `tbsyskl_emp` where ".$whereKL."";exit;
+		while($data = mysql_fetch_array($selectEmp)){
+		
+			$empid = $data['empid'];
+			
+				$name=$data['fullname'];
+				
+				
+
+				$positionid = $data['title'];
+				$divisionid = $data['division'];				  
+				//echo  $name."===".$divisionid."<Br>	";
+				$level=$data['spvlevel'];
+				
+				$pdf->AddPage();
+				
+				$pdf->SetFont('Times','B','11');
+				// Garis
+				$w=145;	
+				
+				$pdf->SetLineWidth(0.25);
+				$pdf->Cell(0, 3, "", 0, 1, 'L');			
+				
+					
+				// Baris 1 Isi 3 Kolom
+				$pdf->SetFont('Arial','','6');
+				$pdf->Cell(5, 4, 'E.ID', '0', 0, 'L', false);
+				$pdf->Cell(20, 4, '', '0', 0, 'L', false);
+				$pdf->Cell(40, 4, $data['empid'], '0', 0, 'L', false);
+				$pdf->ln();
+				$pdf->Cell(5, 4, 'Name', '0', 0, 'L', false);
+				$pdf->Cell(20, 4, '', '0', 0, 'L', false);
+				$pdf->Cell(40, 4, $name, '0', 0, 'L', false);
+				$pdf->ln();
+				$pdf->Cell(5, 4, 'Position Title', '0', 0, 'L', false);
+				$pdf->Cell(20, 4, '', '0', 0, 'L', false);
+				$pdf->Cell(40, 4, $positionid, '0', 0, 'L', false);
+				$pdf->ln();
+				$pdf->Cell(5, 4, 'Level', '0', 0, 'L', false);
+				$pdf->Cell(20, 4, '', '0', 0, 'L', false);
+				$pdf->Cell(40, 4, $level, '0', 0, 'L', false);
+				$pdf->ln();
+				$pdf->Cell(5, 4, 'Division', '0',0, 'L', false);
+				$pdf->Cell(20, 4, '', '0', 0, 'L', false);
+				$pdf->Cell(40, 4, $divisionid, '0', 0, 'L', false);
+//				$pdf->ln();
+//				$pdf->Cell(5, 4, 'Standard (hours)', '0', 0, 'L', false);
+//				$pdf->Cell(20, 4, '', '0', 0, 'L', false);
+//				$pdf->Cell(40, 4, '8', '0', 0, 'L', false);
+//				$pdf->ln();
+//				$pdf->Cell(5, 4, 'Month', '0', 0, 'L', false);
+//				$pdf->Cell(20, 4, '', '0', 0, 'L', false);
+//				$pdf->Cell(40, 4, 'May-16', '0', 0, 'L', false);
+				
+				$pdf->ln();
+				$pdf->ln();
+
+//				$pdf->Cell(15, 4, 'User', '1', 0, 'C', false);
+//				$pdf->Cell(25, 4, 'Name', '1', 0, 'C', false);
+				$pdf->Cell(25, 4, 'Date', '1', 0, 'C', false);
+				$pdf->Cell(20, 4, 'In / Out', '1', 0, 'C', false);
+				$pdf->Cell(20, 4, 'Time', '1', 0, 'C', false);
+				$pdf->Cell(25, 4, 'Variance', '1', 0, 'C', false);
+				$pdf->Cell(20, 4, 'Mode', '1', 0, 'C', false);
+				$pdf->ln();
+				isi();
+
+			
+			$empid2 = $data['empid'];
+				
+		}
+	}
+	
+function isi(){
+	global $keico_username;	
+	global $pdf;
+	global $r;
+	global $no;
+	global $sSql;
+	global $empid2;
+	global $empid;
+	global $datepicker;
+	global $datepicker2;	
+	global $fk;
+	global $jamvarian;
+	global $varian;
+	global $tglvarian;
+	global $var;
+	global $mode;
+	
+	
+	//echo $sSql;
+	
+	$sql = "Select * from `tbarawdata` where `empid` = '".$empid."' and `tbarawdata`.`datet` BETWEEN '".$datepicker."' and '".$datepicker2."' order by `datet`, `time`";
+		
+	//echo $sql."<br>";exit;
+	$extQuery = sql_query($sql);
+	//echo $empid2." <> ".$empid."<br>";
+	if($empid2 <> $empid){
+		$jamvarian="";
+		$tglvarian="";
+		$varian;
+		$no = 0;
+	}	
+	
+	$tglvarian='';
+	$indexstatus=0;
+	while($r = sql_fetch_array($extQuery)){
+		$no++;
+		
+		if($r['fk']==0){
+			$fk = "IN";
+		}elseif($r['fk']==30){
+			$fk = "OUT";
+		}
+		
+
+		//echo $r['mode']."<Br>";
+		if($r['mode']==0){
+			$mode = "by CD 2";
+		}elseif($r['mode']==1){
+			$mode = "by ID";
+		}elseif($r['mode']==2){
+			$mode = "by CD";
+		}elseif($r['mode']==3){
+			$mode = "by ID&CD";
+		}elseif($r['mode']==4){
+			$mode = "by FP";
+		}elseif($r['mode']==5){
+			$mode = "by ID&FP";
+		}elseif($r['mode']==6){
+			$mode = "by CD&FP";
+		}elseif($r['mode']==7){
+			$mode = "by ID&CD&FP";
+		}elseif($r['mode']==9){
+			$mode = "AP/By CD 2";
+		}
+		//echo "data ".$r['datet']." jam ".$r['time']." fk ".$r['fk']."<br>";
+		$varian='';		
+		if(($tglvarian == $r['datet'])){
+		//echo $tglvarian." <> ".$r['datet']."<Br>";
+			if($jamvarian <> "" && $tglvarian <> ""){
+				if ($fkvarian<>$r['fk']){
+					if ($indexstatus>=1){
+						//echo "index ".$indexstatus."<br>";
+						if ($tglvarian1<>''){							
+							list($tglv,$jamv)=explode("==>",$tglvarian1);							
+							$varian =  datediff($r['datet']." ".$r['time'],$tglv." ".$jamv);							
+							//echo "236 tglvarian1 ".$tglvarian1." hasil ".$varian."<br><br>";
+						}else{
+							$varian =  datediff($r['datet']." ".$r['time'],$tglvarian." ".$jamvarian);
+							//echo "239 varian hasil ".$varian."<br><br>";
+						}
+					}else{
+						if ($tglvarian1<>''){							
+							list($tglv,$jamv)=explode("==>",$tglvarian1);							
+							$varian =  datediff($r['datet']." ".$r['time'],$tglv." ".$jamv);
+							
+							//echo "246 tglvarian1 ".$tglvarian1." hasil ".$varian."<br><br>";
+						}else{
+							$varian =  datediff($r['datet']." ".$r['time'],$tglvarian." ".$jamvarian);
+							//echo "249 varian hasil ".$varian."<br><br>";
+						}
+					}
+					$tglvarian1=$r['datet']."==>".$r['time'];//simpan sebagai data terakhir
+					$indexstatus=0;
+				}else{
+					$indexstatus++;//jika kondisi terusan in atau out
+					//echo "index ".$indexstatus." KONDISI SAMA ".$r['datet']." jam ".$r['time']." fk ".$r['fk']."<br>";
+				}
+				
+				if($varian=="0:0"){
+					$varian=="";
+				}
+				
+			}else{
+				$varian = "";
+			}
+		}else{
+			$varian = "";
+		}
+		
+		//echo selisih("23:00", "01:00");
+		//echo $r['datet']."==".$tglvarian;
+		//echo $r['time']."-".$jamvarian."<br>";
+		
+		$pdf->Cell(25, 4, $r['datet'], '1', 0, 'R', false);
+		$pdf->Cell(20, 4, $fk, '1', 0, 'L', false);
+		
+		list($jam,$menit,$detik)=explode(":",$r['time']);
+		$pdf->Cell(20, 4, $jam.":".$menit, '1', 0, 'R', false);
+		$pdf->Cell(25, 4, $varian, '1', 0, 'R', false);
+		$pdf->Cell(20, 4, $mode, '1', 0, 'C', false);
+		$pdf->ln();
+
+		$jamvarian = $r['time'];
+		$tglvarian = $r['datet'];
+		$fkvarian=$r['fk'];
+	}
+	
+}
+
+function datediff($tgl1, $tgl2){
+	$tgl1 = strtotime($tgl1);
+	$tgl2 = strtotime($tgl2);
+	$diff_secs = abs($tgl1 - $tgl2);
+	$base_year = min(date("Y", $tgl1), date("Y", $tgl2));
+	$diff = mktime(0, 0, $diff_secs, 1, 1, $base_year);
+	
+	$jam = date("G", $diff);
+	$menit = (int) date("i", $diff);
+	
+	$datediff = $jam.":".$menit;
+	
+	return $datediff;
+}
+

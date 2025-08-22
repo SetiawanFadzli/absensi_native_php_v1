@@ -1,0 +1,56 @@
+-----		Import Data Master Employee Contract		toto		2016-02-16		08:20:59				
+Employee		Master Employee		admin		2016-02-16		08:27:45		Update		121116-A0719
+Employee		Master Employee		admin		2016-02-16		09:20:56		Update		121116-A0719
+Employee		Master Employee		admin		2016-02-16		09:26:37		Update		121116-A0719
+Employee		Master Employee		admin		2016-02-16		09:26:54		Update		121116-A0719
+Employee		Master Employee		admin		2016-02-16		09:38:21		Update		121116-A0719
+Employee		Master Employee		admin		2016-02-16		09:40:47		Update		121116-A0719
+Employee		Master Employee		admin		2016-02-16		09:40:47		Update		Change ID
+Employee		Master Employee		admin		2016-02-16		09:42:22		Update		121116-A0719
+Employee		Master Employee		admin		2016-02-16		09:42:22		Update		Change ID
+Employee		Master Employee		admin		2016-02-16		09:48:34		Update		121116-A0719
+Employee		Master Employee		admin		2016-02-16		09:48:34		Update		Change ID
+Employee		Master Employee		admin		2016-02-16		09:48:56		Update		121116-A0719
+Employee		Master Employee		admin		2016-02-16		09:48:56		Update		Change ID
+Employee		Master Employee		admin		2016-02-16		09:49:16		Update		121116-A0719
+Employee		Master Employee		admin		2016-02-16		09:49:16		Update		Change ID
+Employee		Master Employee		admin		2016-02-16		09:51:11		Update		121116-A0719
+Employee		Master Employee		admin		2016-02-16		09:51:11		Update		Change ID
+Employee		Master Employee		admin		2016-02-16		09:51:27		Update		121116-A0719
+Employee		Master Employee		admin		2016-02-16		09:51:27		Update		Change ID
+Employee		Master Employee		admin		2016-02-16		09:51:42		Update		121116-A0729
+Employee		Master Employee		admin		2016-02-16		09:51:42		Update		Change ID
+Employee		Master Employee		admin		2016-02-16		09:59:25		Update		121116-A0719
+Employee		Master Employee		admin		2016-02-16		09:59:25		Update		Change ID
+Employee		Master Employee		admin		2016-02-16		09:59:53		Update		121116-A0719
+Employee		Master Employee		admin		2016-02-16		09:59:53		Update		Change ID
+Employee		Master Employee		admin		2016-02-16		10:02:26		Update		121116-A0719
+Employee		Master Employee		admin		2016-02-16		10:02:26		Update		Change ID
+Employee		Master Employee		admin		2016-02-16		10:02:52		Update		121116-A0719
+Employee		Master Employee		admin		2016-02-16		10:02:52		Update		Change ID
+Employee		Master Employee		admin		2016-02-16		10:04:00		Update		121116-A0719
+Employee		Master Employee		admin		2016-02-16		10:04:00		Update		Change ID
+Employee		Master Employee		admin		2016-02-16		10:04:15		Update		121116-A0719
+Employee		Master Employee		admin		2016-02-16		10:04:15		Update		Change ID
+Employee		Master Employee		admin		2016-02-16		10:04:40		Update		121116-A0719
+Employee		Master Employee		admin		2016-02-16		10:04:40		Update		Change ID
+Employee		Master Employee		admin		2016-02-16		10:04:52		Update		121116-A0719
+Employee		Master Employee		admin		2016-02-16		10:04:52		Update		Change ID
+Employee		Master Employee		admin		2016-02-16		10:05:05		Update		121116-A0729
+Employee		Master Employee		admin		2016-02-16		10:05:05		Update		Change ID
+Employee		Log Contracts Employee		ratnah		2016-02-16		10:19:46		Add		140603-A6070
+Employee		Log Contracts Employee		ratnah		2016-02-16		10:22:16		Add		140603-A6070
+Employee		Log Contracts Employee		ratnah		2016-02-16		10:28:06		Add		140603-A6070
+Employee		Log Contracts Employee		ratnah		2016-02-16		10:28:25		Add		140603-A6070
+Employee		Log Family Employee		ratnah		2016-02-16		11:01:11		Add		121116-A0700
+-----		Import Data Master Employee Contract		ratnah		2016-02-16		11:16:31				
+-----		Import Data Master Employee Family		ratnah		2016-02-16		15:07:53				
+-----		Import Data Master Employee Family		ratnah		2016-02-16		15:09:13				
+-----		Import Data Master Employee Family		ratnah		2016-02-16		15:20:28				
+-----		Import Data Master Employee Family		ratnah		2016-02-16		15:21:17				
+-----		Import Data Master Employee Family		ratnah		2016-02-16		15:56:55				
+-----		Import Data Master Employee Family		ratnah		2016-02-16		16:03:23				
+-----		Import Data Master Employee Family		ratnah		2016-02-16		16:18:51				
+-----		Import Data Master Employee Family		ratnah		2016-02-16		16:20:11				
+-----		Import Data Master Employee Family		ratnah		2016-02-16		16:20:27				
+-----		Import Data Master Employee Family		ratnah		2016-02-16		16:22:48				

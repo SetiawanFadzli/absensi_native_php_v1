@@ -1,0 +1,23 @@
+Setting		Table Shift		toto		2016-02-17		08:07:01		Add / Update		WEREHOUSE
+Employee		Master Employee		admin		2016-02-17		08:07:25		Update		121116-A0729
+Employee		Master Employee		admin		2016-02-17		08:07:25		Update		Change ID
+Appraisal		Setting Editor		toto		2016-02-17		08:10:55		Delete		201602170809366951
+Attendance		Shift Schedule		admin		2016-02-17		10:55:32		Add		
+Attendance		Shift Schedule		admin		2016-02-17		10:55:58		Update		 | 2016-02-01
+Attendance		Shift Schedule		admin		2016-02-17		10:56:06		Update		 | 2016-02-01
+Attendance		Shift Schedule		admin		2016-02-17		10:59:00		Update		 | 2016-02-01
+Attendance		Shift Schedule		admin		2016-02-17		10:59:41		Update		 | 2016-02-01
+Attendance		Shift Schedule		admin		2016-02-17		10:59:46		Update		 | 2016-02-01
+Attendance		Shift Schedule		admin		2016-02-17		11:07:40		Add		Staff
+Attendance		Shift Schedule		admin		2016-02-17		11:08:26		Update		Normal | 2016-02-01
+Attendance		Shift Schedule		admin		2016-02-17		11:12:15		Update		Normal | 2016-02-01
+Attendance		Shift Schedule		admin		2016-02-17		11:16:13		Update		Normal | 2016-02-01
+Attendance		Shift Schedule		admin		2016-02-17		11:16:33		Update		Normal | 2016-02-01
+Attendance		Shift Schedule		admin		2016-02-17		11:17:11		Update		Normal | 2016-02-01
+Employee		Log Employee Transfer		ratnah		2016-02-17		15:10:08		Rejected		PRO20160216143626
+Employee		Log Employee Transfer		ratnah		2016-02-17		15:11:27		Approve		PRO20160217151059
+Employee		Master Employee		admin		2016-02-17		16:23:30		Update		121116-A0719
+Employee		Master Employee		admin		2016-02-17		16:23:30		Update		Change ID
+-----		Import Data Master Employee		ratnah		2016-02-17		16:48:38				
+-----		Import Data Master Employee		ratnah		2016-02-17		16:49:15				
+-----		Import Data Master Employee		ratnah		2016-02-17		16:51:44				

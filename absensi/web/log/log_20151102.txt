@@ -1,0 +1,21 @@
+Payroll		THR Table		bon		2015-11-02		09:23:54		Update		Natal
+Payroll		THR Table		bon		2015-11-02		09:24:06		Update		Natal
+Payroll		THR Table		bon		2015-11-02		09:24:14		Update		Idul Fitri
+Payroll		THR Table		bon		2015-11-02		09:24:29		Delete		Waisak-2015-06-02
+Payroll		THR Table		bon		2015-11-02		09:24:29		Delete		Nyepi-2015-03-21
+Payroll		THR Table		bon		2015-11-02		09:25:09		Delete		Waisak-2015-06-02
+Payroll		THR Table		bon		2015-11-02		09:25:09		Delete		Nyepi-2015-03-21
+Payroll		THR Table		bon		2015-11-02		09:25:37		Delete		Waisak-2015-06-02
+Payroll		THR Table		bon		2015-11-02		09:25:37		Delete		Nyepi-2015-03-21
+Payroll		THR Table		bon		2015-11-02		09:25:57		Update		Idul Fitri
+Payroll		THR Table		bon		2015-11-02		09:26:11		Update		Natal
+Payroll		THR Table		bon		2015-11-02		09:26:27		Update		Natal
+Payroll		THR Table		bon		2015-11-02		09:26:38		Update		Idul Fitri
+Payroll		THR Table		bon		2015-11-02		09:27:21		Update		Idul Fitri
+Payroll		THR Table		bon		2015-11-02		09:27:25		Update		Natal
+Payroll		THR Table		bon		2015-11-02		09:27:30		Update		Natal
+Payroll		THR Table		bon		2015-11-02		09:29:00		Update		Idul Fitri
+Payroll		Bonus Table		bon		2015-11-02		13:54:13		Delete		-2015-10-01-2015-10-31
+Payroll		Bonus Table		bon		2015-11-02		13:55:12		Delete		-2015-10-01-2015-10-31
+Payroll		Bonus Table		bon		2015-11-02		13:55:49		Delete		-2015-10-01-2015-10-31
+Payroll		Bonus Table		bon		2015-11-02		13:56:40		Delete		-2015-10-01-2015-10-31

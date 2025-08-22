@@ -1,0 +1,54 @@
+Organization		Visi Misi		dodi		2016-02-26		08:27:36		Update		002
+Organization		Visi Misi		dodi		2016-02-26		08:28:41		Update		002
+Organization		Visi Misi		dodi		2016-02-26		08:30:06		Update		002
+Organization		Visi Misi		dodi		2016-02-26		08:30:54		Update		002
+Setting		Table Shift		toto		2016-02-26		09:43:05		Add / Update		TRUCKING
+Setting		Table Shift		toto		2016-02-26		09:53:13		Add / Update		TRUCKING
+Setting		Table Shift		toto		2016-02-26		10:06:07		Add / Update		TRUCKING
+		rptadailytsarptdefault2.php		admin		2016-02-26		11:07:45		Add		20160226110745
+		rptadailytsarptdefault2.php		admin		2016-02-26		11:09:10		Add		20160226110910
+		rptadailytsarptdefault2.php		admin		2016-02-26		11:10:25		Add		20160226111025
+		rptadailytsarptdefault2.php		admin		2016-02-26		11:12:26		Add		20160226111226
+-----		Import Data overtime		dodi		2016-02-26		13:14:19				
+Employee		Master Employee		toto		2016-02-26		13:17:54		Update		121016-A0644
+Employee		Master Employee		toto		2016-02-26		13:17:54		Update		Change ID
+-----		Import Data overtime		dodi		2016-02-26		13:28:51				
+-----		Import Data overtime		dodi		2016-02-26		13:33:03				
+		rptadailytsarptdefault2.php		admin		2016-02-26		13:44:11		Add		121116-A0719
+		rptadailytsarptdefault2.php		admin		2016-02-26		14:05:18		Add		121116-A0719
+		rptadailytsarptdefault2.php		admin		2016-02-26		14:09:00		Add		121116-A0719
+Attendance		Leave Permit		admin		2016-02-26		14:11:28		Approved		20160226140900-121116-A0719
+		rptadailytsarptdefault2.php		admin		2016-02-26		14:15:18		Add		121116-A0719
+Attendance		Leave Permit		admin		2016-02-26		14:15:36		Approved		20160226141518-121116-A0719
+		rptadailytsarptdefault2.php		admin		2016-02-26		14:19:13		Add		121116-A0719
+Attendance		Leave Permit		admin		2016-02-26		14:19:19		Approved		20160226141913-121116-A0719
+		rptadailytsarptdefault2.php		admin		2016-02-26		14:33:27		Add		121116-A0719
+Attendance		Leave Permit		admin		2016-02-26		14:33:53		Approved		20160226140900-121116-A0719
+		rptadailytsarptdefault2.php		admin		2016-02-26		14:36:26		Add		20160226143626
+Attendance		Leave Permit		admin		2016-02-26		15:15:54		Add		121116-A0719
+Payroll		Shift Allowance		toto		2016-02-26		15:16:37		Add		SHIFT1
+		rptadailytsarptdefault2.php		admin		2016-02-26		15:44:57		Add		121116-A0719
+		rptadailytsarptdefault2.php		admin		2016-02-26		15:47:29		Add		121116-A0719
+		rptadailytsarptdefault2.php		admin		2016-02-26		16:04:11		Add		121116-A0719
+		rptadailytsarptdefault2.php		admin		2016-02-26		16:05:49		Add		121116-A0719
+		rptadailytsarptdefault2.php		admin		2016-02-26		16:07:08		Add		121116-A0719
+		rptadailytsarptdefault2.php		admin		2016-02-26		16:08:19		Add		121116-A0719
+		rptadailytsarptdefault2.php		admin		2016-02-26		16:22:11		Add		121116-A0719
+		rptadailytsarptdefault2.php		admin		2016-02-26		16:22:57		Add		121116-A0719
+		rptadailytsarptdefault2.php		admin		2016-02-26		16:25:57		Add		121116-A0719
+		rptadailytsarptdefault2.php		admin		2016-02-26		16:27:03		Add		121116-A0719
+		rptadailytsarptdefault2.php		admin		2016-02-26		16:27:09		Add		121116-A0719
+		rptadailytsarptdefault2.php		admin		2016-02-26		16:29:15		Add		121116-A0719
+		rptadailytsarptdefault2.php		admin		2016-02-26		16:29:48		Add		121116-A0719
+		rptadailytsarptdefault2.php		admin		2016-02-26		16:30:24		Add		121116-A0719
+		rptadailytsarptdefault2.php		admin		2016-02-26		16:30:54		Add		121116-A0719
+		rptadailytsarptdefault2.php		admin		2016-02-26		16:31:38		Add		121116-A0719
+		rptadailytsarptdefault2.php		admin		2016-02-26		16:47:13		Add		20160226164713
+		rptadailytsarptdefault2.php		admin		2016-02-26		16:47:13		Add		121116-A0719
+Attendance		Manual Input		admin		2016-02-26		16:55:18		Add		121116-A0719
+		rptadailytsarptdefault.php		admin		2016-02-26		17:03:23		Add		121116-A0719
+		rptadailytsarptdefault.php		admin		2016-02-26		17:03:59		Add		121116-A0719
+		rptadailytsarptdefault.php		admin		2016-02-26		17:04:47		Add		121116-A0719
+		rptadailytsarptdefault.php		admin		2016-02-26		17:07:48		Add		121116-A0719
+Attendance		Leave Permit		admin		2016-02-26		17:10:00		Add		121116-A0719
+Attendance		Leave Permit		admin		2016-02-26		17:10:14		Approved		20160226170359-121116-A0719

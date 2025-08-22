@@ -1,0 +1,13 @@
+Employee		Log Employee Transfer		admin		2016-03-01		10:04:33		Approve		PRO20160301100224
+Employee		Log Employee Transfer		admin		2016-03-01		10:20:48		Approve		PRO20160301102040
+-----		Import Data overtime		dodi		2016-03-01		11:18:30				
+-----		Import Data overtime		dodi		2016-03-01		11:27:40				
+-----		Import Data overtime		dodi		2016-03-01		11:45:11				
+-----		Import Data overtime		dodi		2016-03-01		11:54:56				
+-----		Import Data overtime		dodi		2016-03-01		11:56:23				
+-----		Import Data Leave		dodi		2016-03-01		14:28:16				
+-----		Import Data Leave		dodi		2016-03-01		14:30:55				
+-----		Import Data Leave		dodi		2016-03-01		14:34:53				
+-----		Import Data Leave		dodi		2016-03-01		14:35:34				
+-----		Import Data Leave		dodi		2016-03-01		14:35:49				
+-----		Import Data Leave		dodi		2016-03-01		14:36:35				
